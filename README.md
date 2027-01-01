@@ -1,8 +1,48 @@
-# Quest & StoryMakers · V4
+# Quest & StoryMakers · V5
 
 **Qu’est-ce que le joueur aura envie d’essayer ?** Une quête peut respecter le lore, avoir des dialogues soignés et rester une corvée. Ce skill pour Codex et Claude Code part de ce que le joueur peut faire, puis construit les personnages, la progression et les conséquences autour de cette expérience.
 
-[Guide principal](.agents/skills/quest-story-makers/SKILL.md) · [Corpus de 2 273 cas](.agents/skills/quest-story-makers/references/corpus.md) · [Test du joueur](.agents/skills/quest-story-makers/references/selection.md) · [Relais GitHub](distribution/quest-story-makers/SKILL.md)
+[Guide principal](.agents/skills/quest-story-makers/SKILL.md) · [Corpus de 5 070 cas](.agents/skills/quest-story-makers/references/corpus.md) · [Test du joueur](.agents/skills/quest-story-makers/references/selection.md) · [Relais GitHub](distribution/quest-story-makers/SKILL.md)
+
+## V5 · Le troisième rappel
+
+Alma doit mourir sur scène. Le préfet a fait réserver la première rangée pour l’arrêter au salut. Tu règles les chutes du spectacle. À la répétition, elle te demande de la lâcher après deux pressions dans ta main. Au-dessus du canal, quand le lustre cède, le geste ne fait plus rire personne.
+
+Depuis la racine du dépôt, avec Python 3.9 ou plus récent, lancer la première commande et ouvrir le fichier HTML créé. Les trois autres commandes servent à inspecter la campagne, à revoir un lot ou à consulter les leçons utilisables pour un autre jeu.
+
+```sh
+python .agents/skills/quest-story-makers/scripts/atlas.py Atlas-V5.html
+python .agents/skills/quest-story-makers/scripts/feuilleton.py
+python .agents/skills/quest-story-makers/scripts/comite.py
+python .agents/skills/quest-story-makers/scripts/retours.py --domaine livraison
+```
+
+**Trois essais pour commencer.** Refuser le travail dès le prologue. Recommencer en détournant le roi de carton, puis rater la fuite. Rejouer enfin en apprenant le signe d’Alma et en retrouvant sa fille vingt ans plus tard. Le menu de régie permet de comparer le rythme de ces parcours.
+
+| Amélioration | Essai ou ressource |
+| --- | --- |
+| 1 · Relire à plusieurs voix | [Neuf perspectives guidées](.agents/skills/quest-story-makers/references/comite.md) pour défendre le geste, le lieu, les personnages et les différents styles de jeu. |
+| 2 · Détecter les répétitions | [Comparer les séquences](.agents/skills/quest-story-makers/scripts/comite.py) avant et après prise en compte des mécaniques. Examiner le sabre, la mallette et la cage. |
+| 3 · Faire vivre le monde | [Les machinistes et la patrouille](.agents/skills/quest-story-makers/assets/rappel.json) agissent lorsque le héros refuse ou tarde. |
+| 4 · Assurer la continuité | [Du prologue à l’extension](.agents/skills/quest-story-makers/references/rappel.md), avec un départ séparé sans histoire inventée. |
+| 5 · Éprouver les détours | [Explorer le graphe](.agents/skills/quest-story-makers/scripts/feuilleton.py) et rejouer les dix-sept parcours ciblés, dont la clef déjà volée, le décor détruit et le capitaine allié. |
+| 6 · Rebondir après un échec | [Douze reprises](.agents/skills/quest-story-makers/assets/echecs.json) et trois revers joués dans la campagne. |
+| 7 · Écrire l’attachement | [Cinquante propositions](.agents/skills/quest-story-makers/references/formes-revers.md), dont les complicités, la mémoire d’un geste et les effets d’une perte. |
+| 8 · Diriger le rythme | [Régie interactive](.agents/skills/quest-story-makers/scripts/regard.py) avec huit axes, durées par scène et superposition de deux chemins. |
+| 9 · Approfondir les références | [5 070 situations, 511 jeux et 442 cas FedEx](.agents/skills/quest-story-makers/references/corpus.md), [250 archétypes](.agents/skills/quest-story-makers/references/archetypes.md) et [neuf analyses croisées](.agents/skills/quest-story-makers/assets/etudes.json). |
+| 10 · Réutiliser les apprentissages | [Registre central et synthèses locales](.agents/skills/quest-story-makers/scripts/retours.py) limités à des codes et des effectifs. Les notes de chaque jeu restent privées. |
+
+Les 348 parcours depuis le prologue et les trois parcours propres à l’entrée directe dans l’extension aboutissent à deux scènes finales avec des variations. L’Atlas est une maquette narrative à choix. Les temps et intensités des courbes sont des hypothèses d’écriture. Le comité propose des objections et essais guidés, sans prétendre avoir recueilli l’avis de joueurs.
+
+### Adapter ou vérifier l’édition
+
+```sh
+python .agents/skills/quest-story-makers/scripts/atlas.py Atelier.html --serie ma-campagne.json --lot missions.json
+python -B -m unittest discover -s tests
+python .agents/skills/quest-story-makers/scripts/essai_regie.py --atlas Atlas-V5.html --rapport bilan-atlas.json
+```
+
+La première commande suppose les fichiers de son propre jeu et conserve leur contenu dans le HTML local. Elle est facultative. Les tests unitaires emploient la bibliothèque standard. Le [banc d’interface](.agents/skills/quest-story-makers/scripts/essai_regie.py) utilise Playwright et Chromium pour jouer l’édition de démonstration. La mise à jour passe toujours par le [relais unique](distribution/quest-story-makers/SKILL.md) et ne nécessite aucune nouvelle copie dans les jeux déjà reliés.
 
 ## La V4 en jeu · Contrepoids
 
@@ -62,7 +102,7 @@ La seconde commande est facultative et demande Playwright ainsi qu’un navigate
 | 6 · Faire durer un lien, une rupture ou une promesse | [Sol et la clé plate](.agents/skills/quest-story-makers/references/terrain.md) |
 | 7 · Distinguer preuves, rumeurs et convictions | [Déductions minimales](.agents/skills/quest-story-makers/scripts/enquete.py) |
 | 8 · Faire revenir une rivale à partir de ce qu’elle a vu | [Mara et le Râle](.agents/skills/quest-story-makers/assets/terrain.json) |
-| 9 · Comparer missions, niveaux et gestes de jeu | [2 273 situations dans 330 jeux](.agents/skills/quest-story-makers/references/corpus.md) et [13 diagnostics et contre-exemples](.agents/skills/quest-story-makers/assets/critiques.json) |
+| 9 · Comparer missions, niveaux et gestes de jeu | [5 070 situations dans 511 jeux](.agents/skills/quest-story-makers/references/corpus.md) et [13 diagnostics et contre-exemples](.agents/skills/quest-story-makers/assets/critiques.json) |
 | 10 · Vérifier une implémentation sans la modifier | [Audit de dépôt](.agents/skills/quest-story-makers/scripts/depot.py) et [contrat adaptable](.agents/skills/quest-story-makers/assets/controle.json) |
 
 Depuis la racine du dépôt, entrer dans le dossier du skill puis choisir une des commandes Python.
@@ -84,8 +124,8 @@ Le lecteur de dépôt fonctionne en local. Pour un autre jeu, fournir le chemin 
 
 | Pour travailler sur… | Ouvrir |
 | --- | --- |
-| Les mécaniques de 330 jeux, avec 464 liens sources distincts | [2 273 situations](.agents/skills/quest-story-makers/references/corpus.md) |
-| Les familles de missions et les idées de variantes | [100 archétypes](.agents/skills/quest-story-makers/references/archetypes.md) |
+| Les mécaniques de 511 jeux, avec 645 liens sources distincts | [5 070 situations](.agents/skills/quest-story-makers/references/corpus.md) |
+| Les familles de missions et les idées de variantes | [250 archétypes](.agents/skills/quest-story-makers/references/archetypes.md) |
 | Une tâche répétitive à couper, fusionner ou transformer | [Diagnostic en dix axes](.agents/skills/quest-story-makers/references/laboratoire.md) |
 | Une histoire complète, du premier geste à la dernière image | [Les Voleurs de foudre](.agents/skills/quest-story-makers/references/orage.md) |
 | Les arcs de compagnon, de faction et les activités courtes | [Sept formats de détours](.agents/skills/quest-story-makers/references/secondaires.md) |
@@ -103,7 +143,7 @@ Dans une copie du dépôt, depuis sa racine, générer un fichier HTML autonome.
 python .agents/skills/quest-story-makers/scripts/atlas.py atelier.html
 ```
 
-Ouvrir ensuite `atelier.html` dans le navigateur. Chercher par jeu, statut ou mécanique. Sélectionner jusqu’à trois cas à comparer, passer d’un archétype à sa référence ou jouer à l’enquête et à la finale textuelle. Les données restent locales, seuls les liens vers les guides nécessitent Internet. Relancer l’export sous un nouveau nom après une mise à jour si l’on veut une nouvelle copie hors ligne.
+Ouvrir ensuite `atelier.html` dans le navigateur. Chercher par jeu, statut ou mécanique. Sélectionner jusqu’à trois cas à comparer, passer d’un archétype à sa référence ou jouer à la campagne, à l’enquête et à la finale textuelle. Les données restent locales, seuls les liens vers les guides nécessitent Internet. Relancer l’export sous un nouveau nom après une mise à jour si l’on veut une nouvelle copie hors ligne.
 
 ## Une installation, des mises à jour centralisées
 
@@ -134,7 +174,7 @@ Un accès GitHub est nécessaire pour recevoir les nouveautés. Le relais contie
 
 ## Ce que le corpus change
 
-Les [2 273 situations tirées de 330 jeux](.agents/skills/quest-story-makers/references/corpus.md) distinguent la place dans le récit des gestes demandés. Elles comprennent 122 cas de récupération ou de livraison dits « FedEx ». Les 510 premières entrées ont leur propre analyse. Les 1 763 situations complémentaires partagent une source et une lecture de conception par groupe, avec des gestes individuels. Certains liens ouvrent le sommaire d’une solution. Le corpus contient des révélations sur les missions.
+Les [5 070 situations tirées de 511 jeux](.agents/skills/quest-story-makers/references/corpus.md) distinguent la place dans le récit des gestes demandés. Elles comprennent 442 cas de récupération ou de livraison dits « FedEx ». Les 510 premières entrées ont leur propre analyse. Les 4 560 situations complémentaires partagent une source et une lecture de conception par groupe, avec des gestes individuels. Certains liens ouvrent le sommaire d’une solution. Le corpus contient des révélations sur les missions.
 
 - Comparer une simple commission de *Skyrim*, la poêle de *The Witcher 3* et la livraison de pizzas de *Death Stranding*. Le temps de trajet se justifie différemment selon la découverte, la charge et la route.
 - Comparer la cueillette quotidienne de *World of Warcraft*, la production de *Factorio* et les constellations de *Breath of the Wild*. Confier le décompte au jeu quand il n’y a rien à déduire, organiser ou maîtriser.

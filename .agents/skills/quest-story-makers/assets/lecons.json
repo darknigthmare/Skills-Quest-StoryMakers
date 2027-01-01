@@ -1,0 +1,113 @@
+{
+  "revision": "5.0",
+  "lecons": {
+    "reprise": {
+      "domaines": [
+        "survie",
+        "livraison",
+        "simulation"
+      ],
+      "condition": "La maladresse fait partie de la maîtrise.",
+      "principe": "Conserver la trace du raté et rendre immédiatement la main.",
+      "essai": "Renverser la charge, remettre le support d’aplomb puis achever le service. Retrouver la tache.",
+      "limite": "Une charge réellement irremplaçable appelle une autre mission."
+    },
+    "memoire": {
+      "domaines": [
+        "enquete",
+        "infiltration",
+        "campagne"
+      ],
+      "condition": "L’opposition a observé un incident identifiable.",
+      "principe": "Conserver le lieu et la source du soupçon à la reprise.",
+      "essai": "Revisiter deux lieux dans l’ordre inverse, justifier une seule trace, recharger puis tenter la même justification.",
+      "limite": "Un soupçon local ne devient pas automatiquement une preuve publique."
+    },
+    "pression": {
+      "domaines": [
+        "simulation",
+        "livraison",
+        "course"
+      ],
+      "condition": "Le mouvement du véhicule agit sur une charge.",
+      "principe": "Laisser choisir entre accélérer et stabiliser une partie de la charge.",
+      "essai": "Comparer un virage pris avec et sans appui au même rythme.",
+      "limite": "Vérifier que le jeu expose assez de contrôle et que la variation est perceptible."
+    },
+    "contretemps": {
+      "domaines": [
+        "infiltration",
+        "coop",
+        "campagne"
+      ],
+      "condition": "Un tiers peut poursuivre son propre plan.",
+      "principe": "Distinguer ce qu’il a le temps de faire de ce qu’il peut savoir.",
+      "essai": "Refuser le contrat et chercher le résultat par une voie indépendante.",
+      "limite": "Une échéance invisible ne doit pas annuler un contenu promis."
+    },
+    "signe": {
+      "domaines": [
+        "campagne",
+        "relation",
+        "coop"
+      ],
+      "condition": "Un geste commun sert déjà dans le jeu.",
+      "principe": "Réutiliser le geste avec un partenaire ou un descendant quand le lien est établi.",
+      "essai": "Sauter la préparation puis vérifier que le rappel personnel disparaît.",
+      "limite": "Une entrée tardive a besoin d’une scène qui se suffit à elle-même."
+    },
+    "heritier": {
+      "domaines": [
+        "campagne",
+        "enquete"
+      ],
+      "condition": "Le titulaire d’une information peut mourir.",
+      "principe": "Transmettre une trace datée au lieu de prêter tout le savoir au successeur.",
+      "essai": "Arriver après le décès avec puis sans la lettre.",
+      "limite": "Une interprétation reste discutable même si la lettre existe."
+    },
+    "croisement": {
+      "domaines": [
+        "coop",
+        "simulation"
+      ],
+      "condition": "Deux personnes ont une lecture différente du même lieu.",
+      "principe": "Distribuer la mesure et le geste, permettre leur échange par un signal du monde.",
+      "essai": "Départ inattendu, relève volontaire et retour après le geste.",
+      "limite": "La concentration d’une tâche à un poste ne doit pas réduire l’autre à attendre."
+    },
+    "revers": {
+      "domaines": [
+        "action",
+        "infiltration",
+        "survie"
+      ],
+      "condition": "Une fuite peut échouer sans tuer le personnage.",
+      "principe": "Transformer l’échec en problème spatial différent.",
+      "essai": "Perdre la sortie, comparer poursuite et témoignage, vérifier la reprise.",
+      "limite": "Préserver un échec définitif si la règle était claire et attendue."
+    },
+    "objet": {
+      "domaines": [
+        "enquete",
+        "livraison",
+        "exploration"
+      ],
+      "condition": "La cible existe avant l’ordre officiel.",
+      "principe": "Reconnaître son acquisition et en proposer un second usage.",
+      "essai": "Rapporter l’objet avant le dialogue, puis le dépenser sur le trajet alternatif.",
+      "limite": "Rendre visible pourquoi un faux objet ne suffit pas."
+    },
+    "ancrage": {
+      "domaines": [
+        "exploration",
+        "action",
+        "course"
+      ],
+      "condition": "Le retour emprunte un espace déjà connu.",
+      "principe": "Faire servir la déformation causée à l’aller.",
+      "essai": "Faire tomber une structure puis revenir depuis l’autre rive.",
+      "limite": "Une destruction purement décorative ne crée pas d’accès."
+    }
+  }
+}

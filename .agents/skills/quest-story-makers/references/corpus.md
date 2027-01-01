@@ -1,6 +1,6 @@
 # Corpus de missions jouables
 
-**2 273 situations jouables dans 330 jeux, 464 liens sources distincts.** Spoilers. M01 à M510 disposent d’une analyse individuelle. Les liens sur les titres conduisent aux guides, wikis ou entretiens qui documentent les actions. Les noms reprennent ceux des sources ou, pour une activité sans quête formelle, un intitulé descriptif. La dernière colonne et les mots-clés sont des analyses de conception. Cet échantillon ne mesure ni la popularité ni le taux de complétion des missions.
+**5 070 situations jouables dans 511 jeux, 645 liens sources distincts.** Spoilers. M01 à M510 disposent d’une analyse individuelle. Les liens sur les titres conduisent aux guides, wikis ou entretiens qui documentent les actions. Les noms reprennent ceux des sources ou, pour une activité sans quête formelle, un intitulé descriptif. La dernière colonne et les mots-clés sont des analyses de conception. Cet échantillon ne mesure ni la popularité ni le taux de complétion des missions.
 
 Les termes « principale », « secondaire », « journalière » indiquent une place dans le jeu. **FedEx** décrit une mécanique transversale de récupération, transport ou remise à un destinataire. Une commande principale peut être une FedEx. Une collecte sans remise, une escorte et une recherche ne le sont pas automatiquement.
 
@@ -12,11 +12,55 @@ Les termes « principale », « secondaire », « journalière » indiquent une 
 | [M34 à M44 · Variations](#variations) | Échelle, humour, métier, duel, détournement d’objet, escorte et pilotage en équipe |
 | [M45 à M50 · Maîtrise](#maîtrise) | Outil, déduction, connaissance, coordination, rôle social et boss |
 
+## Nouveaux cahiers · M2274 à M5070
+
+Les 35 cahiers de la V5 apportent 2 797 situations dans 181 jeux supplémentaires. Les cas M2274 à M3203 couvrent principalement l’aventure et la découverte. M3204 à M4133 privilégient action, infiltration et stratégie. M4134 à M5063 proposent des jeux de rôle, des simulations et de la survie. Enfin, M5064 à M5070 comparent sept chargements de format différent. Lire les [neuf analyses supplémentaires](../assets/etudes.json) et [les essais proposés](comite.md) pour transposer un procédé original.
+
+Un lien par groupe peut conduire à un parcours complet ou à son sommaire. Les titres français servent de repères et les commentaires proposent une interprétation. Une simple prise de clef pour soi ne suffit pas à compter comme remise. Lors de la relecture, les cas où le transfert est incertain restent consultables même sans l’étiquette FedEx.
+
+| Situations | Jeux |
+| --- | --- |
+| [M2274 à M2369](cahier-v5-av-01.md) | The Secret of Monkey Island, Monkey Island 2: LeChuck’s Revenge, The Curse of Monkey Island, Return to Monkey Island, Day of the Tentacle, Sam & Max Hit the Road |
+| [M2370 à M2465](cahier-v5-av-02.md) | Grim Fandango, Full Throttle, Indiana Jones and the Fate of Atlantis, The Dig, Broken Sword: The Shadow of the Templars, Broken Sword II: The Smoking Mirror |
+| [M2466 à M2561](cahier-v5-av-03.md) | Syberia, Syberia II, The Longest Journey, Machinarium, Myst, Riven (2024) |
+| [M2562 à M2657](cahier-v5-av-04.md) | Myst III: Exile, Myst IV: Revelation, Myst V: End of Ages, Obduction, The Room, The Room Two |
+| [M2658 à M2753](cahier-v5-av-05.md) | The Room Three, The Room: Old Sins, Monument Valley, Gorogoa, The Witness, Return of the Obra Dinn |
+| [M2754 à M2843](cahier-v5-av-06.md) | Portal, Portal 2, Baba Is You, The Talos Principle, Fez, Braid |
+| [M2844 à M2933](cahier-v5-av-07.md) | Limbo, Cocoon, Hollow Knight, Ori and the Blind Forest: Definitive Edition, Ori and the Will of the Wisps, Metroid Dread |
+| [M2934 à M3023](cahier-v5-av-08.md) | Super Metroid, Metroid Fusion, A Hat in Time, Banjo-Kazooie, Banjo-Tooie, Psychonauts |
+| [M3024 à M3113](cahier-v5-av-09.md) | Psychonauts 2, A Short Hike, TOEM, Chicory: A Colorful Tale, Spiritfarer, Alba: A Wildlife Adventure |
+| [M3114 à M3203](cahier-v5-av-10.md) | Lil Gator Game, Donut County, Unpacking, Life is Strange, Life is Strange: Before the Storm, Life is Strange: True Colors |
+| [M3204 à M3283](cahier-v5-act-01.md) | Grand Theft Auto III, Grand Theft Auto: Liberty City Stories, Grand Theft Auto: Vice City Stories, Grand Theft Auto: Chinatown Wars, Bully |
+| [M3284 à M3363](cahier-v5-act-02.md) | Red Dead Redemption, Mafia: Definitive Edition, Mafia II, Mafia III, L.A. Noire |
+| [M3364 à M3443](cahier-v5-act-03.md) | Sleeping Dogs, Saints Row (2006), Saints Row 2, Saints Row: The Third, Saints Row IV |
+| [M3444 à M3523](cahier-v5-act-04.md) | Just Cause 2, Just Cause 3, Just Cause 4, Watch Dogs, Watch Dogs: Legion |
+| [M3524 à M3603](cahier-v5-act-05.md) | Assassin’s Creed, Assassin’s Creed Brotherhood, Assassin’s Creed III, Assassin’s Creed Liberation, Assassin’s Creed Rogue |
+| [M3604 à M3683](cahier-v5-act-06.md) | Assassin’s Creed Unity, Dishonored, Thief: The Dark Project, Thief II: The Metal Age, Thief: Deadly Shadows |
+| [M3684 à M3758](cahier-v5-act-07.md) | Thief (2014), Deathloop, Metal Gear Solid, Metal Gear Solid 2, Metal Gear Solid 3 |
+| [M3759 à M3833](cahier-v5-act-08.md) | Metal Gear Solid 4, Hitman: Codename 47, Hitman: Contracts, Hitman 2 (2018), Hitman 3 |
+| [M3834 à M3908](cahier-v5-act-09.md) | GoldenEye 007, Perfect Dark, TimeSplitters 2, TimeSplitters: Future Perfect, Left 4 Dead |
+| [M3909 à M3983](cahier-v5-act-10.md) | Left 4 Dead 2, Payday 2, Payday 3, Battlefield: Bad Company, Medal of Honor: Airborne |
+| [M3984 à M4058](cahier-v5-act-11.md) | DOOM (1993), DOOM II, Quake, Quake II, Return to Castle Wolfenstein |
+| [M4059 à M4133](cahier-v5-act-12.md) | Age of Empires, Age of Empires II, Age of Empires III, Age of Mythology, Command & Conquer (1995) |
+| [M4134 à M4213](cahier-v5-jdr-01.md) | Pokémon Legends: Arceus, Pokémon Legends: Z-A, Disney Dreamlight Valley, Animal Crossing: New Horizons, My Time at Sandrock |
+| [M4214 à M4293](cahier-v5-jdr-02.md) | Harvest Moon: Light of Hope, Rune Factory 4, Coral Island, New Pokémon Snap, Dragon Quest VIII |
+| [M4294 à M4373](cahier-v5-jdr-03.md) | Dragon Quest III HD-2D Remake, Dragon Quest Builders 2, Dragon Quest Builders, Dragon Quest Treasures, Golden Sun: The Lost Age |
+| [M4374 à M4453](cahier-v5-jdr-04.md) | EarthBound, Super Mario RPG, Paper Mario: The Thousand-Year Door, Paper Mario, Mario & Luigi: Superstar Saga |
+| [M4454 à M4533](cahier-v5-jdr-05.md) | Secret of Mana, Chrono Cross, Baldur’s Gate II, Neverwinter Nights, Planescape: Torment |
+| [M4534 à M4612](cahier-v5-jdr-06.md) | Pillars of Eternity II: Deadfire, Star Wars: Knights of the Old Republic II, Gothic II, Gothic 3, Risen |
+| [M4613 à M4688](cahier-v5-jdr-07.md) | The Outer Worlds, The Long Dark, Grounded, Green Hell, The Forest |
+| [M4689 à M4763](cahier-v5-jdr-08.md) | Valheim, Pokémon: Let’s Go, Pikachu! / Évoli!, Pokémon HeartGold / SoulSilver, Pokémon Emerald, Pokémon Brilliant Diamond / Shining Pearl |
+| [M4764 à M4838](cahier-v5-jdr-09.md) | Pokémon Black / White, Pokémon X / Y, Pokémon Sun / Moon, Pokémon Sword / Shield, Pokémon Scarlet / Violet |
+| [M4839 à M4913](cahier-v5-jdr-10.md) | Pokémon Black 2 / White 2, Final Fantasy, Final Fantasy IV, Final Fantasy X-2, Final Fantasy XIII |
+| [M4914 à M4988](cahier-v5-jdr-11.md) | Bravely Default, Xenoblade Chronicles: Definitive Edition, Dungeons & Dragons Online, Rune Factory 5, Dave the Diver |
+| [M4989 à M5063](cahier-v5-jdr-12.md) | Dredge, Potion Permit, Fae Farm, Roots of Pacha, Wild Hearts |
+| [M5064 à M5070](cahier-v5-fret.md) | Death Stranding 2: On the Beach |
+
 ## Cahiers par jeu · M511 à M2273
 
-Les 26 cahiers suivants ajoutent **1 763 situations**. On y trouve des missions nommées, des objectifs, des séquences jouables, des niveaux, des patrons de contrats et des défis de simulation. Le total ne représente donc pas 2 273 quêtes scénarisées autonomes. Les titres français peuvent être descriptifs. Une campagne additionnelle vendue avec le même jeu peut figurer dans un groupe séparé, comme Bowser’s Fury rattachée à Super Mario 3D World.
+Les 26 cahiers suivants ajoutent **1 763 situations**. On y trouve des missions nommées, des objectifs, des séquences jouables, des niveaux, des patrons de contrats et des défis de simulation. Chaque ligne correspond à une situation, parfois à l’intérieur d’une quête plus longue. Les titres français peuvent être descriptifs. Une campagne additionnelle vendue avec le même jeu peut figurer dans un groupe séparé, comme Bowser’s Fury rattachée à Super Mario 3D World.
 
-Le lien du jeu ouvre une source, parfois le sommaire d’un guide dont les sous-pages détaillent les étapes. Les gestes résument une possibilité de jeu. L’analyse, le statut et les thèmes sont communs au groupe. « Mixte » indique que les objectifs n’occupent pas tous la même place dans l’histoire. La mention FedEx est attribuée au niveau du cas. Les **122 cas FedEx** concernent l’ensemble du corpus. Pour un détail de mécanique ou de version important, vérifier la section correspondante avant de s’y fier.
+Le lien du jeu ouvre une source, parfois le sommaire d’un guide dont les sous-pages détaillent les étapes. Les gestes résument une possibilité de jeu. L’analyse, le statut et les thèmes sont communs au groupe. « Mixte » indique que les objectifs n’occupent pas tous la même place dans l’histoire. La mention FedEx est attribuée au niveau du cas. Les **442 cas FedEx** concernent l’ensemble du corpus. Pour un détail de mécanique ou de version important, vérifier la section correspondante avant de s’y fier.
 
 Consulter aussi [13 diagnostics, corrections proposées et essais](../assets/critiques.json). Ils sont comptés séparément. Éviter de prendre une critique ou une solution pour un sondage des joueurs.
 

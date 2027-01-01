@@ -1,0 +1,74 @@
+[
+  {
+    "incident": "Infiltration découverte",
+    "reprise": "Rejoindre les coulisses par les loges en profitant du mouvement des spectateurs.",
+    "trace": "Les ouvreuses reconnaissent le déguisement aux entrées suivantes.",
+    "limite": "Conserver une voie hors de vue."
+  },
+  {
+    "incident": "Fourgon perdu",
+    "reprise": "Intercepter la relève ou recueillir le témoignage du cocher.",
+    "trace": "Le trajet et la lettre du fort reviennent à l’audience.",
+    "limite": "Le captif ne doit pas se trouver ailleurs en même temps."
+  },
+  {
+    "incident": "Ravitaillement abîmé",
+    "reprise": "Répartir la part sauvée entre la radio et l’infirmerie.",
+    "trace": "Un service reste actif pendant la nuit.",
+    "limite": "Autoriser la réparation si le joueur dispose des pièces."
+  },
+  {
+    "incident": "Photo inexploitable",
+    "reprise": "Retourner la caméra vers le reflet qui a masqué la scène et retrouver un témoin.",
+    "trace": "La preuve passe d’une image à une déposition contestable.",
+    "limite": "Ne pas révéler ce que le témoin ne pouvait percevoir."
+  },
+  {
+    "incident": "Champion battu",
+    "reprise": "Devenir second du vainqueur et lui conseiller un rythme pour la finale.",
+    "trace": "Le champion peut adopter une habitude du joueur.",
+    "limite": "Garder le classement et la faculté de quitter le tournoi."
+  },
+  {
+    "incident": "Abri détruit",
+    "reprise": "Suivre les habitants qui embarquent un ancien moulin sur des barges.",
+    "trace": "Une île mobile remplace le marché du vieux port.",
+    "limite": "Prévenir du danger avant la destruction irréversible."
+  },
+  {
+    "incident": "Négociation rompue",
+    "reprise": "Protéger le retour des délégués que la foule juge responsables.",
+    "trace": "Le délégué sauvé peut rouvrir le dialogue sur un seul point.",
+    "limite": "Une hostilité générale n’efface pas les liens personnels."
+  },
+  {
+    "incident": "Monture en fuite",
+    "reprise": "Observer ses détours et rejoindre le troupeau qu’elle a entendu.",
+    "trace": "Le troupeau devient un repère de migration saisonnière.",
+    "limite": "Ne pas compter sur une monture déjà morte."
+  },
+  {
+    "incident": "Signal trop tôt",
+    "reprise": "Exploiter la fausse alerte pour détourner le trafic vers un quai vide.",
+    "trace": "Le quartier ne croit plus au même signal lors de la patrouille suivante.",
+    "limite": "Ne modifier que les témoins joignables."
+  },
+  {
+    "incident": "Atterrissage manqué",
+    "reprise": "Glisser sur le toit du train et décrocher à la gare suivante.",
+    "trace": "La voile déchirée impose une sortie terrestre.",
+    "limite": "Éviter une boucle de chutes au rechargement."
+  },
+  {
+    "incident": "Sauvetage interrompu",
+    "reprise": "Choisir entre dégager le matériel de levage ou faire flotter une coque sous la charge.",
+    "trace": "La personne secourue compense sa blessure dans un geste quotidien.",
+    "limite": "Assumer la perte si aucun secours n’est possible."
+  },
+  {
+    "incident": "Discours raté",
+    "reprise": "Rendre le micro à la salle et construire un témoignage à plusieurs voix.",
+    "trace": "Les versions incompatibles sont entendues à la réunion suivante.",
+    "limite": "Une réaction amusante suffit si le passage était léger."
+  }
+]

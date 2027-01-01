@@ -1,0 +1,146 @@
+[
+  {
+    "id": "arme",
+    "titre": "L’arme du guet",
+    "etapes": [
+      {
+        "verbe": "rejoindre",
+        "objet": "le fort",
+        "secondes": 92
+      },
+      {
+        "verbe": "ramasser",
+        "objet": "le sabre"
+      },
+      {
+        "verbe": "retourner",
+        "objet": "la caserne",
+        "secondes": 85
+      },
+      {
+        "verbe": "livrer",
+        "objet": "le sabre"
+      }
+    ],
+    "reponses": {}
+  },
+  {
+    "id": "mallette",
+    "titre": "L’ordonnance perdue",
+    "etapes": [
+      {
+        "verbe": "aller",
+        "objet": "la clinique"
+      },
+      {
+        "verbe": "récupérer",
+        "objet": "la mallette"
+      },
+      {
+        "verbe": "revenir",
+        "objet": "les quais"
+      },
+      {
+        "verbe": "remettre",
+        "objet": "les ordonnances"
+      }
+    ],
+    "reponses": {}
+  },
+  {
+    "id": "cage",
+    "titre": "Réveil au large",
+    "etapes": [
+      {
+        "verbe": "rejoindre",
+        "objet": "la passe",
+        "mecanique": "lire le vent"
+      },
+      {
+        "verbe": "récupérer",
+        "objet": "la cage",
+        "mecanique": "harponner la bouée"
+      },
+      {
+        "verbe": "revenir",
+        "objet": "le port",
+        "mecanique": "stabiliser le tangage",
+        "changement": "L’animal se réveille et passe sur le bord opposé à chaque virage."
+      },
+      {
+        "verbe": "remettre",
+        "objet": "la cage",
+        "mecanique": "relâcher ou montrer"
+      }
+    ],
+    "reponses": {
+      "plaisir": "Virer juste assez tôt pour que le poids de la bête ramène la coque à plat.",
+      "ruse": "Le bastingage du bateau rival peut servir de butée.",
+      "direct": "Si la bête est déjà libre, le pêcheur reconnaît la marque de la cage sur sa nageoire."
+    }
+  },
+  {
+    "id": "registre",
+    "titre": "Les enfants absents",
+    "etapes": [
+      {
+        "verbe": "compter",
+        "objet": "les manteaux",
+        "repetition": 12
+      }
+    ],
+    "reponses": {}
+  },
+  {
+    "id": "cloche",
+    "titre": "Le coup manquant",
+    "etapes": [
+      {
+        "verbe": "compter",
+        "objet": "les coups du beffroi",
+        "repetition": 4,
+        "deduction": "Le battant absent situe la cloche dont le câble libérera la barque."
+      },
+      {
+        "verbe": "tirer",
+        "objet": "le câble muet"
+      }
+    ],
+    "reponses": {}
+  },
+  {
+    "id": "rappel",
+    "titre": "Le troisième rappel",
+    "etapes": [
+      {
+        "verbe": "répéter",
+        "objet": "la chute à deux",
+        "changement": "Un signal de la main passe de la répétition au danger réel."
+      },
+      {
+        "verbe": "hisser",
+        "objet": "le capitaine"
+      },
+      {
+        "verbe": "basculer",
+        "objet": "le cadre"
+      },
+      {
+        "verbe": "lâcher",
+        "objet": "la main d’Alma",
+        "mecanique": "interpréter un signal tactile"
+      }
+    ],
+    "reponses": {
+      "cause": "Les machinistes descendent la barque si on leur en laisse le temps.",
+      "plaisir": "Faire coïncider le jeu des acteurs et la fuite sous les yeux du parterre.",
+      "lieu": "Le faux plancher permet de sortir par le canal sous la scène.",
+      "regle": "Les accessoires de la scène restent utilisables au lever de rideau. Voir rappel.json, galerie et scène.",
+      "intime": "La pression dans la paume remplace le salut du soir, puis revient chez Noée.",
+      "direct": "Les machinistes peuvent avoir déjà sorti Alma sans nous.",
+      "detour": "Depuis la roue du roi, atteindre le lustre avant la patrouille.",
+      "trace": "La brèche créée par la chute du décor devient un jardin.",
+      "ruse": "La clef du ponton peut aussi bloquer le fourgon."
+    }
+  }
+]

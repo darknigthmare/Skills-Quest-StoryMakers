@@ -1,0 +1,65 @@
+[
+  {
+    "cas": "M01",
+    "source": "https://witcher3.gameslantern.com/quests/family-matters",
+    "force": "Le rituel change la manière d’escorter. Le soin porté à la créature met à l’épreuve ce que l’on pense de celui qui la porte.",
+    "piege": "Une longue marche où le joueur ne pourrait que suivre retirerait cette responsabilité.",
+    "test": "Donner au protecteur une cadence, puis faire varier la distance à laquelle le joueur peut encore intervenir. Rejouer sans dialogue."
+  },
+  {
+    "cas": "M04",
+    "source": "https://reyn.gg/cyberpunk/quests/the-pickup",
+    "force": "Le mode de paiement est déjà une prise de position. Une décision prise avant la transaction peut transformer la sortie du lieu.",
+    "piege": "Un choix de dialogue final risque de rendre la préparation interchangeable.",
+    "test": "Retirer l’option la plus coûteuse. Vérifier que la préparation change encore l’identité de qui tient la porte au retour."
+  },
+  {
+    "cas": "M07",
+    "source": "https://bg3.wiki/wiki/Find_the_Missing_Shipment",
+    "force": "La possibilité d’ouvrir un colis fait de la confidentialité un acte volontaire. Les convoyeurs ont aussi une façon de s’en sortir.",
+    "piege": "Un scellé impossible à briser annulerait la tentation. Une sanction inexplicable la ferait paraître arbitraire.",
+    "test": "Prototyper quatre arrivées avec le colis intact, ouvert, absent ou livré par un tiers. Faire réagir quelqu’un qui peut voir le sceau."
+  },
+  {
+    "cas": "M08",
+    "source": "https://www.playstationtrophies.org/game/fallout-new-vegas/trophy/21858-come-fly-with-me.html",
+    "force": "L’approvisionnement autorise plusieurs compétences avant de devenir un spectacle collectif. Le sort des bénéficiaires donne son sens au détour.",
+    "piege": "Une pièce sans autre moyen d’obtention bloque une résolution pourtant compatible avec le rôle choisi.",
+    "test": "Donner à la dernière pièce une valeur d’usage locale. Jouer l’échange, le prêt et le départ sans elle. Montrer la conséquence depuis le poste de commande."
+  },
+  {
+    "cas": "M35",
+    "source": "https://www.gamepressure.com/red-dead-redemption-2/a-quiet-time/z1b7a7",
+    "force": "La recherche d’un ami devient une plaisanterie sur la perception du héros. Le joueur poursuit un but familier avec des repères de moins en moins fiables.",
+    "piege": "Retirer toute orientation peut faire durer le gag au-delà de son effet.",
+    "test": "Conserver un indice sonore stable dans la confusion, accessible aussi visuellement. Comparer une seule méprise avec trois reprises."
+  },
+  {
+    "cas": "M47",
+    "source": "https://www.outer-wilds.wiki/fr/exploration/outer-wilds-quantum-moon",
+    "force": "Une connaissance transforme un obstacle sans modification de l’inventaire. La personne qui a compris peut agir avant de rencontrer l’explication.",
+    "piege": "Une porte commandée par un marqueur de quête ferait disparaître le plaisir d’avoir deviné.",
+    "test": "Permettre de stabiliser une passerelle observée par un miroir. La franchir dès le départ puis après l’apprentissage de la règle."
+  },
+  {
+    "cas": "M166",
+    "source": "https://samurai-gamers.com/prey/main-mission-walkthrough-detour/",
+    "force": "Une procédure de laboratoire devient une décision morale, parce qu’une personne attend réellement de l’autre côté de la vitre.",
+    "piege": "Une récompense affichée trop tôt détourne l’attention de celui dont on décide du sort.",
+    "test": "Montrer la réaction du sujet avant le contenu du dépôt. Vérifier ce que devient la scène si la porte a déjà été ouverte."
+  },
+  {
+    "cas": "M506",
+    "source": "https://discoelysium.wiki.gg/wiki/Karaoke",
+    "force": "Le test change la prestation et sa réception. Même un échec expose pleinement le personnage au regard des autres.",
+    "piege": "Une nouvelle tentative immédiate sans souvenir collectif réduirait l’embarras à un contretemps technique.",
+    "test": "Après un discours raté, laisser une personne défendre le fond et une autre se souvenir seulement du trac. Revenir le lendemain."
+  },
+  {
+    "cas": "M1379",
+    "source": "https://kingdomcomedeliverance.wiki.gg/wiki/Mightier_than_the_Sword",
+    "force": "La compétence acquise change la lecture du monde. Une leçon a de la valeur si l’on a déjà éprouvé la difficulté qu’elle résout.",
+    "piege": "Une série d’exercices identiques ajouterait de l’attente entre l’apprentissage et son usage.",
+    "test": "Revenir à un contrat signé plus tôt. Donner au joueur un moyen de contester une clause devenue intelligible sans lui imposer un détour."
+  }
+]

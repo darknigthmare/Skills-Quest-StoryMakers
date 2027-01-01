@@ -1,6 +1,6 @@
-# Cent archétypes de missions
+# 250 archétypes de missions
 
-Dix familles de dix situations jouables. Les cas M renvoient à un procédé voisin dans le [corpus](corpus.md). Les archétypes sont originaux. Une analogie ne signifie pas que le jeu cité contient la scène décrite.
+Vingt-cinq familles de dix situations jouables. Les cas M renvoient à un procédé voisin dans le [corpus](corpus.md). Les archétypes sont originaux. Une analogie ne signifie pas que le jeu cité contient la scène décrite.
 
 | Famille | Identifiants | Verbes dominants |
 | --- | --- | --- |
@@ -14,6 +14,9 @@ Dix familles de dix situations jouables. Les cas M renvoient à un procédé voi
 | Conduire et poursuivre | A071 à A080 | piloter, anticiper, conduire |
 | Survivre et gérer | A081 à A090 | construire, répartir, évacuer |
 | Événements et alliances | A091 à A100 | arbitrer, s’adapter, improviser |
+| [Énigmes, exploration, déduction, théâtre et comédie](formes-exploration.md) | A101 à A150 | Observer, expérimenter et détourner |
+| [Escouades, exfiltration, bastions, pilotage et course](formes-action.md) | A151 à A200 | Coordonner et prendre l’avantage |
+| [Livraisons, liens, échecs, héritages et récits croisés](formes-revers.md) | A201 à A250 | Transmettre et rebondir |
 
 ## Choisir et combiner
 

@@ -1,0 +1,32 @@
+{
+  "observations": [
+    {
+      "lecon": "contretemps",
+      "preuve": "modele",
+      "resultat": "confirme",
+      "session": "rappel-5",
+      "note": "Refus au prologue"
+    },
+    {
+      "lecon": "signe",
+      "preuve": "modele",
+      "resultat": "confirme",
+      "session": "rappel-5",
+      "note": "Geste appris et transmis"
+    },
+    {
+      "lecon": "revers",
+      "preuve": "modele",
+      "resultat": "confirme",
+      "session": "rappel-5",
+      "note": "Transfert et raccourci"
+    },
+    {
+      "lecon": "objet",
+      "preuve": "modele",
+      "resultat": "confirme",
+      "session": "rappel-5",
+      "note": "Autre usage de la clef déjà volée"
+    }
+  ]
+}

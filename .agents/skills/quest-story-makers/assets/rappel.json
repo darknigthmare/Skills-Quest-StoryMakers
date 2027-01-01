@@ -1,0 +1,1276 @@
+{
+  "titre": "Le troisième rappel",
+  "version": "rappel-5.1",
+  "entrees": {
+    "soir": {
+      "titre": "Depuis le prologue",
+      "scene": "loge",
+      "temps": 0,
+      "faits": []
+    },
+    "iles": {
+      "titre": "L’extension seule",
+      "scene": "phares",
+      "temps": 8,
+      "faits": [
+        "inconnu"
+      ]
+    }
+  },
+  "exclusifs": [
+    [
+      "partie",
+      "prise",
+      "morte",
+      "inconnu"
+    ],
+    [
+      "ami",
+      "seul"
+    ],
+    [
+      "aveu",
+      "secret"
+    ],
+    [
+      "allie",
+      "neutralise"
+    ],
+    [
+      "legende",
+      "censure"
+    ]
+  ],
+  "calendrier": [
+    {
+      "a": 2,
+      "sauf": [
+        "neutralise",
+        "allie"
+      ],
+      "ajoute": [
+        "fouille"
+      ],
+      "texte": "Deux uniformes entrent dans la salle. L’un s’assoit à la place du souffleur."
+    },
+    {
+      "a": 2,
+      "si": [
+        "allie"
+      ],
+      "ajoute": [
+        "vide"
+      ],
+      "texte": "Le capitaine envoie sa patrouille attendre à l’embarcadère. La loge d’honneur reste vide."
+    },
+    {
+      "a": 3,
+      "sauf": [
+        "partie",
+        "prise",
+        "morte",
+        "retard"
+      ],
+      "ajoute": [
+        "trappe"
+      ],
+      "texte": "Sans attendre ton signal, les machinistes démontent la trappe et descendent leur barque dans la fosse."
+    },
+    {
+      "a": 4,
+      "si": [
+        "trappe"
+      ],
+      "sauf": [
+        "partie",
+        "prise",
+        "morte",
+        "retard"
+      ],
+      "ajoute": [
+        "partie",
+        "troupe"
+      ],
+      "texte": "La troupe passe à l’action. Une barque traverse le canal sous la scène avec Alma à bord."
+    },
+    {
+      "a": 4,
+      "si": [
+        "retard"
+      ],
+      "sauf": [
+        "partie",
+        "prise",
+        "morte"
+      ],
+      "ajoute": [
+        "prise"
+      ],
+      "texte": "Le rideau de fer tombe. Les hommes du préfet emmènent Alma à la douane, toujours en costume."
+    },
+    {
+      "a": 6,
+      "si": [
+        "prise"
+      ],
+      "ajoute": [
+        "transfert"
+      ],
+      "texte": "Les gardes changent le trajet du fourgon. Sur le quai, une enfant dessine sa direction dans la poussière."
+    },
+    {
+      "a": 8,
+      "si": [
+        "partie"
+      ],
+      "sauf": [
+        "affiche"
+      ],
+      "ajoute": [
+        "censure"
+      ],
+      "texte": "La préfecture fait gratter le nom d’Alma sur les affiches. On distingue encore le creux des lettres."
+    },
+    {
+      "a": 8,
+      "si": [
+        "partie",
+        "affiche"
+      ],
+      "ajoute": [
+        "legende"
+      ],
+      "texte": "La foule recouvre l’affiche d’empreintes de mains. Les policiers renoncent à la décrocher."
+    },
+    {
+      "a": 8,
+      "si": [
+        "morte"
+      ],
+      "ajoute": [
+        "deuil"
+      ],
+      "texte": "Les théâtres des îles jouent un acte sans comédien. La lettre d’Alma passe de main en main."
+    }
+  ],
+  "scenes": {
+    "loge": {
+      "chapitre": "Prologue · Les cintres",
+      "titre": "Une épingle entre les dents",
+      "minutes": 3,
+      "rythme": [
+        0,
+        2,
+        1,
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "texte": "Tu règles les chutes du théâtre flottant. Ce soir, Alma doit mourir en scène. Le préfet a fait réserver la première rangée pour l’arrêter au salut. Une liste d’arrestations sert de patron à la manche d’Alma. Au verso, tu lis le nom du capitaine. Alma te tend sa main gauche. « Si je serre deux fois, tu me lâches. Même si j’ai peur. »",
+      "actions": [
+        {
+          "id": "main",
+          "vers": "galerie",
+          "duree": 1,
+          "ajoute": [
+            "ami"
+          ],
+          "texte": "Répéter la chute avec elle jusqu’à sentir les deux pressions.",
+          "effet": "Au troisième essai, elle te chatouille la paume. Tu la lâches pour de vrai. Elle rit au fond du filet."
+        },
+        {
+          "id": "seul",
+          "vers": "galerie",
+          "duree": 1,
+          "ajoute": [
+            "seul"
+          ],
+          "texte": "Lui laisser le choix du moment et gagner les cintres en solitaire.",
+          "effet": "« Tu sauras quand ce sera le bon. » Elle recoud seule sa manche déchirée."
+        },
+        {
+          "id": "attendre",
+          "vers": "retour",
+          "duree": 4,
+          "texte": "Rendre ton brassard et laisser la troupe jouer sans toi.",
+          "effet": "Depuis la digue, tu vois ce que l’on n’aperçoit jamais du parterre."
+        }
+      ]
+    },
+    "galerie": {
+      "chapitre": "Acte I · La fausse mort",
+      "titre": "Un balcon au-dessus de l’eau",
+      "minutes": 4,
+      "rythme": [
+        1,
+        4,
+        0,
+        2,
+        3,
+        1,
+        2,
+        1
+      ],
+      "texte": "Le capitaine garde la clef du ponton au ruban de sa longue-vue. Sous ses bottes, la passerelle dessert le décor du supplice. Le roi de carton attend sur sa roue.",
+      "actions": [
+        {
+          "id": "clef",
+          "vers": "scene",
+          "duree": 1,
+          "ajoute": [
+            "clef"
+          ],
+          "texte": "Subtiliser le ruban en faisant pivoter la longue-vue vers la scène.",
+          "effet": "À travers la lentille, le capitaine ne voit plus que la couronne du roi."
+        },
+        {
+          "id": "connivence",
+          "vers": "scene",
+          "duree": 1,
+          "ajoute": [
+            "allie"
+          ],
+          "texte": "Montrer au capitaine son propre nom sur la liste des prochaines arrestations.",
+          "effet": "Il plie la feuille, la glisse dans son chapeau. « Je quitte le pays avec vous. »"
+        },
+        {
+          "id": "couper",
+          "vers": "scene",
+          "duree": 1,
+          "ajoute": [
+            "ruine"
+          ],
+          "texte": "Abattre le décor sur la passerelle pour couper la route aux gardes.",
+          "effet": "Les marches volent en éclats. Le décor bouche aussi la voie par laquelle tu comptais sortir."
+        },
+        {
+          "id": "filer",
+          "vers": "scene",
+          "duree": 1,
+          "ajoute": [
+            "neutralise"
+          ],
+          "texte": "Enfermer le capitaine dans la nacelle et hisser celle-ci hors de portée.",
+          "effet": "Son sifflet tombe dans le canal. Au parterre, on applaudit l’entrée du nouveau personnage."
+        },
+        {
+          "id": "saut",
+          "vers": "fil",
+          "duree": 1,
+          "ajoute": [
+            "roue"
+          ],
+          "texte": "Prendre appui sur la roue du roi et traverser la scène avant le lever de rideau.",
+          "effet": "La roue t’emporte trop loin. Alma bondit sur le même essieu pour faire contrepoids."
+        }
+      ],
+      "details": [
+        {
+          "si": [
+            "ami"
+          ],
+          "texte": "D’en bas, deux petits coups frappent la semelle de ta botte."
+        }
+      ]
+    },
+    "scene": {
+      "chapitre": "Acte I · La fausse mort",
+      "titre": "Le couteau de bois",
+      "minutes": 5,
+      "rythme": [
+        3,
+        3,
+        2,
+        4,
+        5,
+        3,
+        1,
+        3
+      ],
+      "texte": "Le faux bourreau lève le bras. Alma ouvre les mains. Sous la scène, on cogne déjà contre les planches. Un seul coup de talon suffirait à rompre le plancher truqué.",
+      "actions": [
+        {
+          "id": "chute",
+          "vers": "fil",
+          "duree": 0,
+          "si": [
+            "ami"
+          ],
+          "texte": "Saisir sa main et prendre ensemble l’élan derrière le cadre.",
+          "effet": "Elle ne serre qu’une fois. Elle garde la seconde pour le vide."
+        },
+        {
+          "id": "ponton",
+          "vers": "retour",
+          "duree": 2,
+          "si": [
+            "clef"
+          ],
+          "sauf": [
+            "ruine"
+          ],
+          "ajoute": [
+            "partie"
+          ],
+          "texte": "Ouvrir le ponton sans attendre l’ordre de fuite. Sortir au bras de la condamnée.",
+          "effet": "Les deux ouvreuses s’inclinent comme devant un couple de spectateurs pressés."
+        },
+        {
+          "id": "uniforme",
+          "vers": "retour",
+          "duree": 2,
+          "si": [
+            "allie"
+          ],
+          "ajoute": [
+            "partie",
+            "dette"
+          ],
+          "texte": "Faire passer Alma pour la prisonnière du capitaine.",
+          "effet": "Le capitaine donne son vrai nom au guichet. Quelqu’un vient de le noter."
+        },
+        {
+          "id": "plongeon",
+          "vers": "fil",
+          "duree": 0,
+          "si": [
+            "ruine"
+          ],
+          "texte": "Hisser une voile du décor et s’en servir pour rejoindre le câble par-dessus la brèche.",
+          "effet": "L’eau du canal tend la toile. La corde prend toute la charge."
+        },
+        {
+          "id": "forcer",
+          "vers": "douane",
+          "duree": 2,
+          "ajoute": [
+            "retard"
+          ],
+          "texte": "Faire céder le plancher tout de suite.",
+          "effet": "Le filet se prend dans les engrenages. Alma roule hors de ta portée.",
+          "echec": "Arrestation"
+        },
+        {
+          "id": "ombre",
+          "vers": "retour",
+          "duree": 2,
+          "texte": "Jouer le roi face à la salle et couvrir le bruit des machinistes.",
+          "effet": "Debout sur le trône, tu prononces la réplique d’Alma. Pour la première fois, le public te voit."
+        }
+      ],
+      "details": [
+        {
+          "si": [
+            "fouille"
+          ],
+          "texte": "Dans le trou du souffleur, la tête d’un soldat suit chacun de tes pas."
+        },
+        {
+          "si": [
+            "ruine"
+          ],
+          "texte": "La passerelle arrachée se balance au-dessus du canal. Le ponton est hors d’atteinte depuis le balcon."
+        },
+        {
+          "si": [
+            "clef"
+          ],
+          "texte": "La petite clef te pique la cuisse à travers la poche."
+        },
+        {
+          "si": [
+            "allie"
+          ],
+          "texte": "Depuis la loge, le capitaine tient la porte entrouverte."
+        }
+      ]
+    },
+    "fil": {
+      "chapitre": "Acte I · La fausse mort",
+      "titre": "La main ouverte",
+      "minutes": 3,
+      "rythme": [
+        5,
+        1,
+        2,
+        4,
+        5,
+        4,
+        1,
+        4
+      ],
+      "texte": "Vous pendez au câble du lustre. Un canot glisse sous la verrière. Les rameurs ont tendu une bâche entre eux. La roue mord le dernier tour de corde.",
+      "actions": [
+        {
+          "id": "lacher",
+          "vers": "retour",
+          "duree": 2,
+          "ajoute": [
+            "partie",
+            "confiance"
+          ],
+          "texte": "Ouvrir la main au passage du canot.",
+          "effet": "La bâche la renvoie en l’air. À la seconde retombée, un rameur reçoit ses deux bottes dans les bras."
+        },
+        {
+          "id": "retenir",
+          "vers": "douane",
+          "duree": 2,
+          "ajoute": [
+            "retard"
+          ],
+          "texte": "Remonter ensemble sur le balcon des loges.",
+          "effet": "À peine le pied posé, tu vois les uniformes de la douane refermer leur cercle.",
+          "echec": "Fuite manquée"
+        },
+        {
+          "id": "remonter",
+          "vers": "dessous",
+          "duree": 1,
+          "ajoute": [
+            "degat"
+          ],
+          "texte": "Couper le câble pour faire descendre le lustre jusque dans la fosse.",
+          "effet": "L’armature frappe la pierre. Tu sors de l’eau avec une poignée de perles et une manche vide.",
+          "echec": "Chute dans la fosse"
+        }
+      ],
+      "details": [
+        {
+          "si": [
+            "ami"
+          ],
+          "texte": "Deux pressions très nettes. Dans le vide, elle a tenu sa promesse."
+        },
+        {
+          "si": [
+            "seul"
+          ],
+          "texte": "Elle dit quelque chose que le public couvre en applaudissant."
+        }
+      ]
+    },
+    "dessous": {
+      "chapitre": "Acte I · La fausse mort",
+      "titre": "Le verre sous l’eau",
+      "minutes": 3,
+      "rythme": [
+        3,
+        3,
+        2,
+        4,
+        4,
+        1,
+        1,
+        4
+      ],
+      "texte": "Alma est coincée sous le lustre. Au-dessus de vous, les machinistes se ruent vers la fosse. Les bulles qui s’échappent de sa bouche remontent entre les pampilles.",
+      "actions": [
+        {
+          "id": "soulever",
+          "vers": "retour",
+          "duree": 1,
+          "ajoute": [
+            "partie",
+            "blessee"
+          ],
+          "texte": "Immerger le canot sous l’armature et le laisser remonter pour la soulever.",
+          "effet": "La coque se fend mais le lustre décolle. Alma recrache l’eau. Elle n’arrive plus à plier la main."
+        },
+        {
+          "id": "sortir",
+          "vers": "retour",
+          "duree": 1,
+          "ajoute": [
+            "morte"
+          ],
+          "texte": "Quitter la fosse avec les rameurs avant que le pont ne s’effondre.",
+          "effet": "Une fois le lustre remonté, le médecin décroche son médaillon. Il te le donne sans rien dire."
+        }
+      ]
+    },
+    "douane": {
+      "chapitre": "Acte II · Le jour se lève",
+      "titre": "Le théâtre ambulant",
+      "minutes": 5,
+      "rythme": [
+        5,
+        3,
+        1,
+        3,
+        4,
+        4,
+        2,
+        5
+      ],
+      "texte": "Le fourgon attend le dernier coup de cloche. Le roi de carton tient à peine sur ses roues. Des badauds réclament un salut.",
+      "actions": [
+        {
+          "id": "rouler",
+          "vers": "retour",
+          "duree": 2,
+          "ajoute": [
+            "partie",
+            "roue"
+          ],
+          "retire": [
+            "prise"
+          ],
+          "texte": "Pousser le roi devant les chevaux pour les arrêter et ouvrir la cellule par le toit.",
+          "effet": "Le roi s’effondre en saluant. Alma saute sur son dos, dans une pluie de confettis."
+        },
+        {
+          "id": "ecluse",
+          "vers": "retour",
+          "duree": 2,
+          "si": [
+            "clef"
+          ],
+          "ajoute": [
+            "partie"
+          ],
+          "retire": [
+            "prise"
+          ],
+          "texte": "Ouvrir le ponton au passage du fourgon et extraire Alma du véhicule immobilisé.",
+          "effet": "Le pont tourne. D’un côté les chevaux. De l’autre, Alma et toi."
+        },
+        {
+          "id": "attente",
+          "vers": "poursuite",
+          "duree": 2,
+          "texte": "Suivre discrètement le fourgon pour découvrir sa destination.",
+          "effet": "La pluie décolle les moustaches de ton déguisement."
+        }
+      ],
+      "details": [
+        {
+          "si": [
+            "clef"
+          ],
+          "texte": "La serrure du ponton porte la même ancre que la clef volée."
+        }
+      ]
+    },
+    "poursuite": {
+      "chapitre": "Acte II · Le jour se lève",
+      "titre": "L’île sans nom",
+      "minutes": 4,
+      "rythme": [
+        3,
+        3,
+        1,
+        3,
+        4,
+        0,
+        2,
+        3
+      ],
+      "texte": "Les feux du convoi bifurquent au large. Il reste une chaloupe de service attachée à la jetée.",
+      "actions": [
+        {
+          "id": "chenal",
+          "vers": "retour",
+          "duree": 1,
+          "si": [
+            "transfert"
+          ],
+          "ajoute": [
+            "partie",
+            "sillage"
+          ],
+          "retire": [
+            "prise"
+          ],
+          "texte": "Remonter le chenal et prendre le traversier de vitesse.",
+          "effet": "Dans la veste de la relève, tu récupères la chaîne d’Alma des mains du cocher. Au premier coude, tu défais ses fers."
+        },
+        {
+          "id": "temoin",
+          "vers": "retour",
+          "duree": 1,
+          "ajoute": [
+            "preuve"
+          ],
+          "texte": "Rester pour recueillir le témoignage du cocher.",
+          "effet": "Il écrit le nom du fort sur une affiche. « Si vous recommencez demain, je ferai semblant de ne pas vous voir. »"
+        }
+      ],
+      "details": [
+        {
+          "si": [
+            "transfert"
+          ],
+          "texte": "Le dessin de la petite fille reproduit le tracé du chenal court. Il n’est praticable qu’à marée haute."
+        }
+      ]
+    },
+    "retour": {
+      "chapitre": "Acte II · Le jour se lève",
+      "titre": "Le couvert de trop",
+      "minutes": 4,
+      "rythme": [
+        0,
+        1,
+        2,
+        5,
+        1,
+        0,
+        0,
+        0
+      ],
+      "texte": "Au petit matin, une soupe d’oignons fume au milieu du plateau. Les machinistes ont mis un couvert de trop. Personne n’a de chaise.",
+      "actions": [
+        {
+          "id": "afficher",
+          "vers": "phares",
+          "duree": 4,
+          "ajoute": [
+            "affiche",
+            "aveu"
+          ],
+          "texte": "Jouer la vraie fin gratuitement sur le port, devant les familles.",
+          "effet": "Les enfants apprennent les gestes avant les mots. Un petit roi de carton salue depuis le parapet."
+        },
+        {
+          "id": "taire",
+          "vers": "phares",
+          "duree": 4,
+          "ajoute": [
+            "secret"
+          ],
+          "texte": "Laisser le dernier acte en blanc et en confier les feuillets à la plus jeune rameuse.",
+          "effet": "Elle plie la feuille à la façon des marins pour y enfermer un peu d’air."
+        }
+      ],
+      "details": [
+        {
+          "si": [
+            "troupe"
+          ],
+          "texte": "« On avait prévu le coup depuis mardi », dit la cheffe des rameurs en défaisant sa tresse."
+        },
+        {
+          "si": [
+            "partie",
+            "ami"
+          ],
+          "sauf": [
+            "blessee"
+          ],
+          "texte": "Sous la table, deux doigts te serrent le poignet. Alma souffle sur sa cuillère pour masquer un sourire."
+        },
+        {
+          "si": [
+            "partie",
+            "blessee"
+          ],
+          "texte": "Alma soulève sa cuillère de la main droite. De la gauche elle cale le bol."
+        },
+        {
+          "si": [
+            "partie",
+            "seul"
+          ],
+          "sauf": [
+            "blessee"
+          ],
+          "texte": "Alma dessine sur la nappe le chemin qu’elle a dû inventer sans répétition."
+        },
+        {
+          "si": [
+            "partie"
+          ],
+          "sauf": [
+            "seul",
+            "ami"
+          ],
+          "texte": "Alma te demande si, de la digue, le faux sang se voyait bien."
+        },
+        {
+          "si": [
+            "prise"
+          ],
+          "texte": "Le cocher a laissé son exemplaire du programme sous le bol vide. Le nom du fort traverse le papier."
+        },
+        {
+          "si": [
+            "morte"
+          ],
+          "texte": "Une rameuse a posé le médaillon dans une soucoupe. Elle demande si tu veux qu’elle reste."
+        },
+        {
+          "si": [
+            "allie"
+          ],
+          "sauf": [
+            "dette"
+          ],
+          "texte": "Le capitaine ne s’est pas présenté au rendez-vous. Sa casquette flotte à côté d’une barque de pêche qui vient de perdre son filet."
+        },
+        {
+          "si": [
+            "dette"
+          ],
+          "texte": "La chaise manquante est à bord du bateau de la troupe. Le capitaine attend son passage depuis l’aube. Quand la sirène retentit, son siège reste vide."
+        }
+      ]
+    },
+    "phares": {
+      "chapitre": "Extension · Vingt ans après",
+      "titre": "Celle qui frappe à la porte",
+      "minutes": 4,
+      "rythme": [
+        1,
+        4,
+        2,
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      "texte": "Vingt ans ont passé depuis la représentation. Le préfet est tombé. Tu reviens aux îles pour la réouverture du théâtre. Noée, la fille d’Alma, t’accueille dans le costume du roi. « Je joue ma mère. Comment finissait son dernier acte ? »",
+      "actions": [
+        {
+          "id": "signe",
+          "vers": "salut",
+          "duree": 1,
+          "si": [
+            "ami",
+            "partie"
+          ],
+          "sauf": [
+            "blessee"
+          ],
+          "ajoute": [
+            "main"
+          ],
+          "texte": "Reprendre la chute avec Noée. Attendre la seconde pression avant de la lâcher.",
+          "effet": "Elle s’arrête. « Maman faisait ça pour traverser la rue. » Elle te fait recommencer, juste pour rire."
+        },
+        {
+          "id": "soin",
+          "vers": "salut",
+          "duree": 1,
+          "si": [
+            "blessee"
+          ],
+          "ajoute": [
+            "main"
+          ],
+          "texte": "Inverser les mains du duo et laisser Noée porter ton poids.",
+          "effet": "« Elle écrivait de la droite et dessinait de la gauche. J’ai toujours cru qu’elle l’avait choisi. »"
+        },
+        {
+          "id": "citer",
+          "vers": "audience",
+          "duree": 1,
+          "si": [
+            "preuve"
+          ],
+          "texte": "Porter l’affiche du cocher devant le conseil du port.",
+          "effet": "La déléguée reconnaît son écriture. C’était son grand-père."
+        },
+        {
+          "id": "casque",
+          "vers": "audience",
+          "duree": 1,
+          "si": [
+            "dette"
+          ],
+          "texte": "Donner le rôle du capitaine à son fils et lui confier la mise en scène de la fuite.",
+          "effet": "Il demande le silence pour lire la liste des personnes qui embarquèrent cette nuit-là."
+        },
+        {
+          "id": "vide",
+          "vers": "salut",
+          "duree": 1,
+          "si": [
+            "morte"
+          ],
+          "ajoute": [
+            "hommage"
+          ],
+          "texte": "Remettre le lustre sur le plateau et laisser la place de ta partenaire vide.",
+          "effet": "Depuis les galeries on entend le cliquetis de centaines de pendentifs que l’on ôte."
+        },
+        {
+          "id": "inventer",
+          "vers": "salut",
+          "duree": 1,
+          "ajoute": [
+            "nouvelle"
+          ],
+          "texte": "Laisser Noée écrire et jouer sa propre sortie de scène.",
+          "effet": "Elle fait asseoir le roi dans la salle, parmi le public. Le procès peut commencer."
+        },
+        {
+          "id": "archives",
+          "vers": "audience",
+          "duree": 1,
+          "si": [
+            "inconnu"
+          ],
+          "texte": "Reconstituer la dernière représentation à partir des billets et des places au balcon.",
+          "effet": "Au dos de chaque billet, un spectateur a dessiné sa fin. Pas deux identiques."
+        }
+      ],
+      "details": [
+        {
+          "si": [
+            "inconnu"
+          ],
+          "texte": "Tu n’as jamais rencontré sa mère. Une copie de la pièce s’arrête au milieu d’un geste. La seconde moitié des feuillets manque."
+        },
+        {
+          "si": [
+            "deuil"
+          ],
+          "texte": "Le médaillon d’Alma est devenu la poignée de la porte du théâtre."
+        },
+        {
+          "si": [
+            "dette"
+          ],
+          "texte": "Le fils du capitaine veut interdire la tournée. Son père a disparu avant le départ du bateau. Il en reste un nom sur la liste des arrestations et une signature au guichet."
+        },
+        {
+          "si": [
+            "censure"
+          ],
+          "texte": "Les affiches originales ne portent aucune distribution. Les habitants ont pourtant conservé les billets."
+        },
+        {
+          "si": [
+            "legende"
+          ],
+          "texte": "Au-dessus du guichet, des centaines de mains peintes recouvrent le profil du préfet."
+        },
+        {
+          "si": [
+            "prise"
+          ],
+          "texte": "Noée sort une lettre écrite au fort. La dernière phrase demande qu’on laisse la fenêtre ouverte."
+        },
+        {
+          "si": [
+            "allie"
+          ],
+          "sauf": [
+            "dette"
+          ],
+          "texte": "Le vieux capitaine vend des oursins sur le quai. « J’ai changé de métier avant de changer de pays. »"
+        },
+        {
+          "si": [
+            "secret"
+          ],
+          "texte": "La rameuse te rend le paquet. Trois auteurs différents ont rempli les pages blanches."
+        },
+        {
+          "si": [
+            "ruine"
+          ],
+          "texte": "La brèche dans le balcon donne maintenant sur un petit jardin suspendu."
+        }
+      ]
+    },
+    "audience": {
+      "chapitre": "Extension · Vingt ans après",
+      "titre": "Une salle à deux voix",
+      "minutes": 3,
+      "rythme": [
+        0,
+        1,
+        4,
+        4,
+        2,
+        2,
+        0,
+        1
+      ],
+      "texte": "Les familles occupent la scène. Les élus s’asseyent dans la fosse. Il reste une place au pupitre.",
+      "actions": [
+        {
+          "id": "ecouter",
+          "vers": "temoins",
+          "duree": 1,
+          "ajoute": [
+            "chorale"
+          ],
+          "texte": "Tourner le pupitre vers les gradins pour écouter les familles.",
+          "effet": "Le greffier manque de papier. Les machinistes lui déroulent la toile du vieux palais."
+        },
+        {
+          "id": "jouer",
+          "vers": "salut",
+          "duree": 1,
+          "ajoute": [
+            "nouvelle"
+          ],
+          "texte": "Faire jouer aux élus les rôles des absents.",
+          "effet": "La représentation commence au milieu d’une phrase du maire."
+        }
+      ]
+    },
+    "salut": {
+      "chapitre": "Extension · Vingt ans après",
+      "titre": "La première de Noée",
+      "minutes": 2,
+      "rythme": [
+        0,
+        0,
+        1,
+        5,
+        2,
+        1,
+        0,
+        0
+      ],
+      "texte": "La régisseuse allume la salle. Personne ne s’est levé. Du balcon, une petite voix réclame le troisième rappel.",
+      "fin": "La première de Noée",
+      "details": [
+        {
+          "si": [
+            "main"
+          ],
+          "texte": "Noée t’attrape la main dans le noir. Deux fois."
+        },
+        {
+          "si": [
+            "hommage"
+          ],
+          "texte": "Tu salues seul. Le lustre a laissé sur le plancher une couronne de lumière."
+        },
+        {
+          "si": [
+            "nouvelle"
+          ],
+          "texte": "Noée a changé le titre sur l’affiche. Cette fois, son nom est au-dessus du tien."
+        }
+      ]
+    },
+    "temoins": {
+      "chapitre": "Extension · Vingt ans après",
+      "titre": "Le rideau des noms",
+      "minutes": 2,
+      "rythme": [
+        0,
+        0,
+        2,
+        4,
+        2,
+        1,
+        0,
+        0
+      ],
+      "texte": "Le soir, on hisse la toile à la place du rideau. Les habitants reviennent avec des échelles pour y ajouter les noms oubliés.",
+      "fin": "Le rideau des noms"
+    }
+  },
+  "sondes": [
+    {
+      "nom": "Refus au prologue",
+      "entree": "soir",
+      "gestes": [
+        "attendre"
+      ],
+      "scene": "retour",
+      "si": [
+        "troupe",
+        "partie"
+      ],
+      "sauf": [
+        "prise"
+      ]
+    },
+    {
+      "nom": "Objet acquis avant le besoin",
+      "entree": "soir",
+      "gestes": [
+        "seul",
+        "clef",
+        "ponton"
+      ],
+      "scene": "retour",
+      "si": [
+        "clef",
+        "partie"
+      ]
+    },
+    {
+      "nom": "Officier neutralisé avant le lever",
+      "entree": "soir",
+      "gestes": [
+        "main",
+        "filer",
+        "ombre"
+      ],
+      "scene": "retour",
+      "si": [
+        "neutralise",
+        "troupe"
+      ],
+      "sauf": [
+        "fouille"
+      ]
+    },
+    {
+      "nom": "Accès détruit et détour par la voile",
+      "entree": "soir",
+      "gestes": [
+        "seul",
+        "couper",
+        "plongeon",
+        "lacher"
+      ],
+      "scene": "retour",
+      "si": [
+        "ruine",
+        "confiance"
+      ]
+    },
+    {
+      "nom": "Machine de décor utilisée comme véhicule",
+      "entree": "soir",
+      "gestes": [
+        "seul",
+        "saut",
+        "retenir",
+        "rouler"
+      ],
+      "scene": "retour",
+      "si": [
+        "roue",
+        "partie"
+      ],
+      "sauf": [
+        "prise"
+      ]
+    },
+    {
+      "nom": "Alliance, dette et héritier",
+      "entree": "soir",
+      "gestes": [
+        "main",
+        "connivence",
+        "uniforme",
+        "taire",
+        "casque",
+        "ecouter"
+      ],
+      "scene": "temoins",
+      "si": [
+        "dette",
+        "secret",
+        "chorale"
+      ]
+    },
+    {
+      "nom": "Refus de répéter",
+      "entree": "soir",
+      "gestes": [
+        "seul",
+        "filer",
+        "ombre",
+        "taire"
+      ],
+      "scene": "phares",
+      "si": [
+        "seul"
+      ],
+      "sauf": [
+        "ami"
+      ]
+    },
+    {
+      "nom": "Geste appris et transmis",
+      "entree": "soir",
+      "gestes": [
+        "main",
+        "filer",
+        "chute",
+        "lacher",
+        "afficher",
+        "signe"
+      ],
+      "scene": "salut",
+      "si": [
+        "main",
+        "legende"
+      ]
+    },
+    {
+      "nom": "Câble rompu, secours et main blessée",
+      "entree": "soir",
+      "gestes": [
+        "main",
+        "saut",
+        "remonter",
+        "soulever",
+        "taire",
+        "soin"
+      ],
+      "scene": "salut",
+      "si": [
+        "blessee",
+        "main"
+      ]
+    },
+    {
+      "nom": "Disparition définitive",
+      "entree": "soir",
+      "gestes": [
+        "main",
+        "saut",
+        "remonter",
+        "sortir",
+        "taire",
+        "vide"
+      ],
+      "scene": "salut",
+      "si": [
+        "morte",
+        "deuil"
+      ],
+      "sauf": [
+        "partie"
+      ]
+    },
+    {
+      "nom": "Transfert et raccourci",
+      "entree": "soir",
+      "gestes": [
+        "seul",
+        "couper",
+        "forcer",
+        "attente",
+        "chenal"
+      ],
+      "scene": "retour",
+      "si": [
+        "transfert",
+        "sillage"
+      ],
+      "sauf": [
+        "prise"
+      ]
+    },
+    {
+      "nom": "Arrestation, témoin et audience",
+      "entree": "soir",
+      "gestes": [
+        "seul",
+        "filer",
+        "forcer",
+        "attente",
+        "temoin",
+        "taire",
+        "citer",
+        "ecouter"
+      ],
+      "scene": "temoins",
+      "si": [
+        "prise",
+        "preuve",
+        "chorale"
+      ]
+    },
+    {
+      "nom": "Extension sans sauvegarde",
+      "entree": "iles",
+      "gestes": [
+        "archives",
+        "jouer"
+      ],
+      "scene": "salut",
+      "si": [
+        "inconnu"
+      ],
+      "sauf": [
+        "morte",
+        "partie",
+        "prise"
+      ]
+    },
+    {
+      "nom": "Autre usage de la clef déjà volée",
+      "entree": "soir",
+      "gestes": [
+        "main",
+        "clef",
+        "forcer",
+        "ecluse"
+      ],
+      "scene": "retour",
+      "si": [
+        "clef",
+        "partie"
+      ],
+      "sauf": [
+        "prise"
+      ]
+    },
+    {
+      "nom": "Affiche après le dernier transfert",
+      "entree": "soir",
+      "gestes": [
+        "seul",
+        "couper",
+        "forcer",
+        "attente",
+        "chenal",
+        "afficher"
+      ],
+      "scene": "phares",
+      "si": [
+        "legende",
+        "affiche"
+      ],
+      "sauf": [
+        "censure"
+      ]
+    },
+    {
+      "nom": "Transfert malgré la possession de la clef",
+      "entree": "soir",
+      "gestes": [
+        "seul",
+        "clef",
+        "forcer",
+        "attente",
+        "chenal",
+        "taire"
+      ],
+      "scene": "phares",
+      "si": [
+        "censure",
+        "partie"
+      ],
+      "sauf": [
+        "prise"
+      ]
+    },
+    {
+      "nom": "Alliance sans passage par la loge",
+      "entree": "soir",
+      "gestes": [
+        "main",
+        "connivence",
+        "chute",
+        "lacher",
+        "taire"
+      ],
+      "scene": "phares",
+      "si": [
+        "allie"
+      ],
+      "sauf": [
+        "dette"
+      ]
+    }
+  ]
+}

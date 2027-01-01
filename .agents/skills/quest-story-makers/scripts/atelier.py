@@ -26,7 +26,9 @@ AXES = {
 def catalogue():
     famille = ""
     resultat = {}
-    for ligne in (RACINE / "references/archetypes.md").read_text("utf-8").splitlines():
+    racine = RACINE / "references"
+    cahiers = [racine/"archetypes.md", *sorted(racine.glob("formes-*.md"))]
+    for ligne in (l for cahier in cahiers for l in cahier.read_text(encoding="utf-8").splitlines()):
         if ligne.startswith("## "):
             famille = ligne[3:]
         if re.match(r"^\| A\d{3} \|", ligne):
@@ -35,7 +37,7 @@ def catalogue():
                      "Archétype vide ou en double")
             resultat[champs[0]] = dict(zip(("id", "nom", "verbe", "promesse", "variante",
                                              "risque", "cas"), champs), famille=famille)
-    return resultat
+    return dict(sorted(resultat.items()))
 
 
 def choisir(verbes=(), famille=""):
