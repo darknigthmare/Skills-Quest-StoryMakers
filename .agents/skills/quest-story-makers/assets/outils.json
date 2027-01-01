@@ -1,0 +1,27 @@
+{
+  "level-design-master": {
+    "depot": "darknigthmare/Skills-LevelDesignMaster",
+    "entree": ".agents/skills/level-design-master/SKILL.md",
+    "revision_lue": "3087f4eb9cd5193cf8efa94c4496c57b3f3e3c0e"
+  },
+  "fidelity-followers": {
+    "depot": "darknigthmare/Skills-FidelityFollowers",
+    "entree": ".agents/skills/fidelity-followers/SKILL.md",
+    "revision_lue": "977799104e31745bd692a60045bd4f76918dd1ee"
+  },
+  "nextgen-contextual-tech": {
+    "depot": "darknigthmare/Skills-NextGenContextualTech",
+    "entree": "nextgen-contextual-tech/SKILL.md",
+    "revision_lue": "4ff1d67b0d054446acb82fdd6aeb3db45e062199"
+  },
+  "gamefactory-3a": {
+    "depot": "OpenDCAI/GameFactory-3A",
+    "entree": "agent_skills/setting_overview.md",
+    "revision_lue": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+  },
+  "img2threejs": {
+    "depot": "img2threejs/img2threejs",
+    "entree": "README.md",
+    "revision_lue": "6ea58e11068dcc4fd4bb57730e23b32e258f56d9"
+  }
+}

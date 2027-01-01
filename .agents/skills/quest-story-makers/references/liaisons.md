@@ -29,3 +29,23 @@ Les ressources restent acquises. Les transitions à sens unique, obstacles physi
 3. **Prototypage.** Une seule boucle de rail, une navette, une caméra et un portique capable d’absorber ou de rendre la charge. Mesurer l’instant où le joueur perçoit le changement. Valider le demi-tour sans foule ni effets supplémentaires.
 4. **Accessoires.** La bobine doit pouvoir quitter le logement de la navette et entrer dans le lecteur du stade. Garder la même poignée, la même échelle, un repère tactile et une forme identifiable à distance. Définir pivot, collision, états vide et occupé.
 5. **Retour de test.** Relever plateforme, révision, trajet, geste voulu, réponse observée, coût d’image ou chargement si mesuré, défaut de continuité et correction. Si seul le graphe a été essayé, le préciser.
+
+## Préparer un trajet et comparer un retour de jeu
+
+Depuis le dossier du skill, exécuter la commande suivante pour la finale.
+
+```sh
+python scripts/transmission.py assets/orage.json assets/transmission.json --trace assets/trace-exemple.json
+```
+
+Le [brief de départ](../assets/transmission.json) choisit une suite d’actions. Le script la rejoue depuis la grille et calcule les gestes possibles à chaque embranchement. Il produit sur la sortie standard une fiche JSON par besoin déclaré dans un même rapport. Supprimer les rubriques inutiles. Une demande de niveau peut être traitée seule. Les noms de scènes sont des points de repère à relier au plan, pas des salles supposées exister.
+
+- **Niveau.** Tester le décrochage vers la trappe avec les deux mains sur les commandes. Vérifier la lisibilité et la distance, puis les passages obligatoires avec le plan.
+- **Fidélité.** Joindre la source et distinguer le détail imposé de la marge de création.
+- **Technique.** Identifier le matériel, le risque et le moment où mesurer. Reporter uniquement les résultats réellement observés.
+- **Prototype.** Transmettre commandes, moteur, boucle, direction artistique, périmètre et critère de réussite. Reprendre le trajet et ses alternatives dans le moteur choisi.
+- **Accessoire.** En Three.js, attendre une image exploitable quand il en faut une. La présence d’un chemin de fichier ne prouve ni le contenu ni les droits d’usage.
+
+Le [registre](../assets/outils.json) indique les versions consultées pour écrire ces fiches. Pour une nouvelle mission, suivre les versions du projet ou résoudre les guides à jour. Le script prépare les données pour l’agent qui pilote la production. Il n’appelle aucun service à distance, ne lit aucune image, n’installe rien et ne lance pas de moteur. Les fiches sont un format local de travail, sans supposer que ces cinq outils possèdent une API commune.
+
+Sans `--trace`, le rapport donne les attentes avant le test. Pour comparer une session, enregistrer après chaque action son identifiant `action`, la `scene` atteinte et tous les `faits` narratifs alors actifs, y compris ceux acquis plus tôt. Fournir ce tableau JSON à `--trace`. L’[exemple inclus](../assets/trace-exemple.json) est synthétique. Supprimer `bobine` du deuxième relevé dans une copie permet de reproduire une perte de sauvegarde. Le rapport indique l’écart à l’étape 2. Un autre choix légitime demande un autre trajet de référence. Les codes de sortie sont 0 pour un rapport sans écart, 1 pour une divergence observée et 2 pour une entrée invalide.

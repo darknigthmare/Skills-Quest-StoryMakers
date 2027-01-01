@@ -14,6 +14,7 @@ from corpus import lire, filtrer
 from profils import simuler
 from liaisons import verifier_plan
 from saison import simuler_saison
+from transmission import comparer, preparer
 
 
 def donnees(nom):
@@ -239,6 +240,50 @@ class Saison(unittest.TestCase):
         del s["faits"]["alarme"]
         with self.assertRaises(ValueError):
             simuler_saison(donnees("orage"), donnees("lectures"), donnees("ville"), s)
+
+
+class Transmission(unittest.TestCase):
+    def setUp(self):
+        self.f = donnees("transmission")
+        self.m = donnees("orage")
+        self.trace = donnees("trace-exemple")
+
+    def test_cinq_fiches(self):
+        r = preparer(self.m, self.f)
+        self.assertEqual(len(r["outils"]), 5)
+        self.assertEqual(r["outils"]["img2threejs"]["statut"], "en attente d’une image")
+        self.assertEqual(r["outils"]["level-design-master"]["demande"]["salles"],
+                         ["grille", "atelier", "finale", "libres"])
+        self.assertEqual(comparer(r["etapes"], self.trace), [])
+
+    def test_perte_de_preuve(self):
+        self.trace[1]["faits"].remove("bobine")
+        ecarts = comparer(preparer(self.m, self.f)["etapes"], self.trace)
+        self.assertEqual([(e["etape"], e["champ"]) for e in ecarts], [(2, "faits")])
+
+    def test_trajet_illegal(self):
+        self.f["actions"][1] = "devier"
+        with self.assertRaisesRegex(ValueError, "publier"):
+            preparer(self.m, self.f)
+
+    def test_autre_moteur(self):
+        self.f["prototype"]["moteur"] = "Godot"
+        self.f["objet"]["image"] = "photo.png"
+        self.assertIn("hors périmètre", preparer(self.m, self.f)["outils"]["img2threejs"]["statut"])
+
+    def test_retour_incomplet(self):
+        attentes = preparer(self.m, self.f)["etapes"]
+        self.assertEqual(comparer(attentes, self.trace[:-1])[0]["champ"], "longueur")
+        del self.trace[0]["faits"]
+        with self.assertRaises(ValueError):
+            comparer(attentes, self.trace)
+
+    def test_uniquement_niveau(self):
+        r = preparer(self.m, {k: self.f[k] for k in ("titre", "actions", "niveau")})
+        self.assertEqual(list(r["outils"]), ["level-design-master"])
+        del self.f["reference"]["source"]
+        with self.assertRaisesRegex(ValueError, "source"):
+            preparer(self.m, self.f)
 
 
 if __name__ == "__main__":

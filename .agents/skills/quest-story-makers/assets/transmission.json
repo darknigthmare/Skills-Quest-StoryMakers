@@ -1,0 +1,35 @@
+{
+  "titre": "Les Voleurs de foudre · la trappe des gradins",
+  "actions": [
+    "plonger",
+    "extraire",
+    "publier"
+  ],
+  "niveau": "Repérer la trappe dès la grille. Depuis le banc, garder la ligne d’arrivée dans l’axe de sortie. L’accès ne requiert aucun dialogue.",
+  "reference": {
+    "source": "references/orage.md · Finale et épilogue",
+    "preserver": "L’enregistrement du tour d’Ise vient du banc. Rendre l’énergie reste possible sans enregistrement.",
+    "libre": "Habillage de la trappe et des gradins."
+  },
+  "technique": {
+    "cible": "Navigateur sur ordinateur, essai de conception",
+    "risque": "Décharger l’atelier avant l’entrée au stade peut perdre la bobine.",
+    "controle": "Recharger la partie entre extraire et publier. Comparer les temps d’image au changement de zone et la persistance de la preuve."
+  },
+  "prototype": {
+    "moteur": "Three.js",
+    "genre": "Course aérienne",
+    "direction": "Rails en cuivre mouillé, feux du port visibles sous la brume.",
+    "entrees": "Braquer, décrocher du rail, interagir, faire demi-tour.",
+    "boucle": "Choisir la trajectoire, prendre de l’élan, restituer ou garder la charge.",
+    "perimetre": "Une boucle, un banc, un portique et un écran. Tester avec des volumes simples.",
+    "reussite": "Sortir du circuit au départ, récupérer la bobine et déclencher la projection sans tutoriel forcé."
+  },
+  "objet": {
+    "nom": "Enregistreur à bobine",
+    "image": null,
+    "dimensions": "Proposition à confirmer, 18 × 9 × 6 cm.",
+    "pieces": "Poignée solidaire du boîtier, bobine amovible, axe dans l’alignement du lecteur.",
+    "controle": "Vérifier la prise en main puis le montage sur les deux supports."
+  }
+}

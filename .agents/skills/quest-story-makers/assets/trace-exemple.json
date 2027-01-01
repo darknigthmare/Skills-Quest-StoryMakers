@@ -1,0 +1,24 @@
+[
+  {
+    "action": "plonger",
+    "scene": "atelier",
+    "faits": []
+  },
+  {
+    "action": "extraire",
+    "scene": "finale",
+    "faits": [
+      "verite",
+      "bobine"
+    ]
+  },
+  {
+    "action": "publier",
+    "scene": "libres",
+    "faits": [
+      "verite",
+      "retour",
+      "bobine"
+    ]
+  }
+]

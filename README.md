@@ -99,7 +99,10 @@ python scripts/chronique.py assets/ville.json podium +3 --offres assets/offres.j
 python scripts/chronique.py assets/ville.json podium +3 treuil +10
 python scripts/saison.py assets/orage.json assets/lectures.json assets/ville.json assets/saison.json --toutes
 python scripts/liaisons.py assets/plan.json assets/passages.json
+python scripts/transmission.py assets/orage.json assets/transmission.json --trace assets/trace-exemple.json
 ```
+
+La [transmission aux cinq outils](.agents/skills/quest-story-makers/references/liaisons.md) prépare les données de travail et compare les actions d’un prototype aux états prévus. La trace fournie est synthétique.
 
 Pour voir le contrôle anti-corvée, lancer séparément `python scripts/atelier.py --audit assets/avant-apres.json`. La première version impose six scans malgré une récupération anticipée. Le code de sortie 1 est voulu. La version réécrite propose de se hisser avec une bête en plein bond et accepte l’œuf déjà trouvé.
 
