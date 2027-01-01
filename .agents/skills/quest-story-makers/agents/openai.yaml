@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skills-Quest&StoryMakers"
+  short_description: "Écrire des quêtes, des missions et des campagnes crédibles"
+  default_prompt: "Utilise $quest-story-makers pour réécrire cette mission à partir du lore du jeu et de ce que le joueur peut réellement faire."

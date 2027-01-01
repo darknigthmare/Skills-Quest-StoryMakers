@@ -1,0 +1,255 @@
+{
+  "depart": "club",
+  "faits": [
+    "entendu",
+    "en_piste",
+    "duo",
+    "jo",
+    "pilote",
+    "seule"
+  ],
+  "scenes": {
+    "club": {
+      "texte": "Sur le mur du club, les portraits des habitués portent tous la signature de Jo. Dans son cadre à elle, une photo de son tabouret. Un flash éclate sur la piste. Le nouveau boîtier imprime le premier kart et le bout du nez du second.",
+      "actions": [
+        {
+          "id": "ecouter",
+          "texte": "Attendre que Jo ait ajusté son casque.",
+          "vers": "casque",
+          "ajoute": [
+            "entendu"
+          ]
+        },
+        {
+          "id": "rouler",
+          "texte": "Rejoindre Jo directement sur la grille.",
+          "vers": "depart",
+          "ajoute": [
+            "en_piste"
+          ]
+        },
+        {
+          "id": "passer",
+          "texte": "Rejoindre la manche suivante et laisser le tour libre à Jo.",
+          "vers": "dimanche",
+          "ajoute": [
+            "seule"
+          ]
+        }
+      ]
+    },
+    "casque": {
+      "texte": "Jo s’aperçoit qu’elle a mis son casque à l’envers. « Pas un mot. » Elle pointe du doigt le tirage. « Ça prend le premier qui passe. Essaie de me laisser deux centimètres. »",
+      "actions": [
+        {
+          "id": "rouler",
+          "texte": "Se mettre en piste à ses côtés.",
+          "vers": "depart",
+          "ajoute": [
+            "en_piste"
+          ]
+        },
+        {
+          "id": "passer",
+          "texte": "Lui laisser le circuit pour ce tour.",
+          "vers": "dimanche",
+          "ajoute": [
+            "seule"
+          ]
+        }
+      ]
+    },
+    "depart": {
+      "texte": "Dans le dernier virage, Jo prend la corde. Son moteur se rapproche. Deux couloirs peints délimitent le cadre du photomaton.",
+      "actions": [
+        {
+          "id": "suivre",
+          "texte": "Garder la trajectoire extérieure et ajuster son allure à la sienne.",
+          "vers": "flash",
+          "ajoute": [
+            "duo"
+          ]
+        },
+        {
+          "id": "attaquer",
+          "texte": "Profiter de la sortie pour prendre une longueur d’avance.",
+          "vers": "flash",
+          "ajoute": [
+            "pilote"
+          ]
+        },
+        {
+          "id": "ceder",
+          "texte": "Lever franchement le pied pour laisser à Jo toute la ligne droite.",
+          "vers": "flash",
+          "ajoute": [
+            "jo"
+          ]
+        },
+        {
+          "id": "pause",
+          "texte": "Interrompre le tour avant le flash.",
+          "vers": "pause"
+        }
+      ]
+    },
+    "pause": {
+      "texte": "Le tirage n’a pas encore eu lieu. Le tour libre est encore ouvert.",
+      "actions": [
+        {
+          "id": "reprendre",
+          "texte": "Reprendre au départ du tour.",
+          "vers": "depart"
+        },
+        {
+          "id": "quitter",
+          "texte": "Rejoindre la manche suivante. Jo termine son tour seule.",
+          "vers": "dimanche",
+          "retire": [
+            "en_piste"
+          ],
+          "ajoute": [
+            "seule"
+          ]
+        }
+      ]
+    },
+    "flash": {
+      "texte": "Le flash crépite une seule fois. La bande de papier tombe dans le bac du stand.",
+      "actions": [
+        {
+          "id": "deux",
+          "texte": "Regarder le tirage au retour.",
+          "vers": "ensemble",
+          "si": [
+            "duo"
+          ]
+        },
+        {
+          "id": "photographe",
+          "texte": "Regarder le tirage au retour.",
+          "vers": "portrait",
+          "si": [
+            "jo"
+          ]
+        },
+        {
+          "id": "demande",
+          "texte": "Regarder le tirage au retour.",
+          "vers": "reproche",
+          "si": [
+            "pilote",
+            "entendu"
+          ]
+        },
+        {
+          "id": "spontane",
+          "texte": "Regarder le tirage au retour.",
+          "vers": "silence",
+          "si": [
+            "pilote"
+          ],
+          "sauf": [
+            "entendu"
+          ]
+        }
+      ]
+    },
+    "ensemble": {
+      "texte": "Vos deux casques se touchent presque sur le papier. À la manche suivante, le cliché déborde sur les deux emplacements. Jo décale la photo d’un doigt. « Là. Maintenant je suis devant. »",
+      "fin": true
+    },
+    "portrait": {
+      "texte": "Jo seule, en pleine accélération. Le portrait remplace le tabouret. Elle signe au dos pour une fois. « Je vais en tirer une pour ma mère. »",
+      "fin": true
+    },
+    "reproche": {
+      "texte": "Ton portrait rejoint la série. Chez Jo, le tabouret reste en place. Elle regarde l’espace vide derrière ton kart. « Pour une fois que je te demandais de lever le pied. »",
+      "fin": true
+    },
+    "silence": {
+      "texte": "Sur le papier, il n’y a que ton kart. Jo garde son tabouret au mur. « Bon, la prochaine, je la prends moi-même. »",
+      "fin": true
+    },
+    "dimanche": {
+      "texte": "À la manche suivante, Jo a remplacé le tabouret par son portrait en piste. Au pied du mur, elle a posé le casque à l’envers sur le tabouret pour la prochaine photo.",
+      "fin": true
+    }
+  },
+  "regles": [
+    {
+      "scene": "reproche",
+      "exige": [
+        "entendu",
+        "pilote"
+      ],
+      "message": "Pas de reproche pour une demande que le joueur n’a pas entendue."
+    },
+    {
+      "scene": "silence",
+      "exige": [
+        "pilote"
+      ],
+      "interdit": [
+        "entendu"
+      ],
+      "message": "Garder la variante adaptée au départ sans conversation."
+    },
+    {
+      "scene": "ensemble",
+      "exige": [
+        "duo"
+      ],
+      "message": "Le tirage commun demande les deux pilotes dans le cadre."
+    },
+    {
+      "scene": "portrait",
+      "exige": [
+        "jo"
+      ],
+      "message": "Jo a franchi la ligne seule en tête."
+    },
+    {
+      "scene": "dimanche",
+      "exige": [
+        "seule"
+      ],
+      "interdit": [
+        "en_piste",
+        "duo",
+        "jo",
+        "pilote"
+      ],
+      "message": "Le tour libre solitaire exclut un tirage à deux pilotes en piste."
+    },
+    {
+      "scene": "flash",
+      "exige": [
+        "en_piste"
+      ],
+      "interdit": [
+        "seule"
+      ],
+      "message": "Le flash de la course partagée exige les deux participants."
+    },
+    {
+      "si": [
+        "duo"
+      ],
+      "interdit": [
+        "jo",
+        "pilote"
+      ],
+      "message": "Le tirage à deux exclut un portrait individuel."
+    },
+    {
+      "si": [
+        "pilote"
+      ],
+      "interdit": [
+        "jo"
+      ],
+      "message": "Pas de portraits individuels simultanés."
+    }
+  ]
+}
