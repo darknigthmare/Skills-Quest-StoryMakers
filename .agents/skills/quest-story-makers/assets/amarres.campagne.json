@@ -1,0 +1,319 @@
+{
+  "titre": "Les Amarres · carnet de bord",
+  "canon": {
+    "remorqueur": "le Silex",
+    "clinique": "flottante"
+  },
+  "alias": {
+    "la mécanicienne": "Sol"
+  },
+  "acquis": [],
+  "verbes": [
+    "piloter",
+    "tracter",
+    "couper",
+    "sonder",
+    "plonger",
+    "arrimer",
+    "interroger",
+    "témoigner",
+    "réparer",
+    "négocier",
+    "écouter",
+    "dévier",
+    "accoster"
+  ],
+  "missions": [
+    {
+      "id": "derive",
+      "strate": "prologue",
+      "ton": "découverte",
+      "tension": 2,
+      "enjeu": "Sortir du chantier une coque qui refuse de tourner.",
+      "apres": [],
+      "voies": [
+        {
+          "id": "remorque",
+          "gestes": [
+            "piloter",
+            "tracter"
+          ],
+          "donne": [
+            "sillage"
+          ],
+          "monde": {
+            "remorqueur": "le Silex"
+          },
+          "savoir": {
+            "Sol": [
+              "courant"
+            ]
+          }
+        }
+      ],
+      "annonce": [
+        "eau_inverse"
+      ]
+    },
+    {
+      "id": "appel",
+      "strate": "campagne",
+      "ton": "urgence",
+      "tension": 4,
+      "enjeu": "Rejoindre la clinique avant que le chenal ne se ferme.",
+      "apres": [
+        "derive"
+      ],
+      "voies": [
+        {
+          "id": "dessous",
+          "gestes": [
+            "sonder",
+            "plonger"
+          ],
+          "choix": "approche",
+          "donne": [
+            "grille"
+          ],
+          "sauvegarde": [
+            "grille"
+          ]
+        },
+        {
+          "id": "large",
+          "gestes": [
+            "dévier",
+            "piloter"
+          ],
+          "choix": "approche",
+          "donne": [
+            "chenal"
+          ],
+          "sauvegarde": [
+            "chenal"
+          ]
+        }
+      ],
+      "annonce": [
+        "frein"
+      ],
+      "besoins": [
+        "sillage"
+      ]
+    },
+    {
+      "id": "mains",
+      "strate": "secondaire",
+      "ton": "confidence",
+      "tension": 1,
+      "enjeu": "Sol n’arrive plus à tenir la clé plate. Trouver un geste de travail partagé.",
+      "apres": [
+        "appel"
+      ],
+      "voies": [
+        {
+          "id": "ensemble",
+          "gestes": [
+            "écouter",
+            "réparer"
+          ],
+          "dit": {
+            "la mécanicienne": [
+              "courant"
+            ]
+          },
+          "donne": [
+            "accord"
+          ],
+          "savoir": {
+            "Sol": [
+              "serment"
+            ]
+          }
+        }
+      ],
+      "exclut": [
+        "lame"
+      ]
+    },
+    {
+      "id": "lame",
+      "strate": "campagne",
+      "ton": "sauvetage",
+      "tension": 5,
+      "enjeu": "Remorquer la clinique ou débarquer les malades depuis le toit, au passage de la vague.",
+      "apres": [
+        "appel"
+      ],
+      "voies": [
+        {
+          "id": "toit",
+          "gestes": [
+            "accoster",
+            "arrimer"
+          ],
+          "si": [
+            "grille"
+          ],
+          "donne": [
+            "radeau"
+          ],
+          "choix": "refuge",
+          "savoir": {
+            "Mara": [
+              "patients"
+            ]
+          }
+        },
+        {
+          "id": "sillage",
+          "gestes": [
+            "tracter",
+            "dévier"
+          ],
+          "si": [
+            "chenal"
+          ],
+          "donne": [
+            "refuge"
+          ],
+          "choix": "refuge",
+          "savoir": {
+            "Mara": [
+              "patients"
+            ]
+          }
+        },
+        {
+          "id": "tandem",
+          "gestes": [
+            "négocier",
+            "arrimer"
+          ],
+          "si": [
+            "accord"
+          ],
+          "donne": [
+            "paix"
+          ],
+          "choix": "refuge",
+          "savoir": {
+            "Mara": [
+              "patients"
+            ]
+          }
+        }
+      ],
+      "paie": [
+        "eau_inverse"
+      ]
+    },
+    {
+      "id": "audience",
+      "strate": "campagne",
+      "ton": "soupçon",
+      "tension": 3,
+      "enjeu": "Confronter les récits du pilote et des infirmiers.",
+      "apres": [
+        "lame"
+      ],
+      "voies": [
+        {
+          "id": "public",
+          "gestes": [
+            "interroger",
+            "témoigner"
+          ],
+          "dit": {
+            "Mara": [
+              "patients"
+            ]
+          },
+          "donne": [
+            "acte"
+          ]
+        }
+      ],
+      "paie": [
+        "frein"
+      ]
+    },
+    {
+      "id": "maison",
+      "strate": "épilogue",
+      "ton": "intimité",
+      "tension": 1,
+      "enjeu": "Choisir ce que devient la cale sèche.",
+      "apres": [
+        "audience"
+      ],
+      "voies": [
+        {
+          "id": "reprendre",
+          "gestes": [
+            "accoster"
+          ],
+          "sauf": [
+            "accord"
+          ],
+          "donne": [
+            "atelier"
+          ]
+        },
+        {
+          "id": "associer",
+          "gestes": [
+            "réparer"
+          ],
+          "si": [
+            "accord"
+          ],
+          "dit": {
+            "Sol": [
+              "serment"
+            ]
+          },
+          "donne": [
+            "association"
+          ]
+        }
+      ],
+      "fin": true,
+      "besoins": [
+        "acte"
+      ],
+      "exclut": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "offshore",
+      "strate": "DLC",
+      "ton": "exploration",
+      "tension": 3,
+      "enjeu": "Mara propose une plongée sur la première ville engloutie.",
+      "apres": [
+        "audience"
+      ],
+      "voies": [
+        {
+          "id": "sortie",
+          "gestes": [
+            "sonder",
+            "dévier"
+          ],
+          "si": [
+            "paix"
+          ],
+          "donne": [
+            "carte"
+          ]
+        }
+      ],
+      "fin": true,
+      "exclut": [
+        "maison"
+      ]
+    }
+  ]
+}

@@ -1,14 +1,48 @@
-# Quest & StoryMakers · V2
+# Quest & StoryMakers · V3
 
 **Qu’est-ce que le joueur aura envie d’essayer ?** Une quête peut respecter le lore, avoir des dialogues soignés et rester une corvée. Ce skill pour Codex et Claude Code part de ce que le joueur peut faire, puis construit les personnages, la progression et les conséquences autour de cette expérience.
 
-[Guide principal](.agents/skills/quest-story-makers/SKILL.md) · [Corpus de 510 cas](.agents/skills/quest-story-makers/references/corpus.md) · [Test du joueur](.agents/skills/quest-story-makers/references/selection.md) · [Relais GitHub](distribution/quest-story-makers/SKILL.md)
+[Guide principal](.agents/skills/quest-story-makers/SKILL.md) · [Corpus de 2 273 cas](.agents/skills/quest-story-makers/references/corpus.md) · [Test du joueur](.agents/skills/quest-story-makers/references/selection.md) · [Relais GitHub](distribution/quest-story-makers/SKILL.md)
 
-## Ce que contient la V2
+## La V3 en pratique
+
+**Les Amarres.** Une clinique flottante dérive vers un viaduc. La rivale qui pourrait t’aider a coincé une aussière dans son hélice. Tu peux lui donner ton seul palan, passer dans son étrave ou la dégager sans qu’elle voie ton visage. Six semaines plus tard, la personne qui t’attend au quai ne te traite pas de la même façon.
+
+[Écrire une campagne](.agents/skills/quest-story-makers/references/direction.md) · [Jouer ou adapter Les Amarres](.agents/skills/quest-story-makers/references/terrain.md) · [Construire une séquence jouable](.agents/skills/quest-story-makers/references/sequences.md)
+
+| Besoin | Ressource de travail |
+| --- | --- |
+| 1 · Coordonner prologue, quêtes, campagne et DLC | [Carnet de campagne](.agents/skills/quest-story-makers/assets/amarres.campagne.json) et [parcours de direction](.agents/skills/quest-story-makers/scripts/direction.py) |
+| 2 · Anticiper avec les moyens et les informations d’un antagoniste | [Adversaire](.agents/skills/quest-story-makers/scripts/adversaire.py) |
+| 3 · Arbitrer entre solutions, outils perdus et alliances | [Simulation des Amarres](.agents/skills/quest-story-makers/scripts/terrain.py) |
+| 4 · Laisser comprendre un lieu sans commentaire | [Traces et déductions](.agents/skills/quest-story-makers/references/sequences.md) |
+| 5 · Donner au joueur le contrôle d’une séquence spectaculaire | [Fenêtres de réaction](.agents/skills/quest-story-makers/scripts/sequence.py) |
+| 6 · Faire durer un lien, une rupture ou une promesse | [Sol et la clé plate](.agents/skills/quest-story-makers/references/terrain.md) |
+| 7 · Distinguer preuves, rumeurs et convictions | [Déductions minimales](.agents/skills/quest-story-makers/scripts/enquete.py) |
+| 8 · Faire revenir une rivale à partir de ce qu’elle a vu | [Mara et le Râle](.agents/skills/quest-story-makers/assets/terrain.json) |
+| 9 · Comparer missions, niveaux et gestes de jeu | [2 273 situations dans 330 jeux](.agents/skills/quest-story-makers/references/corpus.md) et [13 diagnostics et contre-exemples](.agents/skills/quest-story-makers/assets/critiques.json) |
+| 10 · Vérifier une implémentation sans la modifier | [Audit de dépôt](.agents/skills/quest-story-makers/scripts/depot.py) et [contrat adaptable](.agents/skills/quest-story-makers/assets/controle.json) |
+
+Depuis la racine du dépôt, entrer dans le dossier du skill puis choisir une des commandes Python.
+
+```sh
+cd .agents/skills/quest-story-makers
+python scripts/terrain.py assets/terrain.json assets/affaire.json --jouer
+python scripts/enquete.py assets/affaire.json --auteur
+python scripts/adversaire.py assets/convois.json
+python scripts/sequence.py assets/lame.json
+python scripts/direction.py assets/amarres.campagne.json
+python scripts/depot.py . --contrat assets/controle.json
+python scripts/corpus.py --critiques
+```
+
+Le lecteur de dépôt fonctionne en local. Pour un autre jeu, fournir le chemin de sa racine à la place du point et un contrat adapté à ses fichiers. Un inventaire seul ne permet pas de déclarer une campagne fonctionnelle. Les scènes sont des maquettes textuelles. Les scripts ne lancent ni moteur ni service externe.
+
+## Outils complémentaires
 
 | Pour travailler sur… | Ouvrir |
 | --- | --- |
-| Les mécaniques de 115 jeux, avec 252 liens sources distincts | [510 études de cas](.agents/skills/quest-story-makers/references/corpus.md) |
+| Les mécaniques de 330 jeux, avec 464 liens sources distincts | [2 273 situations](.agents/skills/quest-story-makers/references/corpus.md) |
 | Les familles de missions et les idées de variantes | [100 archétypes](.agents/skills/quest-story-makers/references/archetypes.md) |
 | Une tâche répétitive à couper, fusionner ou transformer | [Diagnostic en dix axes](.agents/skills/quest-story-makers/references/laboratoire.md) |
 | Une histoire complète, du premier geste à la dernière image | [Les Voleurs de foudre](.agents/skills/quest-story-makers/references/orage.md) |
@@ -27,7 +61,7 @@ Dans une copie du dépôt, depuis sa racine, générer un fichier HTML autonome.
 python .agents/skills/quest-story-makers/scripts/atlas.py atelier.html
 ```
 
-Ouvrir ensuite `atelier.html` dans le navigateur. Chercher par jeu, statut ou mécanique. Sélectionner jusqu’à trois cas à comparer, passer d’un archétype à sa référence ou jouer la finale textuelle. Les données restent locales, seuls les liens vers les guides nécessitent Internet. Relancer l’export sous un nouveau nom après une mise à jour si l’on veut une nouvelle copie hors ligne.
+Ouvrir ensuite `atelier.html` dans le navigateur. Chercher par jeu, statut ou mécanique. Sélectionner jusqu’à trois cas à comparer, passer d’un archétype à sa référence ou jouer à l’enquête et à la finale textuelle. Les données restent locales, seuls les liens vers les guides nécessitent Internet. Relancer l’export sous un nouveau nom après une mise à jour si l’on veut une nouvelle copie hors ligne.
 
 ## Une installation, des mises à jour centralisées
 
@@ -58,7 +92,7 @@ Un accès GitHub est nécessaire pour recevoir les nouveautés. Le relais contie
 
 ## Ce que le corpus change
 
-Les [510 études de cas tirées de 115 jeux](.agents/skills/quest-story-makers/references/corpus.md) distinguent la place dans le récit des gestes demandés. Elles comprennent 88 cas de récupération ou de livraison dits « FedEx ». Chaque ligne relie le déroulement à une source et propose une lecture critique. Le corpus contient des révélations sur les missions.
+Les [2 273 situations tirées de 330 jeux](.agents/skills/quest-story-makers/references/corpus.md) distinguent la place dans le récit des gestes demandés. Elles comprennent 122 cas de récupération ou de livraison dits « FedEx ». Les 510 premières entrées ont leur propre analyse. Les 1 763 situations complémentaires partagent une source et une lecture de conception par groupe, avec des gestes individuels. Certains liens ouvrent le sommaire d’une solution. Le corpus contient des révélations sur les missions.
 
 - Comparer une simple commission de *Skyrim*, la poêle de *The Witcher 3* et la livraison de pizzas de *Death Stranding*. Le temps de trajet se justifie différemment selon la découverte, la charge et la route.
 - Comparer la cueillette quotidienne de *World of Warcraft*, la production de *Factorio* et les constellations de *Breath of the Wild*. Confier le décompte au jeu quand il n’y a rien à déduire, organiser ou maîtriser.

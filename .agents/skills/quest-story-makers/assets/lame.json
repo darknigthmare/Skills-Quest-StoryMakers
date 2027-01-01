@@ -1,0 +1,207 @@
+{
+  "nom": "La lame sous le viaduc",
+  "duree": 24,
+  "rythme": 1.75,
+  "conclusion": "L’hôpital franchit la pile ou les patients sont évacués par le toit.",
+  "indices": {
+    "retour": {
+      "trace": "L’écume file vers l’amont, deux chocs résonnent à l’envers sous les flotteurs.",
+      "sens": "Se placer dans le courant de retour près de la pile."
+    },
+    "ligne": {
+      "trace": "Une sangle dépasse de la baie. L’infirmière désigne son point d’ancrage, sous-titré.",
+      "sens": "Attacher les deux bâtiments sans palan."
+    },
+    "toit": {
+      "trace": "Des draps noués pendent au-dessus de l’eau. Les patients crient depuis le toit.",
+      "sens": "En cas de rupture de la sangle, accoster sous les draps."
+    }
+  },
+  "voies": [
+    {
+      "nom": "En solo",
+      "signaux": [
+        {
+          "indice": "retour",
+          "debut": 0,
+          "fin": 6,
+          "canal": "image"
+        },
+        {
+          "indice": "retour",
+          "debut": 1,
+          "fin": 7,
+          "canal": "son"
+        },
+        {
+          "indice": "ligne",
+          "debut": 5,
+          "fin": 15,
+          "canal": "image"
+        },
+        {
+          "indice": "ligne",
+          "debut": 6,
+          "fin": 15,
+          "canal": "texte"
+        },
+        {
+          "indice": "toit",
+          "debut": 10,
+          "fin": 18,
+          "canal": "image"
+        },
+        {
+          "indice": "toit",
+          "debut": 12,
+          "fin": 20,
+          "canal": "son"
+        }
+      ],
+      "gestes": [
+        {
+          "nom": "Inverser la poussée",
+          "acteur": "pilote",
+          "ouvre": 2,
+          "ferme": 8,
+          "execution": 2,
+          "exige": [
+            "retour"
+          ]
+        },
+        {
+          "nom": "Tendre la ligne",
+          "acteur": "pilote",
+          "ouvre": 7,
+          "ferme": 14,
+          "execution": 4,
+          "exige": [
+            "ligne"
+          ]
+        },
+        {
+          "nom": "Engager le sillage",
+          "acteur": "pilote",
+          "ouvre": 12,
+          "ferme": 21,
+          "execution": 5,
+          "exige": [
+            "retour",
+            "ligne"
+          ]
+        }
+      ],
+      "issue": "Les coques restent liées."
+    },
+    {
+      "nom": "À deux",
+      "signaux": [
+        {
+          "indice": "retour",
+          "debut": 0,
+          "fin": 6,
+          "canal": "image"
+        },
+        {
+          "indice": "retour",
+          "debut": 1,
+          "fin": 7,
+          "canal": "son"
+        },
+        {
+          "indice": "ligne",
+          "debut": 5,
+          "fin": 15,
+          "canal": "image"
+        },
+        {
+          "indice": "ligne",
+          "debut": 6,
+          "fin": 15,
+          "canal": "texte"
+        },
+        {
+          "indice": "toit",
+          "debut": 10,
+          "fin": 18,
+          "canal": "image"
+        },
+        {
+          "indice": "toit",
+          "debut": 12,
+          "fin": 20,
+          "canal": "son"
+        }
+      ],
+      "gestes": [
+        {
+          "nom": "Inverser la poussée",
+          "acteur": "pilote",
+          "ouvre": 2,
+          "ferme": 8,
+          "execution": 2,
+          "exige": [
+            "retour"
+          ]
+        },
+        {
+          "nom": "Tendre la ligne",
+          "acteur": "mécanicienne",
+          "ouvre": 7,
+          "ferme": 14,
+          "execution": 4,
+          "exige": [
+            "ligne"
+          ]
+        },
+        {
+          "nom": "Engager le sillage",
+          "acteur": "pilote",
+          "ouvre": 12,
+          "ferme": 21,
+          "execution": 5,
+          "exige": [
+            "retour",
+            "ligne"
+          ]
+        }
+      ],
+      "issue": "L’équipière tend la ligne pendant le virage."
+    },
+    {
+      "nom": "Sangle rompue après reprise",
+      "reprise": 11,
+      "acquis": [
+        "retour"
+      ],
+      "signaux": [
+        {
+          "indice": "toit",
+          "debut": 10,
+          "fin": 18,
+          "canal": "image"
+        },
+        {
+          "indice": "toit",
+          "debut": 12,
+          "fin": 20,
+          "canal": "son"
+        }
+      ],
+      "gestes": [
+        {
+          "nom": "Mettre le canot sous les draps",
+          "acteur": "pilote",
+          "ouvre": 13,
+          "ferme": 23,
+          "execution": 5,
+          "exige": [
+            "retour",
+            "toit"
+          ]
+        }
+      ],
+      "issue": "Perdre la coque et sauver le service de nuit."
+    }
+  ]
+}

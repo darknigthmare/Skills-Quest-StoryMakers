@@ -1,0 +1,30 @@
+{
+  "campagnes": [
+    "assets/amarres.campagne.json"
+  ],
+  "missions": [
+    "assets/orage.json",
+    "assets/sirene.json"
+  ],
+  "attentes": [
+    {
+      "fichier": "assets/orage.json",
+      "motif": "La projection publique exige une preuve obtenue au banc.",
+      "chemin": "/scenes/finale/actions/0/si",
+      "valeur": [
+        "bobine"
+      ]
+    }
+  ],
+  "traces": [
+    {
+      "fichier": "assets/orage.json",
+      "trace": "assets/trace-exemple.json",
+      "actions": [
+        "plonger",
+        "extraire",
+        "publier"
+      ]
+    }
+  ]
+}

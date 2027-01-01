@@ -1,6 +1,6 @@
 # Corpus de missions jouables
 
-**510 études de cas tirées de 115 jeux.** Spoilers. Les liens sur les titres conduisent aux guides, wikis ou entretiens qui documentent les actions. Les noms reprennent ceux des sources ou, pour une activité sans quête formelle, un intitulé descriptif. La dernière colonne et les mots-clés sont des analyses de conception. Cet échantillon ne mesure ni la popularité ni le taux de complétion des missions.
+**2 273 situations jouables dans 330 jeux, 464 liens sources distincts.** Spoilers. M01 à M510 disposent d’une analyse individuelle. Les liens sur les titres conduisent aux guides, wikis ou entretiens qui documentent les actions. Les noms reprennent ceux des sources ou, pour une activité sans quête formelle, un intitulé descriptif. La dernière colonne et les mots-clés sont des analyses de conception. Cet échantillon ne mesure ni la popularité ni le taux de complétion des missions.
 
 Les termes « principale », « secondaire », « journalière » indiquent une place dans le jeu. **FedEx** décrit une mécanique transversale de récupération, transport ou remise à un destinataire. Une commande principale peut être une FedEx. Une collecte sans remise, une escorte et une recherche ne le sont pas automatiquement.
 
@@ -12,9 +12,46 @@ Les termes « principale », « secondaire », « journalière » indiquent une 
 | [M34 à M44 · Variations](#variations) | Échelle, humour, métier, duel, détournement d’objet, escorte et pilotage en équipe |
 | [M45 à M50 · Maîtrise](#maîtrise) | Outil, déduction, connaissance, coordination, rôle social et boss |
 
+## Cahiers par jeu · M511 à M2273
+
+Les 26 cahiers suivants ajoutent **1 763 situations**. On y trouve des missions nommées, des objectifs, des séquences jouables, des niveaux, des patrons de contrats et des défis de simulation. Le total ne représente donc pas 2 273 quêtes scénarisées autonomes. Les titres français peuvent être descriptifs. Une campagne additionnelle vendue avec le même jeu peut figurer dans un groupe séparé, comme Bowser’s Fury rattachée à Super Mario 3D World.
+
+Le lien du jeu ouvre une source, parfois le sommaire d’un guide dont les sous-pages détaillent les étapes. Les gestes résument une possibilité de jeu. L’analyse, le statut et les thèmes sont communs au groupe. « Mixte » indique que les objectifs n’occupent pas tous la même place dans l’histoire. La mention FedEx est attribuée au niveau du cas. Les **122 cas FedEx** concernent l’ensemble du corpus. Pour un détail de mécanique ou de version important, vérifier la section correspondante avant de s’y fier.
+
+Consulter aussi [13 diagnostics, corrections proposées et essais](../assets/critiques.json). Ils sont comptés séparément. Éviter de prendre une critique ou une solution pour un sondage des joueurs.
+
+| Situations | Domaine | Jeux |
+| --- | --- | --- |
+| [M511 à M589](cahier-act-1.md) | Action et stratégie | Call of Duty (2003), Call of Duty: Modern Warfare 2 (2009), Call of Duty: Black Ops II, Call of Duty: Ghosts, Call of Duty: Advanced Warfare, Call of Duty: Black Ops III, Call of Duty: Infinite Warfare, Call of Duty: WWII, Call of Duty: Modern Warfare (2019) |
+| [M590 à M668](cahier-act-2.md) | Action et stratégie | Call of Duty: Black Ops Cold War, Call of Duty: Modern Warfare II (2022), Call of Duty: Modern Warfare III (2023), Call of Duty: Black Ops 6, Battlefield: Bad Company 2, Battlefield 1, Battlefield Hardline, Halo 3: ODST, Halo 4 |
+| [M669 à M750](cahier-act-3.md) | Action et stratégie | Halo 5: Guardians, Halo Infinite, Halo Wars, Halo Wars 2, Crysis, Crysis 2, Far Cry, Far Cry 4, Far Cry 5 |
+| [M751 à M827](cahier-act-4.md) | Action et stratégie | Far Cry 6, Far Cry 3: Blood Dragon, Far Cry Primal, Far Cry New Dawn, Sniper Elite V2, Sniper Elite III, Sniper Elite 4, Sniper Elite 5, Hitman: Blood Money |
+| [M828 à M908](cahier-act-5.md) | Action et stratégie | Hitman: Absolution, Hitman 2: Silent Assassin, Tom Clancy’s Splinter Cell, Tom Clancy’s Splinter Cell: Pandora Tomorrow, Tom Clancy’s Splinter Cell: Conviction, Tom Clancy’s Splinter Cell: Blacklist, Tom Clancy’s Rainbow Six: Vegas, Tom Clancy’s Ghost Recon Wildlands, Tom Clancy’s The Division |
+| [M909 à M993](cahier-act-6.md) | Action et stratégie | Tom Clancy’s The Division 2, Medal of Honor: Allied Assault, Medal of Honor: Warfighter, Wolfenstein: The Old Blood, Wolfenstein II: The New Colossus, Doom Eternal, Metro 2033, Metro Exodus, Gears of War 3 |
+| [M994 à M1075](cahier-act-7.md) | Action et stratégie | Gears of War 4, Gears 5, Dead Space 3, Half-Life: Alyx, BioShock, BioShock 2, BioShock Infinite, Max Payne 2, Max Payne 3 |
+| [M1076 à M1125](cahier-act-8.md) | Action et stratégie | Ace Combat 7: Skies Unknown, Ace Combat 04: Shattered Skies, Ace Combat 5: The Unsung War, Star Wars: Rogue Squadron, Star Wars: Squadrons |
+| [M1126 à M1197](cahier-role-1.md) | Jeux de rôle et tactique | Final Fantasy II, Final Fantasy III, Final Fantasy V, Final Fantasy VI, Final Fantasy VII, Final Fantasy VIII, Final Fantasy IX, Final Fantasy X, Final Fantasy XII |
+| [M1198 à M1269](cahier-role-2.md) | Jeux de rôle et tactique | Final Fantasy XIII-2, Final Fantasy VII Rebirth, Diablo II, Diablo III, Diablo IV, Monster Hunter: World, Monster Hunter Rise, Monster Hunter Wilds, Monster Hunter Generations Ultimate |
+| [M1270 à M1345](cahier-role-3.md) | Jeux de rôle et tactique | Monster Hunter 4 Ultimate, Monster Hunter 3 Ultimate, Dragon Age II, Dragon Age: Inquisition, Dragon Age: The Veilguard, Mass Effect 2, Fallout, Fallout 2, Fallout 3 |
+| [M1346 à M1415](cahier-role-4.md) | Jeux de rôle et tactique | Fallout 4, Fable: The Lost Chapters, Fable II, Fable III, Kingdom Come: Deliverance, Starfield, The Elder Scrolls Online, RuneScape, Divinity: Original Sin |
+| [M1416 à M1487](cahier-role-5.md) | Jeux de rôle et tactique | Divinity: Original Sin 2, Dragon’s Dogma 2, Dragon’s Dogma: Dark Arisen, Path of Exile, Path of Exile 2, StarCraft II: Wings of Liberty, Age of Empires IV, Warcraft II: Beyond the Dark Portal, Command & Conquer: Red Alert 2 |
+| [M1488 à M1559](cahier-role-6.md) | Jeux de rôle et tactique | Command & Conquer: Red Alert 3, Command & Conquer 3: Tiberium Wars, XCOM 2, Persona 5 Royal, Persona 3 Reload, Metaphor: ReFantazio, Ni no Kuni: Wrath of the White Witch, Ni no Kuni II: Revenant Kingdom, NieR: Automata |
+| [M1560 à M1631](cahier-role-7.md) | Jeux de rôle et tactique | Chrono Trigger, Kingdom Hearts III, Final Fantasy Tactics: The Ivalice Chronicles, Dark Souls, Dark Souls II, Bloodborne, Demon’s Souls, Sekiro: Shadows Die Twice, Lies of P |
+| [M1632 à M1672](cahier-role-8.md) | Jeux de rôle et tactique | Clair Obscur: Expedition 33, Yakuza: Like a Dragon, Like a Dragon: Infinite Wealth, Yakuza Kiwami 2, Like a Dragon: Ishin! |
+| [M1673 à M1744](cahier-av-1.md) | Exploration et aventure | Donkey Kong Country, Donkey Kong Country 2: Diddy’s Kong Quest, Donkey Kong Country 3: Dixie Kong’s Double Trouble!, Donkey Kong Country Returns, Donkey Kong Country: Tropical Freeze, Donkey Kong Bananza, Super Mario Bros., Super Mario Bros. 2, Super Mario Bros. 3 |
+| [M1745 à M1816](cahier-av-2.md) | Exploration et aventure | Super Mario World, Super Mario World 2: Yoshi’s Island, Super Mario Galaxy, Super Mario Galaxy 2, Super Mario Odyssey, Super Mario 3D Land, Super Mario 3D World, Super Mario Bros. Wonder, Super Princess Peach |
+| [M1817 à M1888](cahier-av-3.md) | Exploration et aventure | Princess Peach: Showtime!, Captain Toad: Treasure Tracker, Super Mario 3D World, Super Mario Land 2: 6 Golden Coins, Mario Kart DS, Diddy Kong Racing, Wario Land 4, Yoshi’s Woolly World, Yoshi’s Crafted World |
+| [M1889 à M1960](cahier-av-4.md) | Exploration et aventure | Mario vs. Donkey Kong, Super Mario Land, Luigi’s Mansion, Luigi’s Mansion: Dark Moon, Luigi’s Mansion 3, The Legend of Zelda, Zelda II: The Adventure of Link, The Legend of Zelda: Ocarina of Time, The Legend of Zelda: Oracle of Seasons |
+| [M1961 à M2032](cahier-av-5.md) | Exploration et aventure | The Legend of Zelda: Oracle of Ages, The Legend of Zelda: The Wind Waker, The Legend of Zelda: The Minish Cap, The Legend of Zelda: Twilight Princess, The Legend of Zelda: Phantom Hourglass, The Legend of Zelda: Spirit Tracks, The Legend of Zelda: Skyward Sword, The Legend of Zelda: A Link Between Worlds, The Legend of Zelda: Echoes of Wisdom |
+| [M2033 à M2104](cahier-av-6.md) | Exploration et aventure | Resident Evil 2 (2019), Resident Evil 3 (2020), Resident Evil 7: Biohazard, Resident Evil Village, The Evil Within 2, Outlast, Outlast 2, Little Nightmares, Little Nightmares II |
+| [M2105 à M2176](cahier-av-7.md) | Exploration et aventure | SOMA, Alan Wake, Alan Wake 2, Amnesia: Rebirth, Celeste, Inside, What Remains of Edith Finch, Firewatch, It Takes Two |
+| [M2177 à M2216](cahier-av-8.md) | Exploration et aventure | A Way Out, Untitled Goose Game, Stray, Cuphead, The Walking Dead: Season One |
+| [M2217 à M2246](cahier-niches-1.md) | Simulation, coopération et logistique | RimWorld, Anno 1800, Elite Dangerous, SnowRunner, Deep Rock Galactic, FTL: Faster Than Light |
+| [M2247 à M2273](cahier-niches-2.md) | Simulation, coopération et logistique | Against the Storm, Crusader Kings III, We Were Here Together, Frostpunk 2, Hardspace: Shipbreaker, Sea of Thieves |
+
 ## Index des études complémentaires
 
-Les 50 premiers cas se trouvent directement ci-dessous. Les 460 autres sont répartis en 16 cahiers. Le lecteur `scripts/corpus.py` les interroge ensemble. Les identifiants historiques M01 à M50 sont conservés. Une « mission » peut ici désigner une section de chapitre, un contrat, une activité, un scénario de stratégie ou une rencontre de personnage. Les titres de routes, d’objectifs libres et de rencontres n’impliquent pas une entrée officielle dans le journal du jeu. La catégorie principale ou secondaire suit la fonction jouée dans le guide et peut varier avec les embranchements et les éditions.
+Les 50 premiers cas se trouvent directement ci-dessous. Les 460 suivants sont répartis en 16 cahiers. Le lecteur `scripts/corpus.py` les interroge ensemble. Les identifiants historiques M01 à M50 sont conservés. Une « mission » peut ici désigner une section de chapitre, un contrat, une activité, un scénario de stratégie ou une rencontre de personnage. Les titres de routes, d’objectifs libres et de rencontres n’impliquent pas une entrée officielle dans le journal du jeu. La catégorie principale ou secondaire suit la fonction jouée dans le guide et peut varier avec les embranchements et les éditions.
 
 | Cahier | Jeux traités |
 | --- | --- |

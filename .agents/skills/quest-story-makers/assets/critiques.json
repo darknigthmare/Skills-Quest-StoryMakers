@@ -1,0 +1,132 @@
+[
+  {
+    "id": "R01",
+    "jeu": "Assassin’s Creed IV Black Flag",
+    "titre": "Filatures en mer puis à terre",
+    "risque": "Répétition",
+    "lecture": "La cible change de véhicule. La distance à maintenir reste la seule décision pendant deux séquences.",
+    "correction": "Laisser le joueur deviner sa destination et la précéder en coupant à travers les maisons.",
+    "essai": "Arriver avant la cible. La scène doit démarrer depuis la bonne position, même si on ne l’a plus en vue.",
+    "source": "https://www.watchmojo.com/articles/worst-thing-about-every-assassins-creed-game"
+  },
+  {
+    "id": "R02",
+    "jeu": "Grand Theft Auto Vice City",
+    "titre": "Demolition Man",
+    "risque": "Apprentissage sous pression",
+    "lecture": "La précision du petit hélicoptère, la lecture des étages et la course contre la montre peuvent surcharger le premier essai.",
+    "correction": "Conserver le choix de l’ordre des étages. Faire de la première approche libre un repérage où le trajet de retour est lisible.",
+    "essai": "Un novice peut-il expliquer ce qu’il fera différemment après sa première tentative ?",
+    "source": "https://www.gtabase.com/gta-vice-city/missions/demolition-man"
+  },
+  {
+    "id": "R03",
+    "jeu": "Skyrim",
+    "titre": "No Stone Unturned",
+    "risque": "Mémoire de collection",
+    "lecture": "Une longue collecte de pierres commencée avant identification peut laisser le joueur sans souvenir des endroits déjà visités.",
+    "correction": "Reporter automatiquement sur une carte les lieux de découverte. Faire expertiser une pierre même si le commanditaire est indisponible.",
+    "essai": "Reprendre une sauvegarde après plusieurs semaines et éviter de fouiller deux fois la même salle.",
+    "source": "https://www.gamebanshee.com/skyrim/walkthrough/nostoneunturned.php"
+  },
+  {
+    "id": "R04",
+    "jeu": "GTA San Andreas · PS2",
+    "titre": "Supply Lines…",
+    "risque": "Coût invisible",
+    "lecture": "Dans la version PS2 décrite, le carburant diminue même à l’arrêt. Apprendre à piloter consomme aussi le budget du retour.",
+    "correction": "Faire dépendre la dépense de la poussée et placer la jauge de retour sur la réserve nécessaire au trajet actuel.",
+    "essai": "Rester immobile pour apprendre les commandes, puis vérifier que le vol reste réalisable.",
+    "source": "https://kotaku.com/the-10-worst-missions-from-the-classic-gta-trilogy-1846992324/10"
+  },
+  {
+    "id": "R05",
+    "jeu": "The Witcher 3",
+    "titre": "A Frying Pan, Spick and Span",
+    "risque": "Contre-exemple · livraison",
+    "lecture": "En réduisant le service au marqueur de la poêle on manquerait ce que le corps et les papiers brûlés permettent de reconstruire.",
+    "correction": "Préserver la possibilité de saisir l’objet et de partir. Placer l’indice troublant sur le trajet du retour.",
+    "essai": "Faire la remise immédiatement, puis comparer avec une visite curieuse. L’observation doit apporter une lecture supplémentaire.",
+    "source": "https://www.gamebanshee.com/thewitcher3/walkthrough/afryingpanspickandspan.php"
+  },
+  {
+    "id": "R06",
+    "jeu": "The Wind Waker",
+    "titre": "Recherche de la Triforce",
+    "risque": "Coût répété",
+    "lecture": "La version d’origine enchaîne carte, paiement de traduction et récupération. L’édition HD raccourcit cette chaîne pour une partie des fragments.",
+    "correction": "Faire varier le moyen de localisation. Conserver les détours qui demandent de bien lire la mer ou de manœuvrer.",
+    "essai": "Chronométrer les décisions de navigation et le temps de transaction sur deux fragments consécutifs.",
+    "source": "https://zeldauniverse.net/2013/09/04/nintendo-listens-to-fans-the-wind-waker-hd-triforce-quest-changes-detailed/"
+  },
+  {
+    "id": "R07",
+    "jeu": "Metroid Prime",
+    "titre": "Artéfacts chozos",
+    "risque": "Retour sur ses pas",
+    "lecture": "Chercher les artéfacts tard dans le parcours risque de casser la montée vers la fin si le joueur a peu exploré.",
+    "correction": "Présenter un premier indice pendant un trajet naturel et faire des retours une occasion de maîtriser une capacité récente.",
+    "essai": "Comparer la fin en ligne directe et après exploration. Identifier les retours où la traversée n’a plus évolué.",
+    "source": "https://refractiongaming.wordpress.com/2017/02/03/refraction-reviews-metroid-prime/"
+  },
+  {
+    "id": "R08",
+    "jeu": "Mass Effect 2",
+    "titre": "Prospection orbitale",
+    "risque": "Routine de ressources",
+    "lecture": "L’analyse des planètes devient répétitive si le joueur pense devoir épuiser chaque filon pour équiper son équipe.",
+    "correction": "Indiquer le coût restant de l’amélioration choisie et permettre de s’arrêter une fois le stock atteint.",
+    "essai": "Observer si le joueur sait quand retourner au vaisseau sans consulter un guide.",
+    "source": "https://games.softpedia.com/blog/Mass-Effect-2-That-Strip-Mining-Mini-Game-134368.shtml"
+  },
+  {
+    "id": "R09",
+    "jeu": "Dragon Age Inquisition",
+    "titre": "Marches solitaires",
+    "risque": "Saturation locale",
+    "lecture": "Une carte de départ très fournie peut être interprétée comme une obligation de terminer la région avant de partir.",
+    "correction": "Faire proposer le départ par un compagnon dès qu’une autre région est disponible. Préserver les affaires locales au retour.",
+    "essai": "Une personne qui veut avancer sait-elle où partir et ce qu’elle peut remettre à plus tard ?",
+    "source": "https://kotaku.com/dragon-age-inquisition-has-a-filler-problem-1667277518"
+  },
+  {
+    "id": "R10",
+    "jeu": "World of Warcraft",
+    "titre": "Sabots de zhévra",
+    "risque": "Butin et fiction",
+    "lecture": "Un animal reconnaissable par ses sabots fournit un composant de quête. Une série de prises vides peut rendre la demande absurde.",
+    "correction": "Faire préciser la qualité recherchée et rendre l’état de la piste lisible avant le choix de la cible.",
+    "essai": "Essayer la série de tirages la moins favorable. Donner une autre méthode d’obtention si elle ne fait qu’allonger la boucle.",
+    "source": "https://warcraft.wiki.gg/wiki/Zhevra_Hooves"
+  },
+  {
+    "id": "R11",
+    "jeu": "Metal Gear Solid V",
+    "titre": "Rejouer les opérations",
+    "risque": "Contre-exemple · reprise",
+    "lecture": "Les objectifs déjà accomplis restent validés lors d’une reprise. Réinitialiser ces succès pour un objectif alternatif créerait une corvée.",
+    "correction": "Séparer le bilan de la tentative et le registre de maîtrise. Montrer ce que le joueur peut encore essayer.",
+    "essai": "Rejouer en empruntant une route incompatible avec une première réussite et vérifier les deux bilans.",
+    "source": "https://www.gamepressure.com/mgs5thephantompain/repeating-completed-missions/zb7b20"
+  },
+  {
+    "id": "R12",
+    "jeu": "Red Dead Redemption 2",
+    "titre": "Escorte sous le feu",
+    "risque": "Liberté de manœuvre",
+    "lecture": "Un témoignage de joueur rapporte qu’une sortie du périmètre pour attaquer les tireurs a provoqué un échec d’escorte.",
+    "correction": "Simuler ce que risque réellement le compagnon. Signaler sa difficulté par son appel et rendre le retour possible.",
+    "essai": "Quitter le rayon pour déloger les tireurs. Exiger une cause perceptible à chaque échec.",
+    "source": "https://sidequest.blog/2024/03/07/vanishing-horizons-a-perspective-on-red-dead-redemption-2/"
+  },
+  {
+    "id": "R13",
+    "jeu": "GTA San Andreas",
+    "titre": "Wrong Side of the Tracks",
+    "risque": "Retour visuel",
+    "lecture": "Coller au train semble logique à moto. Le passager perd pourtant son angle de tir vers le toit.",
+    "correction": "Montrer les balles frappant le flanc et faire demander du recul au passager avant la fin du trajet.",
+    "essai": "Un joueur qui se rapproche au premier essai sait-il pourquoi il doit s’écarter au second ?",
+    "source": "https://www.gamesradar.com/the-infamous-gta-san-andreas-train-mission-has-a-simple-solution/"
+  }
+]

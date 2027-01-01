@@ -1,0 +1,71 @@
+{
+  "question": "Qui a libéré le frein de la clinique avant l’ordre d’évacuation ?",
+  "suspects": [
+    "Mara",
+    "Sol",
+    "Var"
+  ],
+  "auteur": "Var",
+  "chronologie": [
+    {
+      "minute": 0,
+      "fait": "17 h 40. Le sas de plongée de Sol est plombé. Mara quitte le bassin à la barre du Râle. Les trois officiers possèdent chacun une clé du frein."
+    },
+    {
+      "minute": 2,
+      "fait": "17 h 42. Var déverrouille le frein sur le ponton pour dégager le chenal du pétrolier. Le geste exige une personne sur place."
+    },
+    {
+      "minute": 3,
+      "fait": "17 h 43. L’amarre de secours lâche, déjà effilochée. Le Râle et la clinique dérivent. Le bonnet de Mara séchait depuis le quart de nuit."
+    },
+    {
+      "minute": 4,
+      "fait": "17 h 44. Sol remonte. Var ordonne l’évacuation après coup."
+    }
+  ],
+  "preuves": {
+    "bonnet": {
+      "nature": "rumeur",
+      "source": "appel du veilleur",
+      "observation": "Le veilleur mettrait sa main au feu que Mara était là. Il n’a vu que son bonnet jaune, accroché au volant du frein."
+    },
+    "plomb": {
+      "nature": "constat",
+      "source": "sas",
+      "observation": "Le plomb daté de 17 h 40 est resté intact jusqu’à 17 h 44. Sol était enfermée sous le ponton quand le frein a été ouvert.",
+      "ecarte": [
+        "Sol"
+      ]
+    },
+    "miroir": {
+      "nature": "constat",
+      "source": "caméra du bac",
+      "observation": "Dans le miroir du bac à 17 h 42, Mara tient la barre au large, les deux mains sur la roue.",
+      "ecarte": [
+        "Mara"
+      ]
+    },
+    "caisson": {
+      "nature": "constat",
+      "source": "capteur cardiaque",
+      "observation": "Sur le brassard de plongée de Sol, la pression enregistrée à 17 h 42 correspond à douze mètres de fond.",
+      "ecarte": [
+        "Sol"
+      ]
+    },
+    "sillage": {
+      "nature": "constat",
+      "source": "photo des urgences",
+      "observation": "Un cliché horodaté à 17 h 42 montre le visage de Mara derrière la vitre cassée du Râle, loin du ponton.",
+      "ecarte": [
+        "Mara"
+      ]
+    },
+    "ordre": {
+      "nature": "témoignage",
+      "source": "liaison de secours",
+      "observation": "Var exige le passage du pétrolier pour alimenter les pompes des digues. Un mobile possible, insuffisant pour prouver le geste."
+    }
+  }
+}

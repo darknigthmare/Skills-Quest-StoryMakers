@@ -7,6 +7,7 @@ import sys
 from atelier import RACINE, catalogue
 from corpus import lire
 from parcours import audit
+from terrain import charger, compiler
 
 PAGE = r"""<!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -39,29 +40,30 @@ button.active,.go{background:#12514e;color:white;border-color:#12514e}
 .copy{font:normal clamp(21px,3vw,27px)/1.55 Georgia,serif;margin:18px 0 28px}
 .stage button{display:block;width:100%;text-align:left;margin:10px 0;padding:16px}
 footer{border-top:1px solid #cfdbd6;color:#4f6766;font-size:13px}
+.carnet{background:#e3ebe5;border-left:4px solid #347268;padding:16px 21px;margin:18px 0}.carnet summary{cursor:pointer;font-weight:650}.carnet p{margin:12px 0 0}.carnet b{color:#18554e}.recap{border-bottom:1px solid #d5dad3;padding-bottom:14px}.recap p{font-size:15px;color:#365856}.stage button:hover{background:#edf5f2}html{overflow-wrap:anywhere}
 @media(max-width:940px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.grid{grid-template-columns:1fr}.frame{padding:20px 16px}.tools>*{flex:1 1 100%;max-width:none}nav button{padding:8px 10px;font-size:14px}article{padding:18px}}
 </style></head>
-<body><header><div class="frame"><div class="top"><h1>Quest &amp; StoryMakers</h1><small>Atelier narratif &nbsp; / &nbsp; 02</small></div>
-<nav aria-label="Sections"><button id="cas">Missions</button><button id="formes">Archétypes</button><button id="jeu">Jouer la finale</button></nav>
+<body><header><div class="frame"><div class="top"><h1>Quest &amp; StoryMakers</h1><small>Atelier narratif &nbsp; / &nbsp; 03</small></div>
+<nav aria-label="Sections"><button id="cas">Missions</button><button id="formes">Archétypes</button><button id="jeu">Course · Les Voleurs de foudre</button><button id="terrain">Enquête · Les Amarres</button><button id="risques">Missions à revoir</button></nav>
 </div></header>
 <main id="contenu" class="frame"></main><footer><div class="frame">Lecture locale · Les liens des sources ouvrent un site externe. Les analyses de conception sont des interprétations. Attention aux révélations sur les jeux.</div></footer>
 <script id="data" type="application/json">__DATA__</script>
 <script>
-const {cas,formes,mission}=JSON.parse(document.getElementById("data").textContent);
+const {cas,formes,mission,critiques,port}=JSON.parse(document.getElementById("data").textContent);
 const root=document.getElementById("contenu"),$=id=>document.getElementById(id);
 function el(tag,txt="",cls=""){const n=document.createElement(tag);n.textContent=txt;if(cls)n.className=cls;return n}
 function btn(t,f,c=""){const b=el("button",t,c);b.onclick=f;return b}
 function norm(s){return s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/’/g,"'")}
 let mode="cas",selection=[],compare=false,page=0,scene=mission.depart,facts=new Set(mission.acquis||[]),historyStack=[];
-function onglet(id){mode=id;page=0;selection=[];compare=false;for(const b of document.querySelectorAll("nav button"))b.setAttribute("aria-pressed",b.id===mode?"true":"false");if(mode==="jeu")recit();else bibliotheque()}
-for(const id of ["cas","formes","jeu"])$(id).onclick=()=>onglet(id);
+function onglet(id){mode=id;page=0;selection=[];compare=false;for(const b of document.querySelectorAll("nav button"))b.setAttribute("aria-pressed",b.id===mode?"true":"false");if(mode==="jeu")recit();else if(mode==="terrain")maree();else if(mode==="risques")revoir();else bibliotheque()}
+for(const id of ["cas","formes","jeu","terrain","risques"])$(id).onclick=()=>onglet(id);
 function select(nom,label,options){const s=el("select");s.id=nom;s.setAttribute("aria-label",label);s.add(new Option(label,""));for(const x of Array.from(new Set(options)).sort((a,b)=>a.localeCompare(b,"fr")))s.add(new Option(x,x));s.onchange=filtrer;return s}
 function filtrer(){page=0;compare=false;peindre()}
 function bibliotheque(){
  const m=mode==="cas",data=m?cas:formes;
  const titre=el("h2",m?"Missions à la loupe":"Situations à jouer");
- const info=el("p",m?cas.length+" cas issus de "+new Set(cas.map(x=>x.jeu)).size+" jeux. Comparez jusqu’à trois missions, même si leurs genres diffèrent.":formes.length+" archétypes. Repérez le geste, puis la condition qui peut le rendre intéressant.","muted");
+ const info=el("p",m?cas.length+" cas issus de "+new Set(cas.map(x=>x.jeu)).size+" jeux. Comparez jusqu’à trois situations. Dans les groupes, les thèmes et le statut sont communs à plusieurs cas.":formes.length+" archétypes. Repérez le geste, puis la condition qui peut le rendre intéressant.","muted");
  const bar=el("div","","tools"),q=el("input");q.id="q";q.type="search";q.placeholder=m?"Titre, jeu, geste ou numéro…":"Promesse ou situation…";q.setAttribute("aria-label","Recherche");q.oninput=filtrer;
  bar.append(q,select("filtreA",m?"Tous les jeux":"Toutes les familles",data.map(x=>x.jeu||x.famille)),select("filtreB",m?"Toutes les mécaniques":"Tous les verbes",data.flatMap(x=>x.tags||[x.verbe])));
  if(m)bar.append(select("statut","Tous les statuts",data.map(x=>x.statut)));
@@ -77,7 +79,7 @@ function peindre(){
  if(!lignes.length)vue.append(el("p","Aucun résultat pour cette combinaison. Modifiez la recherche ou effacez les filtres."));
  for(const x of lignes.slice(compare?0:page*12,compare?3:(page+1)*12)){
   const card=el("article"),tab=el("div","","bottom"),chips=el("div","","chips");
-  card.append(el("div",x.id+"  /  "+(x.statut||x.verbe),"id"),el("p",x.jeu||x.famille,"key"),el("h3",x.titre||x.nom),el("p",x.actions||x.promesse),el("p",x.analyse||x.variante,"lesson"));
+  card.append(el("div",x.id+"  /  "+(x.statut||x.verbe),"id"),el("p",x.jeu||x.famille,"key"),el("h3",x.titre||x.nom),el("p",x.actions||x.promesse),el("p",x.groupe?"Lecture du groupe · "+x.analyse:x.analyse||x.variante,"lesson"));
   if(!m)card.append(el("p",x.risque,"muted"));
   for(const tag of x.tags||[x.verbe])chips.append(el("span",tag));card.append(chips);
   if(m){for(const [i,url] of x.sources.entries()){const link=el("a",i?"Complément":"Source ↗");link.href=url;link.target="_blank";link.rel="noopener noreferrer";tab.append(link)}}
@@ -100,6 +102,32 @@ function recit(){
  const line=el("div","","line"),undo=btn("Geste précédent",()=>{const dernier=historyStack.pop();scene=dernier[0];facts=new Set(dernier[1]);recit()});undo.disabled=!historyStack.length;
  line.append(undo,btn("Recommencer",()=>{historyStack=[];scene=mission.depart;facts=new Set(mission.acquis||[]);recit()},"go"));wrap.append(bloc,line);root.replaceChildren(wrap);scrollTo(0,0)
 }
+const parcours=[],refs=port.textes;
+function maree(){
+ const scene=port.lieux[parcours.length?parcours.at(-1)[1]:0],wrap=el("section","","story"),bloc=el("div","","stage");
+ wrap.append(el("h2","Les Amarres"),el("p","Remorquage et enquête · Six dénouements. Le temps avance à chaque manœuvre. Lire les pièces du dossier ne coûte rien.","muted"));
+ if(parcours.length){
+ const precedent=el("div","","recap");precedent.setAttribute("aria-live","polite");
+ for(const note of parcours.at(-1)[2])precedent.append(el("p",refs[note]));bloc.append(precedent)}
+ bloc.append(el("p",scene.fin?"Épilogue":"Manœuvre "+(parcours.length+1),"id"),el("p",refs[scene.t],"copy"));
+ const dossier=el("details","","carnet");dossier.append(el("summary","Dossier du frein · "+scene.p.length+" pièces"),el("p",port.question));
+ for(const k of scene.p){const piece=port.preuves[k],texte=el("p");texte.append(el("b",piece[0]+" · "+piece[1]+" — "),document.createTextNode(piece[2]));dossier.append(texte)}
+ if(scene.lieu==="audience")dossier.open=true;
+ bloc.append(dossier);
+ for(const a of scene.a){const choice=btn(refs[a[0]],()=>{parcours.push(a);maree()});choice.dataset.action=a[3];bloc.append(choice)}
+ const line=el("div","","line"),undo=btn("Manœuvre précédente",()=>{parcours.pop();maree()});undo.disabled=!parcours.length;
+ line.append(undo,btn("Recommencer",()=>{parcours.length=0;maree()},"go"));
+ if(scene.fin){const journal=el("details","","carnet");journal.append(el("summary","Relire le parcours"));
+ for(const a of parcours){journal.append(el("p",refs[a[0]],"key"));for(const note of a[2])journal.append(el("p",refs[note]))}bloc.append(journal)}
+ wrap.append(bloc,line);root.replaceChildren(wrap);scrollTo(0,0)
+}
+function revoir(){
+ const grid=el("div","","grid");
+ root.replaceChildren(el("h2","Quand la mission perd son joueur"),el("p","13 analyses, dont deux contre-exemples. Chaque correction est une proposition à essayer. Les sources décrivent le jeu ou une critique située.","muted"),el("br"),grid);
+ for(const r of critiques){
+ const card=el("article"),li=el("a","Source ↗");li.href=r.source;li.rel="noopener noreferrer";li.target="_blank";
+ card.append(el("span",r.id+" / "+r.risque,"id"),el("p",r.jeu,"key"),el("h3",r.titre),el("p",r.lecture),el("p",r.correction,"lesson"),el("p",r.essai,"muted"),el("br"),li);grid.append(card)}
+}
 onglet("cas")
 </script></body></html>"""
 
@@ -108,8 +136,22 @@ def produire():
     mission = json.loads((RACINE / "assets/orage.json").read_text(encoding="utf-8"))
     if audit(mission)["erreurs"]:
         raise ValueError("Corriger la mission avant export.")
-    paquet = dict(cas=lire(), formes=list(catalogue().values()), mission=mission)
-    return PAGE.replace("__DATA__", json.dumps(paquet, ensure_ascii=False).replace("<", "\\u003c"))
+    mystere = charger(RACINE / "assets/affaire.json")
+    r = compiler(charger(RACINE / "assets/terrain.json"),mystere)
+    if r["erreurs"]:
+        raise ValueError("Corriger les issues de la mission.")
+    index = {}
+    def cle(s):
+        return index.setdefault(s,len(index))
+    lieux = [dict(t=cle(e["texte"]), fin=e["fin"], lieu=e["lieu"],
+                  p=[i["id"] for i in e["dossier"]["dossier"]],
+                  a=[[cle(a["texte"]),a["vers"],[cle(s) for s in a["notes"]],a["id"]] for a in e["actions"]])
+             for e in r["graphe"]]
+    port = dict(question=mystere["question"],textes=list(index),lieux=lieux,
+                preuves={k:[i["nature"],i["source"],i["observation"]] for k,i in mystere["preuves"].items()})
+    paquet = dict(cas=lire(), formes=list(catalogue().values()), mission=mission,port=port,
+                  critiques=charger(RACINE / "assets/critiques.json"))
+    return PAGE.replace("__DATA__", json.dumps(paquet, ensure_ascii=False, separators=(",",":")).replace("<", "\\u003c"))
 
 
 if __name__ == "__main__":

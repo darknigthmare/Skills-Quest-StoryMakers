@@ -1,0 +1,688 @@
+{
+  "titre": "Les Amarres",
+  "version": "3.0.0",
+  "debut": "cale",
+  "acquis": [
+    "palan",
+    "bonnet",
+    "ordre",
+    "vedette"
+  ],
+  "verbes": [
+    "piloter",
+    "couper",
+    "tracter",
+    "filmer",
+    "négocier",
+    "arrimer",
+    "plonger",
+    "dévier",
+    "témoigner",
+    "attendre",
+    "écouter"
+  ],
+  "faits": [
+    "palan",
+    "vedette",
+    "secours",
+    "abandon",
+    "visage",
+    "vigie",
+    "interdit",
+    "accord",
+    "treuil",
+    "canal",
+    "devers",
+    "filet",
+    "patients",
+    "echouage",
+    "dette",
+    "embuscade",
+    "temoin",
+    "equipe",
+    "rival",
+    "classe",
+    "preuve",
+    "accuse",
+    "faute",
+    "reparation"
+  ],
+  "personnages": {
+    "Mara": {
+      "veut": "Récupérer le Râle et sa place de cheffe de flottille.",
+      "limite": "Elle évite d’aborder une coque qui transporte des patients.",
+      "habitude": "Elle siffle deux fois avant de tendre une aussière."
+    },
+    "Sol": {
+      "veut": "Tenir sa promesse de sortir tout le service de dialyse.",
+      "limite": "Elle refuse qu’on maquille une erreur de manœuvre.",
+      "habitude": "Elle frappe dans la clé pour cacher le tremblement de sa main."
+    },
+    "Var": {
+      "veut": "Ouvrir une voie au carburant des pompes qui protègent la ville.",
+      "limite": "Il ne peut surveiller qu’un seul chenal avec sa vedette.",
+      "habitude": "Il annonce l’heure avant chaque instruction."
+    }
+  },
+  "lieux": {
+    "cale": {
+      "texte": "17 h 44. Une clinique flottante glisse vers les piliers du viaduc. La barre du frein a été déverrouillée manuellement sur le ponton à 17 h 42. Trois clés existent, celles de Sol, de Mara et du capitaine Var. À bâbord, le Râle de Mara tourne sur lui-même. Une aussière est prise dans son hélice. Tu pilotes le Silex. La vague passera sous le viaduc dans trois manœuvres.",
+      "actions": {
+        "aider": {
+          "verbe": "tracter",
+          "texte": "Offrir ton palan à Mara et la tirer de la passe.",
+          "vers": "ponton",
+          "effet": "La chaîne sort tout entière du tambour. Deux sifflets répondent dans la bruine. Il faudra trouver autre chose pour tenir la clinique.",
+          "retire": [
+            "palan"
+          ],
+          "ajoute": [
+            "secours",
+            "visage"
+          ],
+          "temoins": {
+            "Mara": [
+              "secours",
+              "visage"
+            ]
+          },
+          "lien": {
+            "Mara": 2
+          }
+        },
+        "doubler": {
+          "verbe": "piloter",
+          "texte": "Passer dans son étrave. Le remous la repoussera vers la vase.",
+          "vers": "ponton",
+          "effet": "La coque du Râle racle la grève. Mara te voit passer. Une pale se tord sur le fond.",
+          "ajoute": [
+            "abandon",
+            "visage"
+          ],
+          "temoins": {
+            "Mara": [
+              "visage",
+              "abandon"
+            ]
+          },
+          "lien": {
+            "Mara": -2
+          }
+        },
+        "couper": {
+          "verbe": "couper",
+          "texte": "Couper le câble depuis l’arrière, dans l’angle mort de sa cabine.",
+          "vers": "ponton",
+          "effet": "Le câble fouette le garde-corps. La cabine reste dans le brouillard. Mara ignore qui l’a dégagée.",
+          "ajoute": [
+            "secours"
+          ],
+          "temoins": {
+            "Mara": [
+              "secours"
+            ]
+          }
+        }
+      }
+    },
+    "ponton": {
+      "texte": "Le ponton se fend. Sol sort du sas, les doigts tremblants. « Tu prends la barre ou je la prends ? » Sur la rive, un projecteur de la capitainerie cherche les bateaux qui entrent dans le chenal. La caméra du bac et le plomb du sas vont être emportés par la vague.",
+      "actions": {
+        "filmer": {
+          "verbe": "filmer",
+          "texte": "Passer devant le projecteur pour sauver la vidéo du bac.",
+          "vers": "approche",
+          "effet": "Le faisceau balaie ton numéro. La dernière image de la caméra s’imprime sur le traceur.",
+          "ajoute": [
+            "miroir",
+            "vigie"
+          ],
+          "temoins": {
+            "Var": [
+              "vigie"
+            ]
+          }
+        },
+        "bas": {
+          "verbe": "plonger",
+          "texte": "Confier le Silex à Sol et passer sous la tôle pour lire le plomb du sas.",
+          "vers": "approche",
+          "effet": "Elle cale sa main contre la tienne pour prendre la roue. Sous la tôle, la fermeture porte encore les horaires.",
+          "ajoute": [
+            "plomb",
+            "accord"
+          ],
+          "lien": {
+            "Sol": 1
+          },
+          "temoins": {
+            "Sol": [
+              "accord"
+            ]
+          }
+        },
+        "tenir": {
+          "verbe": "écouter",
+          "texte": "Te placer derrière Sol et lui tenir le poignet pendant qu’elle gouverne.",
+          "vers": "approche",
+          "effet": "« Un peu moins fort. Voilà. » Le brassard appuyé contre ta manche fait défiler le profil de plongée.",
+          "ajoute": [
+            "accord",
+            "caisson"
+          ],
+          "temoins": {
+            "Sol": [
+              "accord"
+            ]
+          },
+          "lien": {
+            "Sol": 2
+          }
+        },
+        "direct": {
+          "verbe": "piloter",
+          "texte": "Filer tout droit pendant que le projecteur regarde ailleurs.",
+          "vers": "approche",
+          "effet": "La poupe du Silex emporte la passerelle. Le chenal est encore libre."
+        }
+      }
+    },
+    "approche": {
+      "texte": "La vague blanchit la dernière pile. Les fenêtres de la clinique sont à ta hauteur. Les matelas sont sanglés au plafond, côté sec. Une infirmière à la fenêtre agite un appareil photo encore attaché à son poignet.",
+      "actions": {
+        "tirer": {
+          "verbe": "tracter",
+          "texte": "Crocher le câble dans l’anneau du pont et prendre le chenal.",
+          "vers": "lame",
+          "effet": "La clinique pivote sur sa chaîne. Sol a juste le temps de saisir l’appareil que lance l’infirmière.",
+          "si": [
+            "palan"
+          ],
+          "sauf": [
+            "interdit"
+          ],
+          "retire": [
+            "palan"
+          ],
+          "ajoute": [
+            "canal",
+            "sillage"
+          ]
+        },
+        "lier": {
+          "verbe": "arrimer",
+          "texte": "À deux, passer une sangle dans les fenêtres et serrer les coques bord à bord.",
+          "vers": "lame",
+          "effet": "Sol coince la sangle avec la clé que tu tiens. Sur le brassard accroché à la rambarde tu lis sa dernière profondeur. Les deux coques ne font plus qu’une.",
+          "si": [
+            "accord"
+          ],
+          "minimum": {
+            "Sol": 1
+          },
+          "ajoute": [
+            "treuil",
+            "caisson"
+          ]
+        },
+        "marche": {
+          "verbe": "négocier",
+          "texte": "Proposer à Mara la barre du convoi contre un remorquage à deux.",
+          "vers": "lame",
+          "effet": "« À mon signal. » Elle te lance une deuxième ligne. L’infirmière l’utilise pour faire glisser son appareil jusqu’à toi.",
+          "si": [
+            "dette"
+          ],
+          "minimum": {
+            "Mara": 1
+          },
+          "ajoute": [
+            "equipe",
+            "sillage"
+          ]
+        },
+        "derive": {
+          "verbe": "dévier",
+          "texte": "Utiliser le courant de retour près de la pile, sans câble.",
+          "vers": "lame",
+          "effet": "L’eau revient vers la ville. La clinique passe à quelques centimètres du béton. La caméra du bac tombe sur ton pont, son écran affiche le dernier passage de Mara.",
+          "ajoute": [
+            "devers",
+            "miroir"
+          ]
+        },
+        "refus": {
+          "verbe": "attendre",
+          "texte": "Laisser passer le pétrolier de Var.",
+          "vers": "lame",
+          "effet": "Une traînée noire entre dans la cour de l’hôpital. Les pompes de la digue redémarrent.",
+          "ajoute": [
+            "filet"
+          ]
+        }
+      }
+    },
+    "lame": {
+      "texte": "Le viaduc disparaît dans l’écume. L’infirmière a noué les draps en échelle. Le brassard de plongée de Sol pend à la main courante, juste au ras de l’eau. Sol cogne dans la clé. Tu entends sa main trembler.",
+      "actions": {
+        "vague": {
+          "verbe": "piloter",
+          "texte": "Remonter la face de la vague en guidant la clinique vers l’abri.",
+          "vers": "audience",
+          "effet": "Les fenêtres s’allument l’une après l’autre. En redescendant tu retrouves les malades à bord, au sec.",
+          "sauf": [
+            "filet"
+          ],
+          "ajoute": [
+            "patients"
+          ],
+          "temoins": {
+            "Mara": [
+              "patients"
+            ]
+          }
+        },
+        "toit": {
+          "verbe": "arrimer",
+          "texte": "Abandonner la coque et prendre les patients par le toit.",
+          "vers": "audience",
+          "effet": "Les lits glissent le long des draps jusque sur ton pont. La clinique se brise sur la pile. L’infirmière apporte son dernier cliché.",
+          "ajoute": [
+            "echouage",
+            "patients",
+            "sillage"
+          ],
+          "temoins": {
+            "Mara": [
+              "patients"
+            ]
+          }
+        },
+        "main": {
+          "verbe": "piloter",
+          "texte": "Lâcher la barre. Laisser Sol négocier la descente.",
+          "vers": "audience",
+          "effet": "Son premier ordre est un murmure. Au second, les deux ponts lui obéissent. La clinique glisse sur un lit de vase, entière.",
+          "minimum": {
+            "Sol": 2
+          },
+          "sauf": [
+            "filet"
+          ],
+          "ajoute": [
+            "patients",
+            "temoin"
+          ],
+          "temoins": {
+            "Sol": [
+              "temoin"
+            ],
+            "Mara": [
+              "patients"
+            ]
+          },
+          "lien": {
+            "Sol": 1
+          }
+        },
+        "subir": {
+          "verbe": "attendre",
+          "texte": "Rester à couvert. Laisser les sauveteurs du port prendre la relève.",
+          "vers": "audience",
+          "effet": "Les canots récupèrent la dernière équipe au matin. La clinique est au fond. Le service de nuit est transféré à l’intérieur des terres.",
+          "ajoute": [
+            "echouage"
+          ]
+        },
+        "brassard": {
+          "verbe": "plonger",
+          "texte": "Laisser couler la coque pour repêcher le brassard de plongée de Sol.",
+          "effet": "Sol ramène les patients sur le toit pendant que tu remontes le brassard accroché à la main courante. Sur le canot elle détourne les yeux. « On aurait pu garder le service ici. »",
+          "vers": "audience",
+          "si": [
+            "miroir"
+          ],
+          "sauf": [
+            "plomb",
+            "caisson",
+            "filet"
+          ],
+          "ajoute": [
+            "caisson",
+            "echouage",
+            "patients"
+          ],
+          "lien": {
+            "Sol": -1
+          },
+          "temoins": {
+            "Sol": [
+              "echouage"
+            ],
+            "Mara": [
+              "patients"
+            ]
+          }
+        }
+      }
+    },
+    "audience": {
+      "texte": "Au matin, il ne reste de la capitainerie qu’un bureau sur la grève. Les trois officiers attendent ta déposition. Le veilleur serre le bonnet de Mara contre lui. Tu peux consulter les éléments que tu as sauvés avant de parler. Le greffier rappelle que l’ouverture exigeait une présence sur le ponton.",
+      "actions": {
+        "prouver": {
+          "verbe": "témoigner",
+          "texte": "Désigner Var devant la commission et produire tes pièces.",
+          "vers": "quai",
+          "effet": "Mara était au large. Sol se trouvait sous l’eau. La seule clé restante est celle de Var.",
+          "deduction": true,
+          "accusation": "Var",
+          "ajoute": [
+            "preuve"
+          ],
+          "temoins": {
+            "Var": [
+              "preuve"
+            ],
+            "Mara": [
+              "preuve"
+            ]
+          }
+        },
+        "var": {
+          "verbe": "témoigner",
+          "texte": "Désigner Var devant la commission et produire tes pièces.",
+          "vers": "quai",
+          "effet": "Le greffier te demande de distinguer tes soupçons de ce que tu as vu.",
+          "deduction": false,
+          "accusation": "Var",
+          "ajoute": [
+            "accuse"
+          ]
+        },
+        "mara": {
+          "verbe": "témoigner",
+          "texte": "Accuser Mara devant le veilleur.",
+          "vers": "quai",
+          "effet": "Mara dépose sa clé sur le bureau. « On te l’a dit ou tu m’as vue ? »",
+          "accusation": "Mara",
+          "ajoute": [
+            "faute"
+          ],
+          "temoins": {
+            "Mara": [
+              "faute"
+            ]
+          },
+          "lien": {
+            "Mara": -3
+          }
+        },
+        "sol": {
+          "verbe": "témoigner",
+          "texte": "Accuser Sol d’avoir quitté son poste de plongée.",
+          "vers": "quai",
+          "effet": "Elle ferme la boîte à outils. La clé plate reste à terre.",
+          "accusation": "Sol",
+          "ajoute": [
+            "faute"
+          ],
+          "temoins": {
+            "Sol": [
+              "faute"
+            ]
+          },
+          "lien": {
+            "Sol": -3
+          }
+        },
+        "reserver": {
+          "verbe": "attendre",
+          "texte": "Déposer uniquement les pièces sauvées et demander une nouvelle audience.",
+          "vers": "quai",
+          "effet": "Le greffier ferme la chemise sans y inscrire de nom.",
+          "ajoute": [
+            "classe"
+          ]
+        }
+      }
+    },
+    "quai": {
+      "texte": "Six semaines plus tard, la première tempête de la saison couche les grues vers l’est. Du pont du Silex tu vois les pilotes se partager les nouveaux remorquages.",
+      "actions": {
+        "duel": {
+          "verbe": "piloter",
+          "texte": "Accepter la course que Mara organise à marée basse.",
+          "vers": "revanche",
+          "effet": "Elle a choisi les hauts-fonds. Ici, le remous se retourne contre le meneur.",
+          "si": [
+            "embuscade"
+          ]
+        },
+        "reparer": {
+          "verbe": "négocier",
+          "texte": "Céder ta part du prochain convoi pour faire réparer le Râle.",
+          "vers": "reprise",
+          "effet": "Mara accepte le paiement et garde son propre équipage. Sur le quai on remonte l’hélice que tu lui devais.",
+          "si": [
+            "abandon"
+          ],
+          "ajoute": [
+            "reparation"
+          ],
+          "lien": {
+            "Mara": 1
+          }
+        },
+        "aide": {
+          "verbe": "écouter",
+          "texte": "Proposer la conduite du chantier à Sol et lui rendre la clé.",
+          "vers": "chantier",
+          "effet": "Elle trouve le cran où la clé ne tremble plus et te tend l’autre bout du manche.",
+          "si": [
+            "temoin"
+          ],
+          "minimum": {
+            "Sol": 2
+          }
+        },
+        "large": {
+          "verbe": "piloter",
+          "texte": "Suivre Mara au large, au-delà de la dernière bouée.",
+          "vers": "large",
+          "effet": "Deux sifflets. Pour la première fois, le Râle attend ta réponse.",
+          "si": [
+            "dette",
+            "equipe"
+          ],
+          "minimum": {
+            "Mara": 1
+          }
+        },
+        "digue": {
+          "verbe": "négocier",
+          "texte": "Accepter le marché de Var pour alimenter les pompes.",
+          "vers": "marche",
+          "effet": "Le capitaine te remet un laissez-passer. Quelqu’un a déjà gratté le nom du précédent pilote.",
+          "sauf": [
+            "preuve",
+            "accuse"
+          ]
+        },
+        "rentrer": {
+          "verbe": "piloter",
+          "texte": "Prendre seul le premier service du matin.",
+          "vers": "solitaire",
+          "effet": "Le bruit du moteur couvre celui de la ville."
+        }
+      }
+    },
+    "revanche": {
+      "texte": "Le Râle porte un gouvernail court, taillé pour les hauts-fonds. Sur le drapeau du départ, Mara a peint ton numéro à l’envers.",
+      "fin": true
+    },
+    "reprise": {
+      "texte": "Au prochain avis de tempête, une pièce de rechange t’attend au chantier. Aucun mot. L’adresse de l’atelier de Mara est gravée sur le moyeu.",
+      "fin": true
+    },
+    "chantier": {
+      "texte": "L’hiver suivant, les nouvelles recrues s’exercent avec la clé modifiée par Sol. Elle leur apprend à demander une deuxième main avant la manœuvre.",
+      "fin": true
+    },
+    "large": {
+      "texte": "Les toits de la ville noyée apparaissent au jusant. À leur sommet, une lampe vient de s’allumer. Mara te laisse choisir le premier passage.",
+      "fin": true
+    },
+    "marche": {
+      "texte": "Les pompes gardent la ville au sec. À chacun de tes passages les familles évacuées viennent réclamer une place sur le pont.",
+      "fin": true
+    },
+    "solitaire": {
+      "texte": "À chaque marée, une corde neuve attend sur la rambarde du viaduc. Les infirmières se sont organisées.",
+      "fin": true
+    }
+  },
+  "reactions": [
+    {
+      "id": "identifie",
+      "acteur": "Mara",
+      "lieu": "ponton",
+      "sait": [
+        "secours",
+        "visage"
+      ],
+      "texte": "Deux coups brefs dans la radio. « La prochaine passe est pour moi. Je t’en dois une. »",
+      "ajoute": [
+        "dette"
+      ]
+    },
+    {
+      "id": "rancune",
+      "acteur": "Mara",
+      "lieu": "ponton",
+      "sait": [
+        "abandon",
+        "visage"
+      ],
+      "texte": "À la radio Mara réclame un remorquage. Elle donne ton numéro avant le sien.",
+      "ajoute": [
+        "rival"
+      ]
+    },
+    {
+      "id": "barrage",
+      "acteur": "Var",
+      "lieu": "approche",
+      "sait": [
+        "vigie"
+      ],
+      "texte": "« 17 h 45. Silex en vue. » Var déplace son unique vedette devant le chenal pour laisser le champ libre au pétrolier.",
+      "si": [
+        "vedette"
+      ],
+      "ajoute": [
+        "interdit"
+      ],
+      "retire": [
+        "vedette"
+      ]
+    },
+    {
+      "id": "poignet",
+      "acteur": "Sol",
+      "lieu": "approche",
+      "sait": [
+        "accord"
+      ],
+      "texte": "Sol retire son gant. « Fais-moi signe si tu veux qu’on attache les deux coques. »",
+      "minimum": {
+        "Sol": 1
+      }
+    },
+    {
+      "id": "secours",
+      "acteur": "Mara",
+      "lieu": "lame",
+      "sait": [
+        "secours",
+        "visage"
+      ],
+      "texte": "À ton premier écart de barre, Mara tend son câble comme promis.",
+      "si": [
+        "equipe"
+      ]
+    },
+    {
+      "id": "joie",
+      "acteur": "Sol",
+      "lieu": "audience",
+      "sait": [
+        "temoin"
+      ],
+      "texte": "La clé ne résonne plus sur le métal. Sol a gardé les mains sur la roue jusqu’au quai."
+    },
+    {
+      "id": "licence",
+      "acteur": "Var",
+      "lieu": "quai",
+      "sait": [
+        "preuve"
+      ],
+      "texte": "La commission a suspendu Var. Les remorquages de la digue sont répartis entre les équipages."
+    },
+    {
+      "id": "rupture",
+      "acteur": "Sol",
+      "lieu": "quai",
+      "sait": [
+        "faute"
+      ],
+      "texte": "Sol a laissé sa clé sur ton siège. Elle a signé pour un autre navire."
+    },
+    {
+      "id": "provocation",
+      "acteur": "Mara",
+      "lieu": "quai",
+      "sait": [
+        "faute"
+      ],
+      "texte": "Mara t’attend avec un défi écrit sur la voile du Râle. Elle veut rétablir son nom devant tout le port.",
+      "ajoute": [
+        "embuscade"
+      ]
+    },
+    {
+      "id": "contre",
+      "acteur": "Mara",
+      "lieu": "quai",
+      "sait": [
+        "abandon",
+        "visage"
+      ],
+      "texte": "Mara a fait redresser sa pale en attendant la pièce neuve. Elle te défie sur les hauts-fonds où le remous qui l’a échouée se retourne contre le meneur.",
+      "ajoute": [
+        "embuscade"
+      ]
+    },
+    {
+      "id": "signe",
+      "acteur": "Mara",
+      "lieu": "quai",
+      "sait": [
+        "secours",
+        "visage"
+      ],
+      "texte": "Deux sifflets familiers montent du pont du Râle.",
+      "si": [
+        "equipe"
+      ]
+    }
+  ],
+  "exigences": [
+    "revanche",
+    "reprise",
+    "chantier",
+    "large",
+    "marche",
+    "solitaire"
+  ]
+}

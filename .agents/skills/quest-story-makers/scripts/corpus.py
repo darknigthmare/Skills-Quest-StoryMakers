@@ -14,6 +14,34 @@ def normaliser(s):
                    if not unicodedata.combining(c))
 
 
+def nouveaux(cahier, ids):
+    """Les cahiers V3 partagent la source et la leçon à l'échelle d'un groupe."""
+    jeu = statut = lecture = url = None
+    tags = []
+    for ligne in cahier.read_text(encoding="utf-8").splitlines():
+        if ligne.startswith("## "):
+            titre = re.fullmatch(r"## \[([^]]+)\]\((https://[^\s)]+)\)",ligne)
+            if not titre:
+                raise ValueError(f"Titre ou source invalide — {ligne}")
+            jeu,url = titre.groups()
+            statut = lecture = None
+            tags = []
+        elif ligne.startswith("Série · "):
+            _,statut,formes = ligne.split(" · ",2)
+            tags = formes.split(", ")
+        elif ligne.startswith("Lecture · "):
+            lecture = ligne.partition(" · ")[2]
+        elif ligne.startswith("| M"):
+            ident,titre,actions,details = [v.strip() for v in ligne.strip("|").split("|")]
+            if (not re.fullmatch(r"M\d+",ident) or ident in ids or not all(
+                    [jeu,url,statut,lecture,titre,actions,details,tags]) or not all(tags)):
+                raise ValueError(f"Groupe ou ligne invalide — {cahier.name} · {ident}")
+            ids.add(ident)
+            precisions = [] if details=="—" else details.split(", ")
+            yield dict(id=ident,jeu=jeu,titre=titre,actions=actions,analyse=lecture,
+                       statut=statut,tags=tags+precisions,sources=[url],groupe=True)
+
+
 def lire(source=SOURCE):
     resultats = []
     ids = set()
@@ -35,6 +63,9 @@ def lire(source=SOURCE):
         ids.add(ident)
         resultats.append(dict(id=ident, jeu=jeu, titre=titre[1], statut=statut,
                               tags=tags.split(", "), actions=actions, analyse=analyse, sources=urls))
+    if source.name=="corpus.md":
+        for cahier in sorted(source.parent.glob("cahier-*.md")):
+            resultats.extend(nouveaux(cahier,ids))
     if not resultats:
         raise ValueError("Corpus vide")
     return sorted(resultats, key=lambda ligne: int(ligne["id"][1:]))
@@ -58,7 +89,17 @@ def main():
     parser.add_argument("--json", action="store_true")
     parser.add_argument("--bilan", action="store_true", help="Compter les entrées, jeux et sources du filtre")
     parser.add_argument("--tags", action="store_true", help="Lister les formes disponibles")
+    parser.add_argument("--critiques",action="store_true",help="Lire le recueil de diagnostics et variantes")
     args = parser.parse_args()
+    if args.critiques:
+        critiques=json.loads((SOURCE.parents[1]/"assets/critiques.json").read_text("utf-8"))
+        lignes=[r for r in critiques if normaliser(args.jeu) in normaliser(r["jeu"])]
+        if args.json:
+            print(json.dumps(lignes,ensure_ascii=False,indent=2))
+        else:
+            for r in lignes:
+                print("{id} · {jeu} · {titre}\n{risque}\n{lecture}\n{correction}\n{essai}\n{source}\n".format(**r))
+        return 0 if lignes else 1
     cas = lire()
     if args.tags:
         print(", ".join(sorted({t for c in cas for t in c["tags"]})))
@@ -76,6 +117,8 @@ def main():
     else:
         print(f"{len(choix)} cas dans {len({c['jeu'] for c in choix})} jeux")
         for c in choix:
+            if c.get("groupe"):
+                print("Lecture commune au groupe · thèmes et statut indicatifs")
             print("\n{id} · {jeu} · {titre} ({statut})\n{actions}\n{analyse}".format(**c))
             print("  ".join(c["sources"]))
     return 0 if choix else 1

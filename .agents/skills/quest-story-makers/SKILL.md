@@ -3,13 +3,13 @@ name: quest-story-makers
 description: Concevoir, écrire, auditer, réécrire et intégrer les quêtes, missions, campagnes, arcs de personnages, dialogues, enquêtes et événements procéduraux de jeux vidéo. Utiliser pour un scénario de jeu, une bible narrative, du quest design ou du game writing, des choix et conséquences, des missions FedEx, des objectifs répétitifs, des PNJ peu crédibles, une incohérence de lore, un récit environnemental ou une mission à rendre diégétique et jouable. Convient aux jeux linéaires, émergents, solo et coop. Ne pas déclencher pour une simple tâche technique sans portée narrative.
 ---
 
-# Skills-Quest&StoryMakers · V2
+# Skills-Quest&StoryMakers · V3
 
 ## Chercher d’abord ce qui donne envie de jouer
 
 Partir d’une action qu’on aurait plaisir à tenter, d’un risque qu’on choisit de prendre ou d’une question dont on veut vraiment connaître la réponse. Le lore explique pourquoi cela arrive ici et à ces personnages. Une justification crédible ne suffit jamais à rendre une action intéressante.
 
-1. Lire les contraintes du jeu ci-dessous. Puis consulter le [corpus de 510 situations dans 115 jeux](references/corpus.md) à la section la plus proche. Pour une création ou une refonte complète, rapprocher une mission du même genre et une autre qui fait jouer le même verbe autrement. Pour une réplique isolée, aller droit au texte.
+1. Lire les contraintes du jeu ci-dessous. Puis consulter le [corpus de 2 273 situations dans 330 jeux](references/corpus.md) à la section la plus proche. Pour une création ou une refonte complète, rapprocher une mission du même genre et une autre qui fait jouer le même verbe autrement. Pour une réplique isolée, aller droit au texte.
 2. En extraire l’action, ce qui résiste, la façon dont le joueur influe sur le résultat et le moment mémorable. Repérer aussi une limite ou un contre-exemple. Composer une situation originale avec les moyens du jeu. Garder les références comme notes de conception, sauf demande d’analyse. Ne jamais copier une scène.
 3. Éprouver le concept avec [le test du joueur](references/selection.md). Retirer la prose, le butin et les cases à cocher. Formuler ce que le joueur espère réussir et ce qu’il peut tenter dans les prochaines secondes. Une découverte, un geste expressif, une négociation ou la maîtrise d’un déplacement peuvent suffire. Si la seule réponse est « faire avancer la quête », changer le geste, fondre le passage dans une autre activité ou le supprimer.
 4. **Déléguer la comptabilité au jeu.** Ne pas faire compter des lits, comparer des listes, scanner des décors, relever des chiffres, appuyer sur chaque interrupteur ni confirmer des faits que le personnage sait déjà. Exception quand déduire une règle, organiser une production, exercer une compétence de simulation ou coordonner une équipe constitue réellement le jeu. Montrer précisément comment l’information change l’action.
@@ -18,7 +18,7 @@ Partir d’une action qu’on aurait plaisir à tenter, d’un risque qu’on ch
 
 Les [100 archétypes](references/archetypes.md) fournissent les verbes à tester. Choisir une situation réellement jouable, éventuellement deux si la première transforme la seconde. Pour une commande précise, filtrer via `python scripts/atelier.py --verbe piloter`. Pour une mission existante, vérifier les dix axes du [laboratoire](references/laboratoire.md) et confronter le résultat au contenu avant de réécrire. Un formulaire rempli n’est pas une preuve d’intérêt.
 
-Pour filtrer les exemples, utiliser la table ou, dans une copie locale du skill, `python scripts/corpus.py --tag fedex`, `--tag infiltration`, `--jeu "Death Stranding"` ou `--id M03 M11 M24`. Pour une comparaison interactive locale, `python scripts/atlas.py atelier.html` exporte les cas, archétypes et la finale en lecture autonome. Ne pas prétendre avoir consulté le corpus si la ressource manque.
+Pour filtrer les exemples, utiliser la table ou, dans une copie locale du skill, `python scripts/corpus.py --tag fedex`, `--tag infiltration`, `--jeu "Death Stranding"` ou `--id M03 M11 M24`. Pour une comparaison interactive locale, `python scripts/atlas.py atelier.html` exporte les cas, les archétypes, les diagnostics et deux aventures textuelles autonomes. Ne pas prétendre avoir consulté le corpus si la ressource manque.
 
 ## Partir du jeu réel
 
@@ -26,6 +26,15 @@ Pour filtrer les exemples, utiliser la table ou, dans une copie locale du skill,
 2. Séparer **établi**, **supposé**, **proposé** et **contradictoire**. Respecter les décisions explicites de l’auteur et la continuité choisie. Distinguer une croyance locale d’une loi du monde. Si le jeu et la bible divergent, nommer l’écart, préserver ce qui fonctionne et proposer la correction minimale. Sans sources, avancer avec les hypothèses réversibles les plus sobres. Ne jamais présenter un ajout comme canonique.
 3. Reconstituer la situation sans le joueur. Qui veut quoi, pour quelle raison aujourd’hui, que fait cette personne pendant ce temps, que coûte l’inaction ? Pourquoi le protagoniste s’en mêlerait-il et pourquoi un autre habitant ne s’en est-il pas déjà chargé ? Accepter aussi un détour libre, une rivalité, une obligation de métier ou une enquête sans donneur de quête.
 4. Consulter [la liaison avec les outils de production](references/liaisons.md) si le projet utilise Level Design Master, Fidelity Followers, NextGen Contextual Tech, GameFactory-3A ou img2threejs. Vérifier les accès, raccourcis et objectifs à partir du plan actuel. Garder ici la responsabilité du lien entre action, sens et conséquence. N’imposer aucun outil, moteur ou système supplémentaire pour une idée qui fonctionne déjà.
+
+## Choisir les contrôles utiles
+
+- Pour une **campagne, un DLC ou un audit**, consulter [Direction et contrôle du dépôt](references/direction.md). Chercher dans le jeu actuel les arcs abandonnés, les connaissances impossibles, les gestes redondants et les fausses conséquences. Vérifier aussi ce qui se passe si le joueur saute les quêtes de compagnon ou rejoint directement une extension. Tester le chemin le plus court vers chaque problème. Pour une demande de correction, modifier la source d’autorité puis vérifier à nouveau.
+- Pour une **mission à solutions multiples**, lire [Les Amarres](references/terrain.md). Construire les accès avec les gestes réels du projet, les ressources consommées et la position des témoins. Retirer successivement une capacité, le compagnon et la récompense. Préserver une sortie cohérente ou un échec clairement voulu.
+- Pour une **enquête**, partir de la chronologie cachée et du lieu. Construire plusieurs observations indépendantes. Rendre une fausse piste explicable et proposer une résolution anticipée. Ne jamais donner au joueur la table d’exclusion de l’auteur.
+- Pour les **adversaires, rivalités et liens affectifs**, jouer une décision adverse avant de connaître le prochain geste du héros. Donner à l’opposition un budget, des habitudes, un coût d’erreur et un motif de coopération. Faire réapparaître un geste partagé ou une conséquence physique plusieurs chapitres après. Utiliser [le profil de sorties](assets/convois.json) pour confronter observation et anticipation.
+- Pour la **narration par le décor et les moments spectaculaires**, consulter [Traces et séquences jouables](references/sequences.md). Conserver le contrôle, établir une cause matérielle et laisser essayer la solution évidente. Pour une séquence chronométrée, vérifier le signal depuis les détours et après rechargement. Comparer solo, coopération et rôles réellement tenus.
+- Pour une **activité frustrante**, lire [les diagnostics de missions](assets/critiques.json) ou utiliser `python scripts/corpus.py --critiques`. Isoler la cause et essayer une seule transformation significative. Ne pas déduire une opinion unanime d’un témoignage. Dans les cahiers M511 et suivants, distinguer la situation de jeu, l’approche possible et la leçon commune au groupe.
 
 ## Écrire à la bonne échelle
 

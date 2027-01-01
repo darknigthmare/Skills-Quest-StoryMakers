@@ -1,0 +1,58 @@
+{
+  "regles": {
+    "reserve": 3,
+    "fenetre": 4,
+    "seuil": 2,
+    "repos": 0,
+    "routes": {
+      "tunnel": {
+        "cout": 2,
+        "pression": 3,
+        "reponse": "Faire passer la barge de contrôle devant la sortie du tunnel.",
+        "parade": "Profiter du reflux pour sortir par la galerie des pieux."
+      },
+      "toits": {
+        "cout": 1,
+        "pression": 1,
+        "reponse": "Poster la vigie sur l’ancienne enseigne des douanes.",
+        "parade": "Faire glisser la passerelle dans son angle mort."
+      },
+      "large": {
+        "cout": 3,
+        "pression": 2,
+        "reponse": "Détacher tout le convoi pour fermer la passe du large.",
+        "parade": "Virer contre le phare. Les unités lourdes ne tourneront pas ensemble."
+      }
+    }
+  },
+  "sorties": [
+    {
+      "route": "tunnel",
+      "vu": true,
+      "incident": "blessure"
+    },
+    {
+      "route": "tunnel",
+      "vu": true
+    },
+    {
+      "route": "toits",
+      "vu": false
+    },
+    {
+      "route": "tunnel",
+      "vu": true,
+      "alerte": true,
+      "incident": "secours"
+    },
+    {
+      "route": "large",
+      "vu": true,
+      "incident": "secours"
+    },
+    {
+      "route": "tunnel",
+      "vu": true
+    }
+  ]
+}
