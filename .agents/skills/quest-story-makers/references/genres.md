@@ -8,7 +8,7 @@ Prendre une même demande, « retrouver un disparu ». Garder seulement les appr
 | --- | --- | --- |
 | Course, glisse | Reprendre la trajectoire d’un coureur. Son freinage avant un virage pourtant ouvert suggère une bifurcation sous le viaduc. | Découvrir le passage et l’intégrer à sa ligne. |
 | Horreur, infiltration | Écouter le plancher, interrompre son propre déplacement et repérer le pas qui s’arrête en décalage. | La personne se cache aussi du joueur. L’approche change si l’on range sa lampe. Doubler le signal sonore. |
-| Gestion de colonie | Croiser les livraisons de repas avec les horaires de navette et réaffecter un service à la tournée oubliée. | Le prochain service embarque un passager de plus. Le budget et la tournée reflètent l’intervention. |
+| Gestion de colonie | Détourner une navette de fret pour récupérer l’équipage d’une plateforme isolée avant que la glace ferme la passe. Maintenir le chauffage avec le stock restant. | Les rescapés peuvent remettre en marche la chaufferie secondaire. Le trajet de secours a consommé le dernier fret disponible. |
 | Combat, arène | Reconnaître la feinte d’une école disparue chez un adversaire et y répondre par le contre appris ensemble. | L’adversaire suspend son salut habituel. La piste continue dans son coin du ring. Prévoir le cas d’une défaite. |
 | Enquête, aventure | Reconstituer la dernière représentation en manipulant les décors. | Depuis le fond de scène, la prétendue sortie du comédien mène à une loge. |
 | Tir tactique, simulation d’équipage | Un observateur distingue un signal depuis son poste. Le conducteur doit conserver l’angle pendant que l’opérateur répond. | Le témoin se signale. En solo, un coéquipier annonce ce qu’il a réellement pu voir. |

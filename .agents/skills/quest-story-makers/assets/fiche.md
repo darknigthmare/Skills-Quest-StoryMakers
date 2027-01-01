@@ -4,6 +4,9 @@ Supprimer les rubriques inutiles. Réserver les secrets de fabrication à l’é
 
 ## Expérience du joueur
 
+- Quel geste ou quelle découverte donne envie de tenter la mission ? Que reste-t-il si le jeu fait lui-même toute la comptabilité ?
+- Deux cas du corpus à comparer, le procédé à retenir et le risque à éviter. Réserver cette ligne à la conception.
+
 - Avant l’arrivée, que faisait le joueur et qu’a-t-il déjà pu accomplir ?
 - Premier détail perceptible, question spontanée et raison de rester.
 - Pendant trente secondes, que voit-il, que tente-t-il, comment le jeu répond-il ?

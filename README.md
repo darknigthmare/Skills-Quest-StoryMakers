@@ -1,46 +1,62 @@
-# Skills-Quest&StoryMakers
+# Quest & StoryMakers
 
-Un skill en français pour écrire des quêtes, des missions et des campagnes que l’on a envie de jouer. Il part des règles du monde, du métier des personnages et de ce que le joueur peut réellement faire. Quand le meilleur choix consiste à couper une mission, il explique ce que le jeu y gagne et où replacer les éléments utiles.
+**Qu’est-ce que le joueur aura envie d’essayer ?** Une quête peut respecter le lore, avoir des dialogues soignés et rester une corvée. Ce skill pour Codex et Claude Code part de ce que le joueur peut faire, puis construit les personnages, la progression et les conséquences autour de cette expérience.
 
-**[Lire le skill](.agents/skills/quest-story-makers/SKILL.md)** · [Essayer une enquête](.agents/skills/quest-story-makers/references/banc.md) · [Jouer une mission sur papier](.agents/skills/quest-story-makers/references/cadre.md) · [Parcourir les références](.agents/skills/quest-story-makers/references/atelier.md)
+[Guide principal](.agents/skills/quest-story-makers/SKILL.md) · [Corpus de 50 missions](.agents/skills/quest-story-makers/references/corpus.md) · [Test du joueur](.agents/skills/quest-story-makers/references/selection.md) · [Relais GitHub](distribution/quest-story-makers/SKILL.md)
 
-## Ce qu’on veut éviter
+## Une installation, des mises à jour centralisées
 
-> « Rapporte dix batteries à la mineuse. »
+Ce dépôt est la source de référence. Un petit relais consulte la branche `main` à chaque activation, puis lit le guide et ses ressources à la même révision pendant toute la tâche. La prochaine activation prend les évolutions du guide, des exemples, du corpus et des outils. Les projets reliés n’ont pas à recevoir une nouvelle copie du contenu.
 
-Le joueur a déjà remis la génératrice en marche. La mineuse n’a aucune raison de patienter dans le noir. À la lampisterie, la lumière révèle plutôt une anomalie dans les traits de taille au chambranle. Pourquoi Léonie était-elle plus grande à dix ans qu’à onze ? Le joueur déplace un petit banc. Au dos, son père a laissé une note au crayon. La suite dépend de ce que le joueur décide de lui montrer.
-
-C’est [La taille du banc](.agents/skills/quest-story-makers/references/banc.md). Pour une autre façon de raconter par le jeu, [Dans le cadre](.agents/skills/quest-story-makers/references/cadre.md) fait d’une simple modulation de l’accélérateur un geste d’amitié. [La relève du dimanche](.agents/skills/quest-story-makers/references/campagne.md) montre comment faire évoluer une relation sur plusieurs chapitres en changeant le rôle du joueur.
-
-## Utilisation
-
-Le dossier [quest-story-makers](.agents/skills/quest-story-makers) contient la version complète, avec un seul fichier d’entrée et des ressources chargées à la demande. Pour un autre jeu, copier **le dossier complet** dans le répertoire souhaité du projet. Préserver les éventuelles adaptations locales déjà présentes.
-
-| Environnement | Emplacement dans le jeu | Invocation |
-| --- | --- | --- |
-| Codex | `.agents/skills/quest-story-makers/` | `$quest-story-makers` |
-| Claude Code | `.claude/skills/quest-story-makers/` | `/quest-story-makers` |
-
-Dans ce dépôt, [l’entrée Claude Code](.claude/skills/quest-story-makers/SKILL.md) renvoie à la version complète. Pour un projet utilisant les deux agents, copier les deux arborescences en conservant leurs chemins. Pour Claude Code seul, copier la version complète directement à son emplacement. Aucune dépendance pour la partie rédactionnelle.
-
-### Trois demandes à essayer
-
-- « Audite les cinq quêtes de la première région. Repère la première étape où un joueur risque de décrocher. Réécris celle qui en a le plus besoin et conserve les lieux jouables. »
-- « Construis une campagne où deux sœurs apprennent à se faire confiance en jouant. La fin est imposée. Fais-la tenir si je ne fais aucune quête secondaire. »
-- « Écris une mission coopérative sans HUD dans laquelle chaque poste de l’équipage remarque quelque chose de différent. Prévois le retour d’un joueur en cours de partie. »
-
-## Outils de conception
-
-- [Fiche de mission](.agents/skills/quest-story-makers/assets/fiche.md) et [écriture des scènes](.agents/skills/quest-story-makers/references/scenes.md)
-- [Genres et génération de missions](.agents/skills/quest-story-makers/references/genres.md) et [essais avec des joueurs](.agents/skills/quest-story-makers/references/essais.md)
-- [Contrôle des embranchements](.agents/skills/quest-story-makers/references/etats.md) et [exemple de données](.agents/skills/quest-story-makers/assets/cadre.json)
-
-Depuis la racine du dépôt, avec Python 3.9 ou plus récent et sans paquet à installer, lancer au choix le contrôle de l’exemple, sa lecture interactive ou les tests.
+Avec Python 3.9 ou plus récent, depuis la racine d’une copie du dépôt, ces commandes prévisualisent puis installent le relais une fois pour le compte local. Elles ne modifient aucun jeu.
 
 ```sh
-python .agents/skills/quest-story-makers/scripts/parcours.py .agents/skills/quest-story-makers/assets/cadre.json
-python .agents/skills/quest-story-makers/scripts/parcours.py .agents/skills/quest-story-makers/assets/cadre.json --jouer
-python -m unittest discover -s tests -v
+python install.py --user --dry-run
+python install.py --user
 ```
 
-Le simulateur explore les états déclarés, les impasses et les conditions de continuité. La lecture interactive est une maquette textuelle de l’histoire. Elle n’évalue ni les sensations de pilotage ni la qualité littéraire. Le dernier mot revient aux essais dans le jeu.
+| Utilisation | Codex | Claude Code |
+| --- | --- | --- |
+| Tous les projets du compte local | `~/.agents/skills/quest-story-makers/` | `~/.claude/skills/quest-story-makers/` |
+| Projet partagé avec l’équipe | `.agents/skills/quest-story-makers/` | `.claude/skills/quest-story-makers/` |
+| Appel explicite | `$quest-story-makers` | `/quest-story-makers` |
+
+Pour une équipe ou un environnement de travail isolé, installer à la place le relais dans un projet existant avec `python install.py "../mon-jeu"`. Utiliser `--agent codex` ou `--agent claude` pour un seul outil. L’installateur refuse d’écraser une installation différente. Éviter les installations en double. Une ancienne copie autonome doit être comparée et ses adaptations conservées avant de la remplacer.
+
+### Vérifier la révision utilisée
+
+Demander au skill de préciser la révision lue. Le relais utilise le connecteur GitHub ou le [lecteur Python](distribution/quest-story-makers/resolve.py), qui récupère exclusivement les ressources publiques du dépôt. Depuis le répertoire du relais, `python resolve.py` affiche le guide et sa révision. Utiliser ensuite `python resolve.py --rev SHA_COMPLET references/corpus.md` en remplaçant le paramètre par cette révision. Ce lecteur n’envoie aucun fichier de jeu, n’écrit aucun fichier et n’exécute aucun script téléchargé.
+
+Un accès GitHub est nécessaire pour recevoir les nouveautés. Le relais contient des consignes de secours hors ligne. Il n’installe ni service en arrière-plan ni dépendance dans le moteur. Son nom, sa description de déclenchement et les chemins de lecture restent locaux. Changer ces éléments demanderait de renouveler le relais. Les entrées de ce dépôt central servent au développement du guide. Celles à distribuer se trouvent dans [distribution](distribution/quest-story-makers/).
+
+[Documentation Codex](https://developers.openai.com/codex/skills/) · [Documentation Claude Code](https://code.claude.com/docs/en/skills)
+
+## Ce que le corpus change
+
+Les [50 études de cas tirées de 35 jeux](.agents/skills/quest-story-makers/references/corpus.md) distinguent la place dans le récit des gestes demandés. Elles comprennent 16 cas de récupération ou de livraison dits « FedEx ». Chaque ligne relie le déroulement à une source et propose une lecture critique. Le corpus contient des révélations sur les missions.
+
+- Comparer une simple commission de *Skyrim*, la poêle de *The Witcher 3* et la livraison de pizzas de *Death Stranding*. Le temps de trajet se justifie différemment selon la découverte, la charge et la route.
+- Comparer la cueillette quotidienne de *World of Warcraft*, la production de *Factorio* et les constellations de *Breath of the Wild*. Confier le décompte au jeu quand il n’y a rien à déduire, organiser ou maîtriser.
+- Comparer les rôles alternés d’un braquage de *GTA V* et la coordination d’un raid de *Destiny 2*. Vérifier que chacun joue au lieu d’attendre le partenaire qui tient le bouton.
+
+## Exemples originaux
+
+**[La sirène](.agents/skills/quest-story-makers/references/sirene.md)** · Pour guider un bac dans la brume, tu dois allumer une balise. Sa fréquence attire aussi une bête. Si tu comprends à quel moment elle ne peut plus virer, tu peux lui faire ouvrir un passage dans le hangar.
+
+**[Cinq contrats](.agents/skills/quest-story-makers/references/contrats.md)** · Retourner une course truquée contre son organisateur, piéger une escroquerie à la table de jeu, apprendre à battre un champion, démasquer les doubles d’un convoi ou utiliser le bond d’une bête pour remonter un ravin.
+
+Les guides couvrent aussi [la campagne](.agents/skills/quest-story-makers/references/campagne.md), [les dialogues](.agents/skills/quest-story-makers/references/scenes.md), [la génération de missions](.agents/skills/quest-story-makers/references/genres.md), [les essais](.agents/skills/quest-story-makers/references/essais.md) et [les conférences de conception](.agents/skills/quest-story-makers/references/atelier.md).
+
+## Essayer les outils dans ce dépôt
+
+Depuis sa racine, sans paquet supplémentaire, filtrer le corpus, jouer la maquette textuelle, contrôler les embranchements ou lancer les tests.
+
+```sh
+python .agents/skills/quest-story-makers/scripts/corpus.py --tag fedex
+python .agents/skills/quest-story-makers/scripts/corpus.py --id M03 M11 M24
+python .agents/skills/quest-story-makers/scripts/parcours.py .agents/skills/quest-story-makers/assets/sirene.json --jouer
+python .agents/skills/quest-story-makers/scripts/parcours.py .agents/skills/quest-story-makers/assets/sirene.json --json
+python -B -m unittest discover -s tests -v
+```
+
+Le [simulateur](.agents/skills/quest-story-makers/references/etats.md) vérifie les états, les impasses et les conditions du récit. Il ne teste pas le pilotage, l’IA, les sensations de jeu ou le plaisir des joueurs.

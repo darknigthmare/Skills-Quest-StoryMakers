@@ -1,0 +1,287 @@
+{
+  "depart": "phare",
+  "faits": [
+    "ouvert",
+    "signal",
+    "engagee",
+    "bac",
+    "capture",
+    "ponton_perdu",
+    "refuge"
+  ],
+  "scenes": {
+    "phare": {
+      "texte": "Le bac racle les pieux dans le brouillard. « J’ai vos feux juste en face. » — « T’es dos au port, Sam. C’est la raffinerie. » Au test de la balise de secours, un sillage percute le phare. Tu arrives devant le hangar fermé. Une tôle froissée te sépare du quai.",
+      "actions": [
+        {
+          "id": "appeler",
+          "texte": "Coller la balise contre la tôle et la faire sonner.",
+          "vers": "sillage",
+          "ajoute": [
+            "signal"
+          ]
+        },
+        {
+          "id": "toits",
+          "texte": "Gagner le quai par la passerelle sans émettre.",
+          "vers": "quai"
+        }
+      ]
+    },
+    "sillage": {
+      "texte": "L’eau se soulève. Le sillage corrige sa course au moindre de tes mouvements.",
+      "actions": [
+        {
+          "id": "tenir",
+          "texte": "Tenir ta position jusqu’à ce que la crête sorte de l’eau.",
+          "vers": "charge",
+          "ajoute": [
+            "engagee"
+          ]
+        },
+        {
+          "id": "couper",
+          "texte": "Couper le signal. Le sillage se disperse.",
+          "vers": "phare",
+          "retire": [
+            "signal"
+          ]
+        }
+      ]
+    },
+    "charge": {
+      "texte": "Une crête noire jaillit de l’eau. Le cri s’arrête. Le sillage file droit vers la tôle.",
+      "actions": [
+        {
+          "id": "esquiver",
+          "texte": "Couper la balise et plonger sur le côté.",
+          "vers": "breche",
+          "ajoute": [
+            "ouvert"
+          ],
+          "retire": [
+            "signal",
+            "engagee"
+          ]
+        },
+        {
+          "id": "tarder",
+          "texte": "Attendre contre la tôle. Impact. Reprendre à la dernière position sûre.",
+          "vers": "phare",
+          "retire": [
+            "signal",
+            "engagee"
+          ]
+        }
+      ]
+    },
+    "breche": {
+      "texte": "Le hangar s’ouvre en deux. Tu passes entre les tôles tordues. La voie restera praticable à la prochaine marée.",
+      "actions": [
+        {
+          "id": "traverser",
+          "texte": "Rejoindre le quai par la brèche.",
+          "vers": "quai"
+        }
+      ]
+    },
+    "quai": {
+      "texte": "Au quai, la porte du bassin sec est levée. Le vieux cornet tousse une fois. Le sillage pivote aussitôt vers lui. Sam attend le signal codé de ta balise avant le dernier coude.",
+      "actions": [
+        {
+          "id": "guider",
+          "texte": "Brancher la balise et guider le bac jusqu’à la rampe.",
+          "vers": "approche",
+          "ajoute": [
+            "signal",
+            "bac"
+          ]
+        },
+        {
+          "id": "renoncer",
+          "texte": "Prévenir Sam de repartir. Replier les passagers au phare.",
+          "vers": "route",
+          "ajoute": [
+            "refuge"
+          ]
+        }
+      ]
+    },
+    "approche": {
+      "texte": "Les passagers montent par la rampe de pierre. La bête fonce sur le ponton où tu te tiens. Sa crête est encore sous l’eau. À portée de ta main, la commande du cornet.",
+      "actions": [
+        {
+          "id": "detourner",
+          "texte": "Faire hurler le cornet du bassin sec.",
+          "vers": "bassin"
+        },
+        {
+          "id": "attendre",
+          "texte": "Rester sur le ponton jusqu’à la sortie de la crête.",
+          "vers": "saut",
+          "ajoute": [
+            "engagee"
+          ]
+        }
+      ]
+    },
+    "bassin": {
+      "texte": "Le sillage tourne et se jette dans le bassin. La porte est encore ouverte.",
+      "actions": [
+        {
+          "id": "fermer",
+          "texte": "Rabattre la porte derrière la bête.",
+          "vers": "port",
+          "ajoute": [
+            "capture"
+          ],
+          "retire": [
+            "signal"
+          ]
+        },
+        {
+          "id": "rater",
+          "texte": "La laisser faire demi-tour et revenir vers le ponton.",
+          "vers": "approche"
+        }
+      ]
+    },
+    "saut": {
+      "texte": "La crête a jailli. Le dernier passager est à bord. Les planches se soulèvent sous tes bottes.",
+      "actions": [
+        {
+          "id": "sauter",
+          "texte": "Bondir sur le toit du bac.",
+          "vers": "falaises",
+          "ajoute": [
+            "ponton_perdu"
+          ],
+          "retire": [
+            "signal",
+            "engagee"
+          ]
+        },
+        {
+          "id": "manquer",
+          "texte": "Sauter trop tard. Reprendre au dernier coude, balise coupée.",
+          "vers": "reprise",
+          "retire": [
+            "signal",
+            "engagee",
+            "bac"
+          ]
+        }
+      ]
+    },
+    "reprise": {
+      "texte": "Sam s’est remis en attente au dernier coude. Le hangar est resté tel que tu l’as laissé.",
+      "actions": [
+        {
+          "id": "reprendre",
+          "texte": "Relancer le signal pour finir l’approche.",
+          "vers": "approche",
+          "ajoute": [
+            "signal",
+            "bac"
+          ]
+        }
+      ]
+    },
+    "port": {
+      "texte": "La porte encaisse le choc. « La prochaine traversée, c’est moi qui paie. » Le quai reste ouvert. Au matin, on entend encore cogner dans le bassin.",
+      "fin": true
+    },
+    "falaises": {
+      "texte": "Le ponton disparaît dans l’écume derrière le bac. Les passagers sont à bord. Demain, le ravitaillement passera par la route des falaises.",
+      "fin": true
+    },
+    "route": {
+      "texte": "Du phare, vous voyez le bac faire demi-tour. Le refuge ouvre ses portes. Demain il faudra descendre les falaises avec les passagers.",
+      "fin": true
+    }
+  },
+  "regles": [
+    {
+      "scene": "charge",
+      "exige": [
+        "signal",
+        "engagee"
+      ],
+      "message": "La charge rectiligne exige un signal et un engagement."
+    },
+    {
+      "scene": "breche",
+      "exige": [
+        "ouvert"
+      ],
+      "interdit": [
+        "engagee"
+      ],
+      "message": "Le passage ne peut s’ouvrir avant l’impact."
+    },
+    {
+      "scene": "approche",
+      "exige": [
+        "signal",
+        "bac"
+      ],
+      "interdit": [
+        "engagee"
+      ],
+      "message": "Le bac doit avoir atteint la rampe avant l’embarquement."
+    },
+    {
+      "scene": "saut",
+      "exige": [
+        "engagee",
+        "bac"
+      ],
+      "message": "Le saut demande un bac à portée et une charge engagée."
+    },
+    {
+      "scene": "port",
+      "exige": [
+        "capture",
+        "bac"
+      ],
+      "interdit": [
+        "signal",
+        "ponton_perdu"
+      ],
+      "message": "Le port est sauf uniquement après la capture."
+    },
+    {
+      "scene": "falaises",
+      "exige": [
+        "ponton_perdu",
+        "bac"
+      ],
+      "interdit": [
+        "capture",
+        "signal"
+      ],
+      "message": "La fuite laisse le ponton détruit."
+    },
+    {
+      "scene": "route",
+      "exige": [
+        "refuge"
+      ],
+      "interdit": [
+        "bac",
+        "capture",
+        "ponton_perdu"
+      ],
+      "message": "Le bac est reparti sans les passagers."
+    },
+    {
+      "scene": "reprise",
+      "interdit": [
+        "signal",
+        "bac",
+        "engagee"
+      ],
+      "message": "La reprise précède le dernier coude."
+    }
+  ]
+}

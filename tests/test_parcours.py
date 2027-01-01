@@ -16,7 +16,7 @@ import parcours as p
 
 class Parcours(unittest.TestCase):
     def setUp(self):
-        self.d = json.loads((SKILL / "assets/cadre.json").read_text(encoding="utf-8"),
+        self.d = json.loads((SKILL / "assets/sirene.json").read_text(encoding="utf-8"),
                             object_pairs_hook=p.objet)
         self.s = self.d["scenes"]
 
@@ -30,62 +30,64 @@ class Parcours(unittest.TestCase):
 
     def test_modele_complet(self):
         self.assertEqual(p.audit(self.d), {
-            "etats": 20, "transitions": 23, "fins": 8, "erreurs": [], "alertes": []
+            "etats": 20, "transitions": 25, "fins": 6, "erreurs": [], "alertes": []
         })
 
-    def test_meme_geste_savoir_different(self):
-        self.assertEqual(self.suivre("rouler", "attaquer", "spontane")[0], "silence")
-        self.assertEqual(self.suivre("ecouter", "rouler", "attaquer", "demande")[0], "reproche")
+    def test_memorise_ouverture(self):
+        bas = self.suivre("appeler", "tenir", "esquiver", "traverser", "guider", "detourner", "fermer")
+        haut = self.suivre("toits", "guider", "detourner", "fermer")
+        self.assertEqual(bas[0], haut[0])
+        self.assertEqual(bas[1] - haut[1], {"ouvert"})
 
     def test_refus_et_retrait(self):
-        self.assertEqual(self.suivre("passer"), self.suivre("rouler", "pause", "quitter"))
-        self.assertEqual(self.suivre("ecouter", "passer")[0], "dimanche")
+        self.assertEqual(self.suivre("toits", "renoncer"), ("route", frozenset({"refuge"})))
+        self.assertEqual(self.suivre("appeler", "couper"), self.suivre())
 
-    def test_reprise_et_photos(self):
-        self.assertEqual(self.suivre("rouler"), self.suivre("rouler", "pause", "reprendre"))
-        self.assertEqual(self.suivre("rouler", "suivre", "deux")[0], "ensemble")
-        self.assertEqual(self.suivre("rouler", "ceder", "photographe")[0], "portrait")
+    def test_reprise_et_saut(self):
+        self.assertEqual(self.suivre("toits", "guider"),
+                         self.suivre("toits", "guider", "attendre", "manquer", "reprendre"))
+        self.assertEqual(self.suivre("toits", "guider", "attendre", "sauter")[0], "falaises")
 
-    def test_reproche_indu_reproductible(self):
-        self.s["flash"]["actions"][2]["si"] = ["pilote"]
+    def test_capture_injustifiee_reproductible(self):
+        self.s["bassin"]["actions"][0]["ajoute"] = []
         erreurs = "\n".join(p.audit(self.d)["erreurs"])
-        self.assertIn("Pas de reproche", erreurs)
-        self.assertIn("rouler → attaquer → demande", erreurs)
+        self.assertIn("après la capture", erreurs)
+        self.assertIn("toits → guider → detourner → fermer", erreurs)
 
     def test_impasse_sur_une_seule_variante(self):
-        self.s["flash"]["actions"].pop()
+        self.s["breche"]["actions"][0]["sauf"] = ["ouvert"]
         erreurs = "\n".join(p.audit(self.d)["erreurs"])
-        self.assertIn("Impasse à flash", erreurs)
-        self.assertIn("Scène inaccessible — silence", erreurs)
+        self.assertIn("Impasse à breche", erreurs)
+        self.assertIn("Action inaccessible", erreurs)
 
     def test_boucle_fermee(self):
-        for a in self.s["pause"]["actions"]:
-            a["vers"] = "pause"
+        for a in self.s["bassin"]["actions"]:
+            a["vers"] = "bassin"
         erreurs = p.audit(self.d)["erreurs"]
-        self.assertTrue(any("Aucune fin accessible depuis pause" in e for e in erreurs))
+        self.assertTrue(any("Aucune fin accessible depuis bassin" in e for e in erreurs))
 
     def test_choix_identiques_a_relire(self):
-        self.s["club"]["actions"].append(dict(self.s["club"]["actions"][2], id="ignorer"))
+        self.s["phare"]["actions"].append(dict(self.s["phare"]["actions"][1], id="ignorer"))
         resultat = p.audit(self.d)
         self.assertFalse(resultat["erreurs"])
         self.assertIn("même effet", resultat["alertes"][0])
 
     def test_regle_jamais_verifiee(self):
-        self.d["regles"][0]["si"] = ["duo"]
+        self.d["regles"][0]["si"] = ["bac"]
         self.assertIn("jamais activée", p.audit(self.d)["alertes"][0])
 
     def test_action_inaccessible(self):
-        self.s["club"]["actions"][2]["si"] = ["duo"]
-        self.assertTrue(any("club/passer" in e for e in p.audit(self.d)["erreurs"]))
+        self.s["phare"]["actions"][1]["si"] = ["ouvert"]
+        self.assertTrue(any("phare/toits" in e for e in p.audit(self.d)["erreurs"]))
 
     def test_limite_explicite(self):
         with self.assertRaisesRegex(ValueError, "incomplète"):
             p.audit(self.d, limite=4)
 
     def test_donnees_invalides(self):
-        action = self.s["club"]["actions"][0]
-        for champ, valeur in (("vers", "ailleurs"), ("si", ["absent"]), ("si", "duo"),
-                              ("retire", ["entendu"]), ("id", "rouler"), ("ajouter", [])):
+        action = self.s["phare"]["actions"][0]
+        for champ, valeur in (("vers", "ailleurs"), ("si", ["absent"]), ("si", "bac"),
+                              ("retire", ["signal"]), ("id", "toits"), ("ajouter", [])):
             with self.subTest(champ=champ), patch.dict(action, {champ: valeur}):
                 with self.assertRaises(ValueError):
                     p.audit(self.d)
@@ -96,9 +98,9 @@ class Parcours(unittest.TestCase):
 
     def test_lecture_interactive(self):
         sortie = StringIO()
-        with patch("builtins.input", side_effect=["?", "1", "1", "1", "1"]), redirect_stdout(sortie):
+        with patch("builtins.input", side_effect=["?", "2", "1", "1", "1"]), redirect_stdout(sortie):
             p.jouer(self.d)
-        self.assertIn("Maintenant je suis devant", sortie.getvalue())
+        self.assertIn("Le quai reste ouvert", sortie.getvalue())
 
     def test_exemple_documente(self):
         doc = (SKILL / "references/etats.md").read_text(encoding="utf-8")
@@ -113,7 +115,7 @@ class Parcours(unittest.TestCase):
             self.assertIn("description: ", entete)
         for path in [ROOT / "README.md", claude, *SKILL.rglob("*.md")]:
             for lien in re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf-8")):
-                if not lien.startswith("https://"):
+                if not lien.startswith(("https://", "#")):
                     self.assertTrue((path.parent / lien).exists(), f"{path.name} → {lien}")
 
 

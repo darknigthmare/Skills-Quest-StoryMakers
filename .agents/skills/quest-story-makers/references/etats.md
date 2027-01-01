@@ -6,10 +6,10 @@ Utiliser les structures de mission et de sauvegarde existantes. Relever les iden
 
 | Exemple de fait | Qui le conserve ? | Ce qu’il autorise |
 | --- | --- | --- |
-| Le générateur tourne | Monde | L’applique fonctionne. |
-| Le joueur a lu la note | Personnage ou profil selon le jeu | Évoquer le texte exact. |
-| Léonie connaît la note | Mémoire de Léonie après partage ou lecture | Réagir au souvenir, même si le joueur repart. |
-| La mesure a été ajoutée | Lieu persistant | Montrer le nouveau trait une fois. |
+| La tôle a cédé | Monde | Traverser le hangar sans réactiver le leurre. |
+| Le joueur a vu la charge | Savoir du joueur | Consigner le mouvement de la bête sans lui dévoiler la solution. |
+| Le pilote a reçu le signal | Navigation du bac | Rejoindre la rampe et se mettre en attente si le signal cesse. |
+| La bête est captive | État persistant du bassin | La conserver dans le bassin à la visite suivante. |
 
 Valider le résultat que le monde permet déjà d’atteindre. Réconcilier la quête à l’entrée dans la zone, à la restauration d’une sauvegarde et après les événements importants. Ne pas dépendre exclusivement d’un déclencheur traversé dans le bon sens. Déclarer le propriétaire de chaque effet et appliquer ensemble changement d’état et attribution unique. Réconcilier les sauvegardes anciennes sans leur inventer une décision.
 
@@ -17,15 +17,15 @@ Tester l’interruption avant et après le moment irréversible, le retour en zo
 
 ## Maquette autonome
 
-Pour une mission finie ou un fragment de campagne, partir de [cadre.json](../assets/cadre.json). Depuis le dossier complet du skill, exécuter avec Python 3.9 ou plus récent.
+Pour une mission finie ou un fragment de campagne, partir de [sirene.json](../assets/sirene.json). Depuis le dossier complet du skill, exécuter avec Python 3.9 ou plus récent.
 
 ```sh
-python scripts/parcours.py assets/cadre.json
-python scripts/parcours.py assets/cadre.json --jouer
-python scripts/parcours.py assets/cadre.json --json
+python scripts/parcours.py assets/sirene.json
+python scripts/parcours.py assets/sirene.json --jouer
+python scripts/parcours.py assets/sirene.json --json
 ```
 
-Le mode interactif présente les événements sous forme de choix de lecture. Dans un véritable jeu de course, les positions déterminent l’événement. Les entrées chiffrées servent seulement à répéter une situation.
+Le mode interactif présente les événements sous forme de choix de lecture. Dans le jeu, la position du leurre et l’instant où le joueur coupe le signal déterminent le résultat. Les entrées chiffrées servent seulement à répéter une situation.
 
 ### Format JSON minimal
 
