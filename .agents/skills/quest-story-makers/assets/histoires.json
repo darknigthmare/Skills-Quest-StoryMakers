@@ -1,0 +1,696 @@
+{
+  "socle": {
+    "canon": {
+      "monde": "vallée du funiculaire",
+      "energie": "un seul accumulateur"
+    },
+    "roles": [
+      "pilote",
+      "aiguilleur"
+    ]
+  },
+  "etats": {
+    "serres": {
+      "faits": [
+        "sauvetage",
+        "brume",
+        "faune",
+        "froid",
+        "quart_nuit",
+        "chauffage"
+      ],
+      "liens": {
+        "Nève": 1,
+        "Ivo": -1
+      },
+      "stock": {
+        "huile": 1,
+        "toile": 1,
+        "temps": 1
+      },
+      "memoire": []
+    },
+    "quais": {
+      "faits": [
+        "sauvetage",
+        "brume",
+        "faune",
+        "froid",
+        "quart_nuit",
+        "ligne"
+      ],
+      "liens": {
+        "Ivo": 1,
+        "Nève": -1
+      },
+      "stock": {
+        "huile": 1,
+        "toile": 1,
+        "temps": 1
+      },
+      "memoire": []
+    }
+  },
+  "approches": {
+    "brume": {
+      "texte": "Dans la brume, la relève cherche le chemin de la passerelle.",
+      "aide": "Prêter ta réserve d’huile à la relève pour rallumer sa lanterne.",
+      "verbe": "signaler",
+      "cout": "huile",
+      "effet": "La lumière monte d’un étage. Les deux personnes de relève te rejoignent et attendent ton signal.",
+      "si": [
+        "brume"
+      ],
+      "minimum": {}
+    },
+    "vent": {
+      "texte": "Le vent a arraché la protection de la guérite. Les deux gens de veille réparent tant bien que mal la déchirure.",
+      "aide": "Tendre ta toile de réserve sur le poste de veille.",
+      "verbe": "abriter",
+      "cout": "toile",
+      "effet": "La toile prend le vent comme une voile avant de se tendre. La relève libérée se place à portée de voix.",
+      "si": [
+        "froid"
+      ],
+      "minimum": {}
+    },
+    "fauves": {
+      "texte": "Une femelle bouquetin s’est coincée près du chemin. Les gardes du parc immobilisent le passage pour ne pas effrayer son petit.",
+      "aide": "Faire le détour par le talus et ouvrir la barrière côté pente.",
+      "verbe": "ouvrir",
+      "cout": "temps",
+      "effet": "Le petit franchit la barrière avant sa mère. Les gardes te rejoignent sur le chemin du retour.",
+      "si": [
+        "faune"
+      ],
+      "minimum": {}
+    },
+    "neve": {
+      "texte": "Nève te fait signe. Ses apprentis restent à l’abri tant que leur rampe est verglacée.",
+      "aide": "Doubler la rampe avec la toile du kit de secours.",
+      "verbe": "arrimer",
+      "cout": "toile",
+      "effet": "Les apprentis redescendent sans glisser. Nève les envoie te donner un coup de main.",
+      "si": [],
+      "minimum": {
+        "Nève": 1
+      }
+    },
+    "ivo": {
+      "texte": "Ivo cherche un volontaire pour remplacer les pilotes de nuit le temps du repas.",
+      "aide": "Tenir leur quart pour qu’ils puissent manger chaud.",
+      "verbe": "piloter",
+      "cout": "temps",
+      "effet": "Un bol vide cliquette sur la rampe. Les pilotes de nuit sont prêts à t’accompagner.",
+      "si": [
+        "ligne",
+        "quart_nuit"
+      ],
+      "minimum": {
+        "Ivo": 1
+      }
+    }
+  },
+  "situations": {
+    "haleine": {
+      "titre": "De la buée sous la neige",
+      "lieu": "Hautes-Serres",
+      "ton": "urgence",
+      "famille": "sauvetage",
+      "si": [
+        "chauffage"
+      ],
+      "approches": [
+        "brume",
+        "neve"
+      ],
+      "accroche": "Le chauffage des Serres dessine un cercle de neige fondue loin des conduites. Un enfant répond quand on frappe le sol.",
+      "verbe": "écouter",
+      "geste": "Suivre le rythme des coups pour retrouver la trappe d’une ancienne chaufferie.",
+      "delai": "L’air chaud est la seule piste vers l’enfant. Si tu fermes la vanne, la serre refroidit et le cercle disparaît.",
+      "issues": {
+        "couper": {
+          "action": "Couper la circulation du chauffage pour ouvrir le passage indiqué par les coups.",
+          "verbe": "dévier",
+          "consequence": "L’enfant remonte sur ton dos. Nève montre les bacs de semis qui ont gelé pendant la coupure.",
+          "fait": "semis_perdus",
+          "liens": {
+            "Nève": -1,
+            "Ivo": 1
+          }
+        },
+        "passer": {
+          "action": "Maintenir le chauffage et se glisser dans la galerie de visite.",
+          "verbe": "traverser",
+          "consequence": "L’enfant te guide en frappant sur les tuyaux. La galerie s’effondre derrière vous, condamnant le raccourci vers le village.",
+          "fait": "galerie_perdue",
+          "liens": {
+            "Nève": 1,
+            "Ivo": -1
+          }
+        },
+        "renfort": {
+          "action": "Faire tenir la trappe par les renforts et descendre en rappel.",
+          "verbe": "arrimer",
+          "consequence": "L’enfant retrouve sa famille. L’équipe prête son matériel jusqu’au printemps. Les réparations du refuge attendront.",
+          "fait": "treuil_prete",
+          "liens": {
+            "Nève": 1,
+            "Ivo": 1
+          }
+        }
+      }
+    },
+    "glace": {
+      "titre": "Le pont qui chante",
+      "lieu": "viaduc",
+      "ton": "méfiance",
+      "famille": "traversée",
+      "si": [
+        "chauffage",
+        "froid"
+      ],
+      "approches": [
+        "vent",
+        "brume"
+      ],
+      "accroche": "Depuis que la ligne est à l’arrêt, le marché traverse le viaduc à pied. Au passage du premier traîneau, une note aiguë descend le long du garde-corps.",
+      "verbe": "traverser",
+      "geste": "Glisser sous le tablier pour sentir de quel côté vibre la pile.",
+      "delai": "La glace a soulevé un appui. La farine peut encore passer, à condition de renoncer au retour par le même chemin.",
+      "issues": {
+        "balcon": {
+          "action": "Faire passer les boulangers par le balcon des logements.",
+          "verbe": "dévier",
+          "consequence": "Les habitants ouvrent leurs cuisines. Une route de voisinage apparaît, mais les commerçants refusent de la laisser accessible la nuit.",
+          "fait": "balcon_ouvert",
+          "liens": {
+            "Nève": 0,
+            "Ivo": 1
+          }
+        },
+        "cale": {
+          "action": "Sacrifier le traîneau de tête pour caler la pile.",
+          "verbe": "réparer",
+          "consequence": "Le marché reprend. Le propriétaire du traîneau réclame une place dans la première cabine qui repartira.",
+          "fait": "traineau_du",
+          "liens": {
+            "Nève": 1,
+            "Ivo": -1
+          }
+        },
+        "renfort": {
+          "action": "Établir un relais humain au-dessus de la pile.",
+          "verbe": "transférer",
+          "consequence": "La farine passe de main en main. Le marché se tient sur les deux rives et chacun garde son véhicule.",
+          "fait": "marche_double",
+          "liens": {
+            "Nève": 1,
+            "Ivo": 1
+          }
+        }
+      }
+    },
+    "racines": {
+      "titre": "Ceux du dessous",
+      "lieu": "Hautes-Serres",
+      "ton": "découverte",
+      "famille": "pistage",
+      "si": [
+        "chauffage",
+        "faune"
+      ],
+      "approches": [
+        "fauves",
+        "vent"
+      ],
+      "accroche": "Chaque soir une traînée d’empreintes disparaît dans la serre chauffée. Des ouvriers veulent condamner l’ouverture. Des graines remontent pourtant du sous-sol.",
+      "verbe": "observer",
+      "geste": "Suivre les bêtes à la lueur des carreaux pour retrouver leur passage sous les racines.",
+      "delai": "Le terrier débouche dans l’ancienne graineterie. Ouvrir la réserve au village chamboulera la colonie qui y hiverne.",
+      "issues": {
+        "abri": {
+          "action": "Protéger l’entrée du terrier avec les claies de culture.",
+          "verbe": "abriter",
+          "consequence": "Les animaux restent. Au dégel, leurs pistes mènent les apprentis vers une source. Les cuisines puisent dans les dernières réserves.",
+          "fait": "source_retrouvee",
+          "liens": {
+            "Nève": 1,
+            "Ivo": -1
+          }
+        },
+        "sacs": {
+          "action": "Ouvrir l’accès de la graineterie aux cuisiniers.",
+          "verbe": "ouvrir",
+          "consequence": "Les familles reçoivent du pain avant la nuit. Les bêtes cherchent maintenant refuge près des câbles.",
+          "fait": "boulangerie",
+          "liens": {
+            "Nève": 0,
+            "Ivo": 1
+          }
+        },
+        "renfort": {
+          "action": "Demander aux renforts de détourner la file par le monte-charge et préserver le terrier.",
+          "verbe": "orienter",
+          "consequence": "La moitié du stock peut sortir sans toucher aux galeries. Les cuisines et le refuge doivent partager le même horaire.",
+          "fait": "service_partage",
+          "liens": {
+            "Nève": 1,
+            "Ivo": 1
+          }
+        }
+      }
+    },
+    "poele": {
+      "titre": "La veilleuse de nuit",
+      "lieu": "refuge",
+      "ton": "intimité",
+      "famille": "arbitrage",
+      "si": [
+        "chauffage",
+        "quart_nuit"
+      ],
+      "approches": [
+        "neve",
+        "vent"
+      ],
+      "accroche": "Les Serres chauffent de nouveau. Au refuge des Quais, une veilleuse entretient encore le vieux poêle, pour un unique voyageur qui ne veut donner son nom à personne.",
+      "verbe": "négocier",
+      "geste": "Proposer au voyageur une chambre aux Serres et écouter sa raison de rester.",
+      "delai": "C’est l’ancien gardien. Il attend des proches annoncés avant l’avalanche. Éteindre le poêle leur enlèverait le seul repère visible du col.",
+      "issues": {
+        "flamme": {
+          "action": "Garder la flamme en refaisant le tirage du poêle.",
+          "verbe": "réparer",
+          "consequence": "Une réponse clignote sur l’autre versant. Le gardien reste en poste. Le dortoir attend le lendemain pour son bois.",
+          "fait": "signal_col",
+          "liens": {
+            "Nève": 0,
+            "Ivo": 1
+          }
+        },
+        "tour": {
+          "action": "Transférer le signal sur la cheminée éclairée des Serres.",
+          "verbe": "signaler",
+          "consequence": "Le gardien accepte un lit. Son refuge vide devient une halte pour les patrouilles, mais le détour par les Serres rallonge leur route.",
+          "fait": "halte",
+          "liens": {
+            "Nève": 1,
+            "Ivo": 0
+          }
+        },
+        "renfort": {
+          "action": "Former une relève pour veiller sur le feu pendant que le gardien dort.",
+          "verbe": "abriter",
+          "consequence": "Les gens de relève apprennent le code lumineux du col. Il survit enfin à son seul gardien.",
+          "fait": "code_transmis",
+          "liens": {
+            "Nève": 1,
+            "Ivo": 1
+          }
+        }
+      },
+      "minimum": {
+        "Nève": 0
+      }
+    },
+    "fret": {
+      "titre": "La cabine qui remonte seule",
+      "lieu": "gare basse",
+      "ton": "méfiance",
+      "famille": "enquête",
+      "si": [
+        "ligne"
+      ],
+      "approches": [
+        "ivo",
+        "brume"
+      ],
+      "accroche": "Le Syndicat a rouvert la ligne. À la fin du dernier voyage, le plancher du fret s’enfonce encore sous un poids que le manifeste ne mentionne pas.",
+      "verbe": "freiner",
+      "geste": "Arrêter la cabine à hauteur de la coursive pour voir sous le plancher.",
+      "delai": "Un ancien conducteur y a sanglé des couvertures réservées aux dortoirs du bas. Sa sœur dort dans une serre froide.",
+      "issues": {
+        "declarer": {
+          "action": "Ouvrir le coffre devant le chef de quai et le conducteur.",
+          "verbe": "ouvrir",
+          "consequence": "Les couvertures restent aux Quais. Le conducteur perd son poste, mais sa sœur obtient le premier billet pour descendre.",
+          "fait": "inspection",
+          "liens": {
+            "Nève": 0,
+            "Ivo": -1
+          }
+        },
+        "passer": {
+          "action": "Faire monter le ballot à découvert sous ton propre nom.",
+          "verbe": "transférer",
+          "consequence": "Une aile de la serre accueille de nouveau des dormeurs. Le Syndicat te facture le trajet et ferme ton accès au fret de nuit.",
+          "fait": "fret_ferme",
+          "liens": {
+            "Nève": 1,
+            "Ivo": -1
+          }
+        },
+        "renfort": {
+          "action": "Inviter la relève à prêter ses propres couvertures jusqu’au redoux.",
+          "verbe": "négocier",
+          "consequence": "Le prêt couvre la nuit. Au matin un carnet des échanges circule entre les deux gares.",
+          "fait": "carnet",
+          "liens": {
+            "Nève": 1,
+            "Ivo": 1
+          }
+        }
+      },
+      "sauf": [
+        "patins_perdus"
+      ]
+    },
+    "aiguille": {
+      "titre": "Sur la voie du retour",
+      "lieu": "viaduc",
+      "ton": "urgence",
+      "famille": "sauvetage",
+      "si": [
+        "ligne",
+        "froid"
+      ],
+      "approches": [
+        "vent",
+        "brume"
+      ],
+      "accroche": "Le départ de la cabine fait vibrer une corniche de glace. Un réparateur se trouve en contrebas et sa longe est prise dans le treillis.",
+      "verbe": "aiguiller",
+      "geste": "Engager la cabine sur la voie d’évitement pour atteindre le réparateur.",
+      "delai": "Il peut sauter dans la cabine de fret. Il faut d’abord libérer assez de place ou stabiliser son appui.",
+      "issues": {
+        "larguer": {
+          "action": "Laisser tomber les patins de rechange dans le filet au-dessus du torrent.",
+          "verbe": "détacher",
+          "consequence": "Le réparateur roule au fond de la cabine. Les prochains départs attendent une équipe capable de récupérer les patins.",
+          "fait": "patins_perdus",
+          "liens": {
+            "Nève": 1,
+            "Ivo": -1
+          }
+        },
+        "ralentir": {
+          "action": "Maintenir la cabine contre la coursive pour qu’il grimpe sur le toit.",
+          "verbe": "piloter",
+          "consequence": "Le réparateur rentre avec les pièces. Les voyageurs ont vu le risque et réclament un arrêt de sécurité permanent.",
+          "fait": "arret_demande",
+          "liens": {
+            "Nève": 0,
+            "Ivo": 1
+          }
+        },
+        "renfort": {
+          "action": "Tendre une ligne d’évacuation depuis la coursive avec la relève.",
+          "verbe": "arrimer",
+          "consequence": "La cabine repart vide. La nouvelle ligne reste tendue pour les prochaines interventions.",
+          "fait": "ligne_secours",
+          "liens": {
+            "Nève": 1,
+            "Ivo": 1
+          }
+        }
+      },
+      "sauf": [
+        "fret_ferme"
+      ]
+    },
+    "fanal": {
+      "titre": "Le quatrième coup",
+      "lieu": "atelier",
+      "ton": "découverte",
+      "famille": "signal",
+      "si": [
+        "ligne",
+        "brume"
+      ],
+      "approches": [
+        "ivo",
+        "fauves"
+      ],
+      "accroche": "Le funiculaire redémarre dans la brume. Quand Ivo teste la cloche du départ, une réponse inattendue remonte du versant inhabité.",
+      "verbe": "orienter",
+      "geste": "Tourner le cornet d’écoute de l’atelier vers la paroi pour situer la réponse.",
+      "delai": "Un écho de la vieille galerie imite le signal de départ. Le supprimer priverait les habitants isolés de leur moyen d’appeler la gare.",
+      "issues": {
+        "etouffer": {
+          "action": "Couvrir le pavillon de la galerie d’une housse de feutre.",
+          "verbe": "abriter",
+          "consequence": "Le départ redevient sûr. Les familles de la galerie devront descendre jusqu’au premier relais.",
+          "fait": "galerie_muette",
+          "liens": {
+            "Nève": -1,
+            "Ivo": 1
+          }
+        },
+        "reformer": {
+          "action": "Faire passer la ligne à un appel alterné entre les deux gares.",
+          "verbe": "signaler",
+          "consequence": "La galerie conserve son appel. Pendant l’apprentissage, chaque départ exige deux conducteurs.",
+          "fait": "appel_alterne",
+          "liens": {
+            "Nève": 1,
+            "Ivo": -1
+          }
+        },
+        "renfort": {
+          "action": "Installer avec la relève un répétiteur à timbre grave du côté de la galerie.",
+          "verbe": "réparer",
+          "consequence": "La note grave devient le signe des appels du versant. Les équipes savent désormais à qui répondre.",
+          "fait": "relais_grave",
+          "liens": {
+            "Nève": 1,
+            "Ivo": 1
+          }
+        }
+      },
+      "minimum": {
+        "Ivo": 1
+      },
+      "sauf": [
+        "fret_ferme",
+        "patins_perdus"
+      ]
+    },
+    "loge": {
+      "titre": "Une place pour deux",
+      "lieu": "Quais",
+      "ton": "rivalité",
+      "famille": "arbitrage",
+      "si": [
+        "ligne",
+        "quart_nuit"
+      ],
+      "approches": [
+        "ivo",
+        "vent"
+      ],
+      "accroche": "La première navette ouverte au public affiche complet. Une sage-femme et le soutier qui doit relancer le poêle des Serres présentent le même billet.",
+      "verbe": "négocier",
+      "geste": "Confronter les souches de billets avec le guichetier avant de fermer les portes.",
+      "delai": "Les deux réservations sont authentiques. Pour partir ensemble ils doivent prendre une place réservée aux familles des évacués.",
+      "issues": {
+        "soin": {
+          "action": "Donner le passage à la sage-femme.",
+          "verbe": "ouvrir",
+          "consequence": "Elle rejoint sa patiente. Le soutier prépare au quai des chaufferettes de fortune pour la nuit.",
+          "fait": "soins",
+          "liens": {
+            "Nève": 1,
+            "Ivo": 0
+          }
+        },
+        "chauffe": {
+          "action": "Faire monter le soutier et ouvrir une liaison vocale avec la sage-femme.",
+          "verbe": "signaler",
+          "consequence": "Le poêle démarre avant le gel. La sage-femme guide la famille depuis le poste radio et réclame une permanence en altitude.",
+          "fait": "radio_soins",
+          "liens": {
+            "Nève": -1,
+            "Ivo": 1
+          }
+        },
+        "renfort": {
+          "action": "Demander à la relève de céder sa place de service et d’assurer la permanence ici.",
+          "verbe": "transférer",
+          "consequence": "Les deux voyageurs partent. Toi et la relève restez au quai pour le prochain service du matin.",
+          "fait": "permanence",
+          "liens": {
+            "Nève": 1,
+            "Ivo": 1
+          }
+        }
+      },
+      "sauf": [
+        "patins_perdus"
+      ]
+    },
+    "germe": {
+      "titre": "Le premier sillon",
+      "lieu": "Hautes-Serres",
+      "ton": "entraide",
+      "famille": "reconstruction",
+      "si": [
+        "semis_perdus"
+      ],
+      "approches": [
+        "vent",
+        "neve"
+      ],
+      "accroche": "L’enfant de la chaufferie reconnaît une tige encore verte dans le compost. Le gel a tué les autres semis.",
+      "verbe": "réparer",
+      "geste": "Rétablir l’eau dans une ancienne rigole chauffée pour sauver le pied.",
+      "delai": "Le débit suffit à une seule parcelle. La famille de l’enfant et le réfectoire attendent tous deux la première récolte.",
+      "issues": {
+        "famille": {
+          "action": "Orienter l’eau vers le jardin familial.",
+          "verbe": "orienter",
+          "consequence": "La famille possède désormais ses graines. Le réfectoire devra attendre la saison suivante.",
+          "fait": "jardin",
+          "liens": {
+            "Nève": 1,
+            "Ivo": -1
+          }
+        },
+        "cuisine": {
+          "action": "Remettre le pied au réfectoire et chauffer son bac.",
+          "verbe": "dévier",
+          "consequence": "Les soupes gagnent une feuille fraîche. La famille de l’enfant quitte le quartier.",
+          "fait": "bac",
+          "liens": {
+            "Nève": 0,
+            "Ivo": 1
+          }
+        },
+        "renfort": {
+          "action": "Organiser avec la relève une culture mobile qui change de lieu chaque semaine.",
+          "verbe": "transférer",
+          "consequence": "Un chariot de plants fait la navette entre les tables. Les deux cuisines se partagent les boutures.",
+          "fait": "chariot",
+          "liens": {
+            "Nève": 1,
+            "Ivo": 1
+          }
+        }
+      }
+    },
+    "échelle": {
+      "titre": "La dette du filet",
+      "lieu": "viaduc",
+      "ton": "urgence",
+      "famille": "traversée",
+      "si": [
+        "patins_perdus"
+      ],
+      "approches": [
+        "brume",
+        "fauves"
+      ],
+      "accroche": "Les patins que tu as largués pendent toujours au-dessus du torrent. L’ancien réparateur revient avec le bras en écharpe et une proposition.",
+      "verbe": "descendre",
+      "geste": "Rejoindre le filet par la passerelle inférieure en utilisant le contreventement.",
+      "delai": "La glace a durci autour des patins. Pour les remonter il faudra entamer le filet ou sacrifier un treuil.",
+      "issues": {
+        "toile": {
+          "action": "Défaire une maille du filet pour extraire les pièces.",
+          "verbe": "détacher",
+          "consequence": "Les patins sont de retour. La coursive restera fermée jusqu’au remplacement du filet.",
+          "fait": "filet_troue",
+          "liens": {
+            "Nève": 0,
+            "Ivo": 1
+          },
+          "retire": [
+            "patins_perdus"
+          ]
+        },
+        "grue": {
+          "action": "Abandonner le treuil de secours du viaduc sur place pour retenir le filet.",
+          "verbe": "arrimer",
+          "consequence": "La ligne récupère son matériel. La passerelle du viaduc attendra un nouveau treuil.",
+          "fait": "grue_perdue",
+          "liens": {
+            "Nève": 1,
+            "Ivo": -1
+          },
+          "retire": [
+            "patins_perdus"
+          ]
+        },
+        "renfort": {
+          "action": "Faire redescendre les pièces le long de la pente en relais.",
+          "verbe": "transférer",
+          "consequence": "La ligne récupère ses patins avant la nuit. L’ancien réparateur forme désormais la relève aux accès inférieurs.",
+          "fait": "atelier_ecole",
+          "liens": {
+            "Nève": 1,
+            "Ivo": 1
+          },
+          "retire": [
+            "patins_perdus"
+          ]
+        }
+      }
+    }
+  },
+  "exclusifs": [
+    [
+      "chauffage",
+      "ligne"
+    ],
+    [
+      "semis_perdus",
+      "galerie_perdue",
+      "treuil_prete"
+    ],
+    [
+      "balcon_ouvert",
+      "traineau_du",
+      "marche_double"
+    ],
+    [
+      "source_retrouvee",
+      "boulangerie",
+      "service_partage"
+    ],
+    [
+      "signal_col",
+      "halte",
+      "code_transmis"
+    ],
+    [
+      "inspection",
+      "fret_ferme",
+      "carnet"
+    ],
+    [
+      "patins_perdus",
+      "arret_demande",
+      "ligne_secours"
+    ],
+    [
+      "galerie_muette",
+      "appel_alterne",
+      "relais_grave"
+    ],
+    [
+      "soins",
+      "radio_soins",
+      "permanence"
+    ],
+    [
+      "jardin",
+      "bac",
+      "chariot"
+    ],
+    [
+      "filet_troue",
+      "grue_perdue",
+      "atelier_ecole"
+    ]
+  ]
+}

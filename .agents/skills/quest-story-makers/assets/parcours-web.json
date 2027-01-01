@@ -1,0 +1,578 @@
+{
+  "nom": "Contrepoids · édition autonome",
+  "largeur": 1280,
+  "hauteur": 900,
+  "limite": 5000,
+  "essais": {
+    "Fausse piste, sauvegarde et retour des Serres": [
+      {
+        "op": "absent",
+        "cible": "#act-descendre"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-embarquer",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-vider",
+        "type": "action"
+      },
+      {
+        "op": "recharger",
+        "type": "reprise"
+      },
+      {
+        "op": "texte",
+        "cible": "#mesures",
+        "valeur": "75 %"
+      },
+      {
+        "op": "absent",
+        "cible": "#act-descendre"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-vider",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-descendre",
+        "type": "action"
+      },
+      {
+        "op": "visible",
+        "cible": "body[data-motion=\"0\"][data-etape=\"aiguille\"]",
+        "type": "trajet"
+      },
+      {
+        "op": "absent",
+        "cible": "#act-service"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-remplir",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-remplir",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-vapeur",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-decaler",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-franchir",
+        "type": "action"
+      },
+      {
+        "op": "visible",
+        "cible": "body[data-motion=\"0\"][data-etape=\"quai\"]",
+        "type": "trajet"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-ouvrir",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-serres",
+        "type": "action"
+      },
+      {
+        "op": "texte",
+        "cible": "#historique",
+        "valeur": "Relais thermique"
+      },
+      {
+        "op": "recharger",
+        "type": "reprise"
+      },
+      {
+        "op": "visible",
+        "cible": "body[data-issue=\"serres\"]",
+        "type": "controle"
+      },
+      {
+        "op": "clic",
+        "cible": "#suivant",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-embarquer",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-vider",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-vider",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-descendre",
+        "type": "action"
+      },
+      {
+        "op": "visible",
+        "cible": "body[data-motion=\"0\"][data-etape=\"aiguille\"]",
+        "type": "trajet"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-chauffer",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-decaler",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-remplir",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-franchir",
+        "type": "action"
+      },
+      {
+        "op": "visible",
+        "cible": "body[data-motion=\"0\"][data-etape=\"quai\"]",
+        "type": "trajet"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-ouvrir",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-quais",
+        "type": "action"
+      },
+      {
+        "op": "texte",
+        "cible": "#historique",
+        "valeur": "Laissez-passer"
+      }
+    ],
+    "Abandon, reprise et voie de service": [
+      {
+        "op": "clic",
+        "cible": "#act-embarquer",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-vider",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-vider",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-descendre",
+        "type": "action"
+      },
+      {
+        "op": "visible",
+        "cible": "body[data-motion=\"0\"][data-etape=\"aiguille\"]",
+        "type": "trajet"
+      },
+      {
+        "op": "recharger",
+        "type": "reprise"
+      },
+      {
+        "op": "visible",
+        "cible": "body[data-etape=\"aiguille\"]",
+        "type": "controle"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-vapeur",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-decaler",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-remplir",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-remplir",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-franchir",
+        "type": "action"
+      },
+      {
+        "op": "visible",
+        "cible": "body[data-motion=\"0\"][data-etape=\"quai\"]",
+        "type": "trajet"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-ouvrir",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-quais",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#suivant",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-embarquer",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-vider",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-vider",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-descendre",
+        "type": "action"
+      },
+      {
+        "op": "visible",
+        "cible": "body[data-motion=\"0\"][data-etape=\"aiguille\"]",
+        "type": "trajet"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-service",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-remplir",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-franchir",
+        "type": "action"
+      },
+      {
+        "op": "visible",
+        "cible": "body[data-motion=\"0\"][data-etape=\"quai\"]",
+        "type": "trajet"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-ouvrir",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-serres",
+        "type": "action"
+      },
+      {
+        "op": "visible",
+        "cible": "body[data-tour=\"2\"][data-issue=\"serres\"]",
+        "type": "controle"
+      }
+    ],
+    "Récit secondaire, conséquences et retour": [
+      {
+        "op": "clic",
+        "cible": "#act-embarquer",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-vider",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-vider",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-descendre",
+        "type": "action"
+      },
+      {
+        "op": "visible",
+        "cible": "body[data-motion=\"0\"][data-etape=\"aiguille\"]",
+        "type": "trajet"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-vapeur",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-decaler",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-remplir",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-remplir",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-franchir",
+        "type": "action"
+      },
+      {
+        "op": "visible",
+        "cible": "body[data-motion=\"0\"][data-etape=\"quai\"]",
+        "type": "trajet"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-ouvrir",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-quais",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#suite-aiguille",
+        "type": "lecture"
+      },
+      {
+        "op": "clic",
+        "cible": "#choix-direct",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#choix-larguer",
+        "type": "action"
+      },
+      {
+        "op": "texte",
+        "cible": "#historique",
+        "valeur": "Les prochains départs"
+      },
+      {
+        "op": "clic",
+        "cible": "#choix-bis_suite",
+        "type": "action"
+      },
+      {
+        "op": "visible",
+        "cible": "#choix-direct",
+        "type": "controle"
+      },
+      {
+        "op": "clic",
+        "cible": "#choix-direct",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#choix-toile",
+        "type": "action"
+      },
+      {
+        "op": "texte",
+        "cible": "#historique",
+        "valeur": "Les patins sont de retour"
+      },
+      {
+        "op": "recharger",
+        "type": "reprise"
+      },
+      {
+        "op": "clic",
+        "cible": "#suite-aiguille",
+        "type": "action"
+      },
+      {
+        "op": "texte",
+        "cible": "#historique",
+        "valeur": "Les patins sont de retour"
+      }
+    ],
+    "Relève locale et décision partagée": [
+      {
+        "op": "clic",
+        "cible": "#role-pilote",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-embarquer",
+        "type": "action"
+      },
+      {
+        "op": "absent",
+        "cible": "#act-vider"
+      },
+      {
+        "op": "clic",
+        "cible": "#signaler",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#main",
+        "type": "action"
+      },
+      {
+        "op": "texte",
+        "cible": "#signal",
+        "valeur": "lourd"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-vider",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-vider",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#main",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-descendre",
+        "type": "action"
+      },
+      {
+        "op": "visible",
+        "cible": "body[data-motion=\"0\"][data-etape=\"aiguille\"]",
+        "type": "trajet"
+      },
+      {
+        "op": "clic",
+        "cible": "#main",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-vapeur",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-decaler",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-remplir",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-remplir",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#main",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-franchir",
+        "type": "action"
+      },
+      {
+        "op": "visible",
+        "cible": "body[data-motion=\"0\"][data-etape=\"quai\"]",
+        "type": "trajet"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-ouvrir",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-serres",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#main",
+        "type": "action"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-quais",
+        "type": "action"
+      },
+      {
+        "op": "texte",
+        "cible": "#info",
+        "valeur": "accord"
+      },
+      {
+        "op": "clic",
+        "cible": "#act-serres",
+        "type": "action"
+      },
+      {
+        "op": "visible",
+        "cible": "body[data-issue=\"serres\"]",
+        "type": "controle"
+      }
+    ]
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "version": "4.0",
+  "points": {
+    "Ivo": [
+      0.55,
+      1.71,
+      -1.7
+    ],
+    "Nève": [
+      -0.65,
+      1.62,
+      -1.5
+    ],
+    "vitre": [
+      0,
+      1.5,
+      -2.15
+    ],
+    "banc": [
+      0.4,
+      0.5,
+      -1.83
+    ],
+    "combiné": [
+      -0.7,
+      1.08,
+      -1.1
+    ],
+    "poignée": [
+      0.18,
+      1.13,
+      -1.04
+    ],
+    "moufle": [
+      0.52,
+      0.58,
+      -1.74
+    ]
+  },
+  "secours": {
+    "Ivo": "banc",
+    "Nève": "combiné"
+  },
+  "scenes": {
+    "depart": {
+      "ambiance": "Coups de talons puis silence avant le départ.",
+      "lumiere": "Bleu derrière les verrières et ampoule en cuivre du guichet.",
+      "raccord": "Raccorder la main qui plie le billet à la main du pilote sur la commande.",
+      "plans": [
+        {
+          "duree": 4,
+          "dep": [
+            1.7,
+            1.3,
+            1.8
+          ],
+          "fin": [
+            1,
+            1.42,
+            1.3
+          ],
+          "cible": "Ivo",
+          "champ": 43,
+          "visage": "sourire de service",
+          "geste": "Glisser le dernier billet plié sous le pouce.",
+          "regard": "vitre"
+        },
+        {
+          "duree": 3,
+          "dep": [
+            0.6,
+            1.6,
+            0.45
+          ],
+          "fin": [
+            0.8,
+            1.6,
+            0.45
+          ],
+          "cible": "Nève",
+          "champ": 38,
+          "visage": "front plissé",
+          "geste": "Libérer une oreille du bonnet.",
+          "regard": "combiné"
+        },
+        {
+          "duree": 3.5,
+          "dep": [
+            1.2,
+            1.5,
+            1.6
+          ],
+          "fin": [
+            1.5,
+            1.5,
+            2
+          ],
+          "cible": "Ivo",
+          "champ": 47,
+          "visage": "sourire retenu",
+          "geste": "Déplacer le coude pour éloigner la petite main du verre.",
+          "regard": "vitre"
+        }
+      ]
+    },
+    "frein": {
+      "ambiance": "Petit battement de métal, puis crissement plus grave.",
+      "lumiere": "Reflet mobile sur l’anneau de la poignée.",
+      "raccord": "Rester au poste de pilotage pendant le geste si le joueur agit.",
+      "plans": [
+        {
+          "duree": 3.2,
+          "dep": [
+            1.2,
+            1.2,
+            0.3
+          ],
+          "fin": [
+            0.85,
+            1.2,
+            0.3
+          ],
+          "cible": "poignée",
+          "champ": 50,
+          "visage": "mâchoire serrée",
+          "geste": "Écarter les doigts. La poignée tremble encore.",
+          "regard": "poignée"
+        },
+        {
+          "duree": 2.3,
+          "dep": [
+            2.6,
+            1.15,
+            0.85
+          ],
+          "fin": [
+            2.5,
+            1.25,
+            1.1
+          ],
+          "cible": "Ivo",
+          "champ": 51,
+          "visage": "voix presque basse",
+          "geste": "Dégager la banquette du coude.",
+          "regard": "banc"
+        }
+      ]
+    },
+    "croisement": {
+      "ambiance": "Le ronflement du treuil se dédouble puis s’éloigne.",
+      "lumiere": "Reflets blancs traversant la vitre à rebours.",
+      "raccord": "Revenir sur l’aiguille avant toute nouvelle commande.",
+      "plans": [
+        {
+          "duree": 4.4,
+          "dep": [
+            1.5,
+            1.45,
+            0.35
+          ],
+          "fin": [
+            0.4,
+            1.45,
+            0.65
+          ],
+          "cible": "vitre",
+          "champ": 61,
+          "visage": "bouche entrouverte",
+          "geste": "Saluer le reflet du passager.",
+          "regard": "vitre"
+        },
+        {
+          "duree": 3.3,
+          "dep": [
+            -0.1,
+            1.4,
+            0.1
+          ],
+          "fin": [
+            0.25,
+            1.5,
+            0.1
+          ],
+          "cible": "Nève",
+          "champ": 40,
+          "visage": "sourire furtif",
+          "geste": "Lever la main à moitié puis la laisser retomber.",
+          "regard": "vitre"
+        }
+      ]
+    },
+    "arrivee": {
+      "ambiance": "Marchepied métallique, foule qui s’éloigne, dernière botte sur le quai.",
+      "lumiere": "Lumière du quai rasante sur le velours du siège.",
+      "raccord": "Passer du tissu à la rayure bleue du connecteur sans forcer le choix.",
+      "plans": [
+        {
+          "duree": 4.5,
+          "dep": [
+            1.3,
+            1.28,
+            0.8
+          ],
+          "fin": [
+            0.9,
+            1.15,
+            0.6
+          ],
+          "cible": "moufle",
+          "champ": 40,
+          "visage": "regard en quête de réponse",
+          "geste": "Déplier le pouce en laine sur la banquette.",
+          "regard": "moufle"
+        },
+        {
+          "duree": 2.2,
+          "dep": [
+            0.5,
+            1.48,
+            -0.4
+          ],
+          "fin": [
+            0.4,
+            1.53,
+            -0.4
+          ],
+          "cible": "Nève",
+          "champ": 39,
+          "visage": "les paupières se lèvent",
+          "geste": "Suspendre sa main au-dessus du connecteur.",
+          "regard": "combiné"
+        },
+        {
+          "duree": 2.2,
+          "dep": [
+            1.1,
+            1.53,
+            0.1
+          ],
+          "fin": [
+            1.25,
+            1.58,
+            0.15
+          ],
+          "cible": "Ivo",
+          "champ": 44,
+          "visage": "menton abaissé",
+          "geste": "Glisser la moufle dans la poche intérieure.",
+          "regard": "moufle"
+        }
+      ]
+    },
+    "serres": {
+      "ambiance": "Un relais colle puis le sifflement des conduites revient.",
+      "lumiere": "Tache chaude sur les carreaux du versant opposé.",
+      "raccord": "Restituer le contrôle sur la première marche de l’escalier.",
+      "plans": [
+        {
+          "duree": 3.5,
+          "dep": [
+            0.3,
+            1.53,
+            0.35
+          ],
+          "fin": [
+            0.25,
+            1.54,
+            0.5
+          ],
+          "cible": "Nève",
+          "champ": 42,
+          "visage": "expirant enfin",
+          "geste": "Desserrer les doigts autour du combiné.",
+          "regard": "vitre"
+        },
+        {
+          "duree": 4,
+          "dep": [
+            2.3,
+            1.5,
+            0.3
+          ],
+          "fin": [
+            2.5,
+            1.59,
+            1.4
+          ],
+          "cible": "Ivo",
+          "champ": 54,
+          "visage": "un petit rire sans bruit",
+          "geste": "Jeter son manteau sur l’épaule.",
+          "regard": "banc"
+        }
+      ]
+    },
+    "quais": {
+      "ambiance": "La courroie repart. Une voix sur le quai appelle le départ.",
+      "lumiere": "Les ampoules de voie se rallument l’une après l’autre.",
+      "raccord": "Le joueur reprend la main face au quai ouvert.",
+      "plans": [
+        {
+          "duree": 3.7,
+          "dep": [
+            1.3,
+            1.67,
+            0.75
+          ],
+          "fin": [
+            1.5,
+            1.61,
+            0.7
+          ],
+          "cible": "Ivo",
+          "champ": 48,
+          "visage": "sourcils levés",
+          "geste": "Retourner le panneau des départs d’un coup de poignet.",
+          "regard": "banc"
+        },
+        {
+          "duree": 3.7,
+          "dep": [
+            0.9,
+            1.5,
+            0.52
+          ],
+          "fin": [
+            0.5,
+            1.5,
+            0.32
+          ],
+          "cible": "Nève",
+          "champ": 40,
+          "visage": "la bouche hésite puis sourit",
+          "geste": "Poser les paumes sur la vitre froide.",
+          "regard": "vitre"
+        }
+      ]
+    }
+  }
+}

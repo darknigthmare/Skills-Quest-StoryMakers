@@ -1,0 +1,860 @@
+{
+  "jours": [
+    0,
+    1,
+    7,
+    30,
+    365,
+    1825
+  ],
+  "monde": {
+    "version": "contrepoids-4.0",
+    "faits": [
+      "accu",
+      "treuil",
+      "chauffage",
+      "ligne",
+      "registre",
+      "degivrage",
+      "voie_service",
+      "arbres",
+      "serre_vide",
+      "greffons",
+      "rupture_serres",
+      "accord_serres",
+      "pepiniere_commune",
+      "semences_reservees",
+      "benne",
+      "ligne_suspendue",
+      "porteurs",
+      "rupture_quais",
+      "accord_quais",
+      "navette_commune",
+      "peage",
+      "federation",
+      "commune",
+      "coursiers",
+      "greffes",
+      "sauves",
+      "panne",
+      "trace_federation",
+      "trace_commune",
+      "trace_coursiers",
+      "trace_greffes"
+    ],
+    "acquis": [
+      "accu",
+      "treuil"
+    ],
+    "habitants": {
+      "Nève": {
+        "motif": "Chauffer la pépinière",
+        "crainte": "Voir mourir les porte-greffes",
+        "limite": "Ne jamais laisser une cabine habitée au froid.",
+        "faction": "Alliance des Serres"
+      },
+      "Ivo": {
+        "motif": "Ouvrir la ligne aux familles",
+        "crainte": "Devoir choisir qui aura une place",
+        "limite": "Ne pas engager un câble fendu.",
+        "faction": "Syndicat des Quais"
+      },
+      "Rami": {
+        "motif": "Garder les ouvriers dans la vallée",
+        "crainte": "Une évacuation définitive",
+        "limite": "Refuser toute vente du jardin.",
+        "faction": "Alliance des Serres"
+      },
+      "Maud": {
+        "motif": "Rendre les trajets abordables",
+        "crainte": "Une ligne réservée au fret",
+        "limite": "Épargner les convois de soin.",
+        "faction": "Syndicat des Quais"
+      },
+      "Lise": {
+        "motif": "Conserver les récits",
+        "crainte": "Donner raison à la rumeur",
+        "limite": "Toujours nommer la source.",
+        "faction": "École du col"
+      }
+    },
+    "actions": {
+      "serres": {
+        "texte": "L’accumulateur rejoint les Hautes-Serres. Au petit matin une buée couvre à nouveau les verrières.",
+        "si": [
+          "accu",
+          "sauves"
+        ],
+        "retire": [
+          "accu"
+        ],
+        "ajoute": [
+          "chauffage"
+        ],
+        "temoins": {
+          "Nève": [
+            "chauffage"
+          ],
+          "Ivo": [
+            "chauffage"
+          ]
+        },
+        "liens": {
+          "Nève": 1,
+          "Ivo": -1
+        }
+      },
+      "quais": {
+        "texte": "L’accumulateur remet le treuil principal en route. La cloche du premier départ résonne sur les Quais.",
+        "si": [
+          "accu",
+          "sauves"
+        ],
+        "retire": [
+          "accu"
+        ],
+        "ajoute": [
+          "ligne"
+        ],
+        "temoins": {
+          "Ivo": [
+            "ligne"
+          ],
+          "Nève": [
+            "ligne"
+          ]
+        },
+        "liens": {
+          "Ivo": 1,
+          "Nève": -1
+        }
+      },
+      "publier": {
+        "texte": "Le registre est affiché avant les deux assemblées. Rami et Maud peuvent enfin lire les deux signatures.",
+        "si": [
+          "sauves"
+        ],
+        "ajoute": [
+          "registre"
+        ],
+        "temoins": {
+          "Maud": [
+            "registre"
+          ],
+          "Rami": [
+            "registre"
+          ]
+        },
+        "transmet": [
+          [
+            "Nève",
+            "Rami",
+            "sauves"
+          ],
+          [
+            "Ivo",
+            "Maud",
+            "sauves"
+          ]
+        ]
+      },
+      "antigivre": {
+        "texte": "Nève détourne le retour d’eau tiède vers les aiguillages et te confie le relais de dégivrage.",
+        "si": [
+          "chauffage"
+        ],
+        "sait": {
+          "Nève": [
+            "chauffage"
+          ]
+        },
+        "ajoute": [
+          "degivrage"
+        ],
+        "temoins": {
+          "Nève": [
+            "degivrage"
+          ]
+        }
+      },
+      "bretelle": {
+        "texte": "Depuis la cabine de fret, Ivo déverrouille le portail de la voie de service. Ton laissez-passer est dans la serrure.",
+        "si": [
+          "ligne"
+        ],
+        "sait": {
+          "Ivo": [
+            "ligne"
+          ]
+        },
+        "ajoute": [
+          "voie_service"
+        ],
+        "temoins": {
+          "Ivo": [
+            "voie_service"
+          ]
+        }
+      },
+      "treuil_serres": {
+        "texte": "Rami saisit le treuil de chantier. Il sauve les arbres fruitiers en les descendant aux Quais, au prix d’une serre vide.",
+        "si": [
+          "treuil"
+        ],
+        "sauf": [
+          "chauffage"
+        ],
+        "retire": [
+          "treuil"
+        ],
+        "ajoute": [
+          "arbres",
+          "serre_vide"
+        ],
+        "temoins": {
+          "Rami": [
+            "arbres",
+            "serre_vide"
+          ],
+          "Nève": [
+            "serre_vide"
+          ]
+        }
+      },
+      "repli_serres": {
+        "texte": "Le treuil est déjà pris. Rami sauve quelques greffons en les glissant sous les manteaux des réfugiés.",
+        "sauf": [
+          "chauffage"
+        ],
+        "ajoute": [
+          "greffons",
+          "serre_vide"
+        ],
+        "temoins": {
+          "Rami": [
+            "greffons",
+            "serre_vide"
+          ],
+          "Nève": [
+            "serre_vide"
+          ]
+        }
+      },
+      "putsch_serres": {
+        "texte": "Les jardiniers quittent Nève et élisent Rami. Il décroche la cloche des départs de la verrière.",
+        "si": [
+          "serre_vide"
+        ],
+        "sauf": [
+          "registre"
+        ],
+        "sait": {
+          "Rami": [
+            "serre_vide"
+          ]
+        },
+        "ajoute": [
+          "rupture_serres"
+        ],
+        "temoins": {
+          "Rami": [
+            "rupture_serres"
+          ]
+        }
+      },
+      "pacte_serres": {
+        "texte": "Rami reconnaît la signature d’Ivo sur la feuille de sa fille. Il promet des semis aux familles des Quais.",
+        "si": [
+          "registre"
+        ],
+        "sait": {
+          "Rami": [
+            "sauves",
+            "registre"
+          ]
+        },
+        "ajoute": [
+          "accord_serres"
+        ],
+        "temoins": {
+          "Rami": [
+            "accord_serres"
+          ],
+          "Lise": [
+            "accord_serres"
+          ]
+        },
+        "transmet": [
+          [
+            "Rami",
+            "Lise",
+            "sauves"
+          ]
+        ]
+      },
+      "ouverture_serres": {
+        "texte": "L’Alliance invite les enfants des Quais à greffer les premiers pommiers dans la cour de l’école.",
+        "ajoute": [
+          "pepiniere_commune"
+        ],
+        "temoins": {
+          "Nève": [
+            "pepiniere_commune"
+          ],
+          "Lise": [
+            "pepiniere_commune"
+          ]
+        }
+      },
+      "controle_serres": {
+        "texte": "L’Alliance retire les semences du marché. Les familles des Quais échangent désormais leurs dernières pommes contre du bois.",
+        "ajoute": [
+          "semences_reservees"
+        ],
+        "temoins": {
+          "Rami": [
+            "semences_reservees"
+          ],
+          "Lise": [
+            "semences_reservees"
+          ]
+        }
+      },
+      "treuil_quais": {
+        "texte": "Maud s’empare du treuil de chantier. Les familles montent dans la benne à tour de rôle. Le fret reste à quai.",
+        "si": [
+          "treuil"
+        ],
+        "sauf": [
+          "ligne"
+        ],
+        "retire": [
+          "treuil"
+        ],
+        "ajoute": [
+          "benne",
+          "ligne_suspendue"
+        ],
+        "temoins": {
+          "Maud": [
+            "benne",
+            "ligne_suspendue"
+          ],
+          "Ivo": [
+            "ligne_suspendue"
+          ]
+        }
+      },
+      "repli_quais": {
+        "texte": "Maud trouve la place du treuil vide. Les habitants organisent une chaîne de porteurs dans l’escalier du col.",
+        "sauf": [
+          "ligne"
+        ],
+        "ajoute": [
+          "porteurs",
+          "ligne_suspendue"
+        ],
+        "temoins": {
+          "Maud": [
+            "porteurs",
+            "ligne_suspendue"
+          ],
+          "Ivo": [
+            "ligne_suspendue"
+          ]
+        }
+      },
+      "putsch_quais": {
+        "texte": "Les porteurs refusent de reprendre leur poste. Maud remplace Ivo à la tête du Syndicat.",
+        "si": [
+          "ligne_suspendue"
+        ],
+        "sauf": [
+          "registre"
+        ],
+        "sait": {
+          "Maud": [
+            "ligne_suspendue"
+          ]
+        },
+        "ajoute": [
+          "rupture_quais"
+        ],
+        "temoins": {
+          "Maud": [
+            "rupture_quais"
+          ]
+        }
+      },
+      "pacte_quais": {
+        "texte": "Maud lit le nom du frère de Nève sur la liste. Elle lui offre la première place dans la prochaine montée.",
+        "si": [
+          "registre"
+        ],
+        "sait": {
+          "Maud": [
+            "sauves",
+            "registre"
+          ]
+        },
+        "ajoute": [
+          "accord_quais"
+        ],
+        "temoins": {
+          "Maud": [
+            "accord_quais"
+          ],
+          "Lise": [
+            "accord_quais"
+          ]
+        },
+        "transmet": [
+          [
+            "Maud",
+            "Lise",
+            "sauves"
+          ]
+        ]
+      },
+      "ouverture_quais": {
+        "texte": "Le Syndicat réserve chaque premier voyage aux familles du haut, sans paiement.",
+        "ajoute": [
+          "navette_commune"
+        ],
+        "temoins": {
+          "Ivo": [
+            "navette_commune"
+          ],
+          "Lise": [
+            "navette_commune"
+          ]
+        }
+      },
+      "controle_quais": {
+        "texte": "Le Syndicat installe un péage au pied du col. Même les jours de grand froid, les cages de fruits restent sur les quais.",
+        "ajoute": [
+          "peage"
+        ],
+        "temoins": {
+          "Maud": [
+            "peage"
+          ],
+          "Lise": [
+            "peage"
+          ]
+        }
+      },
+      "federation": {
+        "texte": "La première récolte finance un départ commun. Les deux emblèmes sont cousus sur le même fanion.",
+        "si": [
+          "accord_serres",
+          "accord_quais",
+          "pepiniere_commune",
+          "navette_commune"
+        ],
+        "sait": {
+          "Nève": [
+            "pepiniere_commune"
+          ]
+        },
+        "ajoute": [
+          "federation"
+        ],
+        "temoins": {
+          "Lise": [
+            "federation"
+          ],
+          "Nève": [
+            "federation"
+          ],
+          "Ivo": [
+            "federation"
+          ]
+        }
+      },
+      "insurrection": {
+        "texte": "Le péage et le gel du marché déclenchent la nuit des cordées. Des ouvriers démontent la barrière et fondent un quartier libre entre les deux gares.",
+        "si": [
+          "peage",
+          "semences_reservees"
+        ],
+        "sait": {
+          "Maud": [
+            "peage"
+          ]
+        },
+        "retire": [
+          "peage"
+        ],
+        "ajoute": [
+          "commune"
+        ],
+        "temoins": {
+          "Lise": [
+            "commune"
+          ],
+          "Rami": [
+            "commune"
+          ],
+          "Maud": [
+            "commune"
+          ]
+        }
+      },
+      "coursiers": {
+        "texte": "Les enfants des Serres fondent une école de portage sur le sentier pour éviter le péage.",
+        "si": [
+          "pepiniere_commune",
+          "peage"
+        ],
+        "ajoute": [
+          "coursiers"
+        ],
+        "temoins": {
+          "Lise": [
+            "coursiers"
+          ],
+          "Nève": [
+            "coursiers"
+          ]
+        }
+      },
+      "greffes": {
+        "texte": "Depuis le retrait des semences du marché, les conducteurs cachent des noyaux dans la doublure des banquettes. Au dernier arrêt, la première école de greffe clandestine ouvre ses portes.",
+        "si": [
+          "navette_commune",
+          "semences_reservees"
+        ],
+        "ajoute": [
+          "greffes"
+        ],
+        "temoins": {
+          "Lise": [
+            "greffes"
+          ],
+          "Ivo": [
+            "greffes"
+          ]
+        }
+      }
+    },
+    "evenements": {
+      "secours": {
+        "texte": "La cabine arrive aux Quais. Ivo déplie la feuille des passagers et Nève la signe à son tour.",
+        "delai": 0,
+        "ajoute": [
+          "sauves"
+        ],
+        "temoins": {
+          "Nève": [
+            "sauves"
+          ],
+          "Ivo": [
+            "sauves"
+          ]
+        }
+      },
+      "gel": {
+        "texte": "Un accumulateur laissé sur le quai sans charge ne passe pas la première nuit de gel.",
+        "delai": 1,
+        "si": [
+          "accu"
+        ],
+        "retire": [
+          "accu"
+        ],
+        "ajoute": [
+          "panne"
+        ],
+        "temoins": {
+          "Nève": [
+            "panne"
+          ],
+          "Ivo": [
+            "panne"
+          ]
+        }
+      },
+      "trace_federation": {
+        "texte": "Le premier pommier de la cour porte des fruits. À la fête des deux gares, chaque enfant repart avec une place pour le prochain voyage.",
+        "delai": 1460,
+        "si": [
+          "federation"
+        ],
+        "sait": {
+          "Lise": [
+            "federation"
+          ]
+        },
+        "ajoute": [
+          "trace_federation"
+        ],
+        "temoins": {
+          "Lise": [
+            "trace_federation"
+          ]
+        }
+      },
+      "trace_commune": {
+        "texte": "Au milieu du col, une nouvelle gare dessert le quartier libre. L’ancienne barrière fait office de banc.",
+        "delai": 1460,
+        "si": [
+          "commune"
+        ],
+        "sait": {
+          "Lise": [
+            "commune"
+          ]
+        },
+        "ajoute": [
+          "trace_commune"
+        ],
+        "temoins": {
+          "Lise": [
+            "trace_commune"
+          ]
+        }
+      },
+      "trace_coursiers": {
+        "texte": "On surnomme le sentier « la ligne invisible ». Le vieux chemin des porteurs relie désormais les deux gares même en hiver.",
+        "delai": 1460,
+        "si": [
+          "coursiers"
+        ],
+        "sait": {
+          "Lise": [
+            "coursiers"
+          ]
+        },
+        "ajoute": [
+          "trace_coursiers"
+        ],
+        "temoins": {
+          "Lise": [
+            "trace_coursiers"
+          ]
+        }
+      },
+      "trace_greffes": {
+        "texte": "Un verger traverse la gare basse. Dans le parler des Quais, un siège vide se dit encore « un pommier ».",
+        "delai": 1460,
+        "si": [
+          "greffes"
+        ],
+        "sait": {
+          "Lise": [
+            "greffes"
+          ]
+        },
+        "ajoute": [
+          "trace_greffes"
+        ],
+        "temoins": {
+          "Lise": [
+            "trace_greffes"
+          ]
+        }
+      }
+    }
+  },
+  "factions": {
+    "serres": {
+      "nom": "Alliance des Serres",
+      "projet": "Garder la pépinière et les familles en altitude.",
+      "chef": "Nève",
+      "reserve": {
+        "equipes": 3
+      },
+      "conseils": {
+        "Nève": {
+          "ouverture": 5,
+          "controle": 1
+        },
+        "Rami": {
+          "ouverture": 0,
+          "controle": 6
+        }
+      }
+    },
+    "quais": {
+      "nom": "Syndicat des Quais",
+      "projet": "Faire circuler les cabines sans dépendre des péages.",
+      "chef": "Ivo",
+      "reserve": {
+        "equipes": 3
+      },
+      "conseils": {
+        "Ivo": {
+          "ouverture": 4,
+          "controle": 2
+        },
+        "Maud": {
+          "ouverture": 0,
+          "controle": 6
+        }
+      }
+    }
+  },
+  "interventions": {
+    "serres": 0,
+    "quais": 0,
+    "publier": 7
+  },
+  "initiatives": {
+    "antigivre": {
+      "camp": "serres",
+      "jour": 1,
+      "priorite": 9,
+      "cause": "ouverture",
+      "depense": {
+        "equipes": 1
+      }
+    },
+    "bretelle": {
+      "camp": "quais",
+      "jour": 1,
+      "priorite": 9,
+      "cause": "ouverture",
+      "depense": {
+        "equipes": 1
+      }
+    },
+    "treuil_serres": {
+      "camp": "serres",
+      "jour": 1,
+      "priorite": 5,
+      "cause": "controle",
+      "depense": {
+        "equipes": 2
+      }
+    },
+    "repli_serres": {
+      "camp": "serres",
+      "jour": 1,
+      "priorite": 0,
+      "cause": "controle",
+      "depense": {
+        "equipes": 1
+      }
+    },
+    "putsch_serres": {
+      "camp": "serres",
+      "jour": 7,
+      "priorite": 7,
+      "cause": "controle",
+      "succession": "Rami"
+    },
+    "pacte_serres": {
+      "camp": "serres",
+      "jour": 7,
+      "priorite": 9,
+      "cause": "ouverture",
+      "recette": {
+        "equipes": 1
+      }
+    },
+    "ouverture_serres": {
+      "camp": "serres",
+      "jour": 30,
+      "priorite": 3,
+      "cause": "ouverture",
+      "depense": {
+        "equipes": 1
+      }
+    },
+    "controle_serres": {
+      "camp": "serres",
+      "jour": 30,
+      "priorite": 3,
+      "cause": "controle",
+      "depense": {
+        "equipes": 1
+      }
+    },
+    "treuil_quais": {
+      "camp": "quais",
+      "jour": 1,
+      "priorite": 5,
+      "cause": "controle",
+      "depense": {
+        "equipes": 2
+      }
+    },
+    "repli_quais": {
+      "camp": "quais",
+      "jour": 1,
+      "priorite": 0,
+      "cause": "controle",
+      "depense": {
+        "equipes": 1
+      }
+    },
+    "putsch_quais": {
+      "camp": "quais",
+      "jour": 7,
+      "priorite": 7,
+      "cause": "controle",
+      "succession": "Maud"
+    },
+    "pacte_quais": {
+      "camp": "quais",
+      "jour": 7,
+      "priorite": 9,
+      "cause": "ouverture",
+      "recette": {
+        "equipes": 1
+      }
+    },
+    "ouverture_quais": {
+      "camp": "quais",
+      "jour": 30,
+      "priorite": 3,
+      "cause": "ouverture",
+      "depense": {
+        "equipes": 1
+      }
+    },
+    "controle_quais": {
+      "camp": "quais",
+      "jour": 30,
+      "priorite": 3,
+      "cause": "controle",
+      "depense": {
+        "equipes": 1
+      }
+    },
+    "federation": {
+      "camp": "serres",
+      "jour": 365,
+      "priorite": 8,
+      "cause": "ouverture",
+      "depense": {
+        "equipes": 1
+      }
+    },
+    "insurrection": {
+      "camp": "quais",
+      "jour": 365,
+      "priorite": 6,
+      "cause": "controle"
+    },
+    "coursiers": {
+      "camp": "serres",
+      "jour": 365,
+      "priorite": 3,
+      "cause": "ouverture",
+      "depense": {
+        "equipes": 1
+      }
+    },
+    "greffes": {
+      "camp": "quais",
+      "jour": 365,
+      "priorite": 3,
+      "cause": "ouverture",
+      "depense": {
+        "equipes": 1
+      }
+    }
+  }
+}

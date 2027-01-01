@@ -1,0 +1,66 @@
+{
+  "titre": "Contrepoids",
+  "canon": {
+    "epoque": "après l’avalanche",
+    "monde": "vallée du funiculaire",
+    "physique": "deux cabines sur un même câble",
+    "technologie": "électromécanique",
+    "coutume": "priorité aux personnes en détresse",
+    "identite": "secouristes de la ligne",
+    "energie": "un seul accumulateur",
+    "population": "habitants des Hautes-Serres et des Quais",
+    "culture": "un signal d’appel doit toujours recevoir une réponse",
+    "ton": "secours en montagne, tension collective et intimité",
+    "violence": "mettre en scène les risques et les choix de secours",
+    "tradition": "transmettre les usages de la ligne aux apprentis"
+  },
+  "roles": [
+    "pilote",
+    "aiguilleur"
+  ],
+  "verbes": [
+    "piloter",
+    "aiguiller",
+    "freiner",
+    "traverser",
+    "arrimer",
+    "dévier",
+    "négocier",
+    "réparer",
+    "écouter",
+    "ouvrir",
+    "signaler",
+    "transférer",
+    "observer",
+    "orienter",
+    "abriter",
+    "descendre",
+    "détacher"
+  ],
+  "lieux": [
+    "Hautes-Serres",
+    "Quais",
+    "viaduc",
+    "gare basse",
+    "atelier",
+    "refuge"
+  ],
+  "registres": [
+    "entraide",
+    "méfiance",
+    "intimité",
+    "urgence",
+    "rivalité",
+    "humour discret",
+    "découverte"
+  ],
+  "interdits": [
+    "téléportation",
+    "magie",
+    "massacre",
+    "prime de mise à mort",
+    "compter des lits",
+    "scanner sans déduction",
+    "comptage sans enjeu"
+  ]
+}

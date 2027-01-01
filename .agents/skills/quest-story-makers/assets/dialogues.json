@@ -1,0 +1,354 @@
+{
+  "version": "4.0",
+  "voix": {
+    "Nève": {
+      "metier": "Technicienne du funiculaire, formée dans les ateliers des Quais.",
+      "registre": "Phrases courtes à la deuxième personne. Elle reconnaît un état mécanique au son et se tait quand elle est émue.",
+      "secret": "Elle élève seule son frère aux Hautes-Serres. Son intérêt dans le choix du courant ne doit pas devenir une consigne.",
+      "geste": "Vérifie du pouce une brûlure sur son gant avant de répondre.",
+      "sait": [
+        "verriere",
+        "tricot",
+        "chauffage",
+        "rail",
+        "marque"
+      ]
+    },
+    "Ivo": {
+      "metier": "Ancien conducteur, aujourd’hui à la radio de la cabine des passagers.",
+      "registre": "Nomme les voyageurs par un détail de leur quotidien. S’adresse au pilote par le pronom tu et aux voyageurs avec le vous du service.",
+      "secret": "Il avait promis de passer cet hiver à la maison. La cabine est son dernier lieu familier.",
+      "geste": "Plie machinalement le coin de chaque billet qu’il garde.",
+      "sait": [
+        "verriere",
+        "foule",
+        "tricot",
+        "banc",
+        "rail"
+      ]
+    }
+  },
+  "details": {
+    "verriere": "Une vitre est fendue sous la neige.",
+    "foule": "Les passagers sont à bord.",
+    "marque": "L’aiguille du frein oscille au passage d’un joint.",
+    "tricot": "La mère d’Ivo tricotait des moufles à la gare.",
+    "banc": "Le banc de la cabine porte encore ses initiales.",
+    "chauffage": "Les serres ont besoin de courant pour ne pas geler.",
+    "rail": "Le réseau de traction dessert les deux gares."
+  },
+  "faits": [
+    "familier",
+    "secousse",
+    "passe",
+    "abri",
+    "serres",
+    "quais",
+    "froid",
+    "vitre",
+    "confiance"
+  ],
+  "exclus": [
+    [
+      "serres",
+      "quais"
+    ]
+  ],
+  "scenes": {
+    "depart": {
+      "expire": [
+        "passe",
+        "abri"
+      ],
+      "lignes": [
+        {
+          "voix": "Ivo",
+          "texte": "Gardez vos manteaux. Même au premier rang.",
+          "jeu": "Retourne le carton du dernier billet.",
+          "connait": [
+            "foule"
+          ]
+        },
+        {
+          "voix": "Nève",
+          "texte": "Ivo. C’est ta vitre qui chante ?",
+          "jeu": "Elle dégage l’écouteur de son bonnet.",
+          "connait": [
+            "verriere"
+          ],
+          "reprend": "J’entends ta vitre. Ça tient ?",
+          "presents": [
+            "Ivo"
+          ]
+        },
+        {
+          "voix": "Ivo",
+          "texte": "Elle a tenu l’avalanche. On peut y aller.",
+          "jeu": "Il éloigne un enfant de la vitre.",
+          "connait": [
+            "verriere"
+          ],
+          "transmet": [
+            "verriere"
+          ],
+          "alternative": {
+            "si": [
+              "familier"
+            ],
+            "texte": "Elle chante faux, comme toi. On y va."
+          },
+          "repond": 2,
+          "presents": [
+            "Nève"
+          ]
+        }
+      ]
+    },
+    "frein": {
+      "expire": [
+        "passe",
+        "abri"
+      ],
+      "lignes": [
+        {
+          "voix": "Nève",
+          "texte": "Écoute. Ça cogne jusque dans la poignée.",
+          "jeu": "La main quitte la poignée, la cabine vibre encore.",
+          "connait": [
+            "marque"
+          ],
+          "reprend": "Tu le sens aussi, dans la poignée ?"
+        },
+        {
+          "voix": "Ivo",
+          "texte": "Je les fais asseoir.",
+          "jeu": "Il libère son propre siège.",
+          "connait": [
+            "foule"
+          ]
+        }
+      ]
+    },
+    "croisement": {
+      "expire": [
+        "abri"
+      ],
+      "lignes": [
+        {
+          "voix": "Ivo",
+          "texte": "La cabine de fret. On voit nos têtes dans ses vitres.",
+          "jeu": "Un passager lève la main vers son reflet.",
+          "connait": [
+            "rail"
+          ]
+        },
+        {
+          "voix": "Nève",
+          "texte": "Mon frère lui fait toujours signe.",
+          "jeu": "Sa main décolle du pupitre.",
+          "alternative": {
+            "si": [
+              "confiance"
+            ],
+            "texte": "Mon frère lui fait toujours signe. Même quand elle est vide."
+          },
+          "repond": 1
+        }
+      ]
+    },
+    "arrivee": {
+      "expire": [
+        "serres",
+        "quais"
+      ],
+      "lignes": [
+        {
+          "voix": "Ivo",
+          "texte": "Tout le monde est descendu. Il me reste une moufle.",
+          "jeu": "Déplie la laine sur le siège vide.",
+          "connait": [
+            "foule"
+          ]
+        },
+        {
+          "voix": "Nève",
+          "texte": "Rayée de bleu ?",
+          "jeu": "La main s’arrête sur le connecteur.",
+          "connait": [
+            "tricot"
+          ],
+          "repond": 1
+        },
+        {
+          "voix": "Ivo",
+          "texte": "Oui. Je te la garde.",
+          "jeu": "Il la glisse dans sa poche.",
+          "reprend": "La moufle est dans ma poche.",
+          "repond": 2
+        }
+      ]
+    },
+    "serres": {
+      "expire": [
+        "quais"
+      ],
+      "lignes": [
+        {
+          "voix": "Nève",
+          "texte": "La buée revient sur les carreaux des Serres.",
+          "jeu": "Son pouce cesse de frotter la brûlure du gant.",
+          "connait": [
+            "chauffage"
+          ],
+          "transmet": [
+            "chauffage"
+          ]
+        },
+        {
+          "voix": "Ivo",
+          "texte": "Je lui rends sa moufle avant de remonter à pied.",
+          "jeu": "Il accroche son manteau sur l’épaule.",
+          "presents": [
+            "Nève"
+          ],
+          "repond": 1
+        }
+      ]
+    },
+    "quais": {
+      "expire": [
+        "serres"
+      ],
+      "lignes": [
+        {
+          "voix": "Ivo",
+          "texte": "D’abord l’essai à vide. Je garde une place au chaud pour le voyage suivant ?",
+          "jeu": "Il remet le panneau des départs à l’endroit.",
+          "connait": [
+            "rail"
+          ],
+          "presents": [
+            "Nève"
+          ]
+        },
+        {
+          "voix": "Nève",
+          "texte": "Deux. Mon frère va vouloir s’asseoir près de moi.",
+          "jeu": "Elle pose les deux mains sur la vitre froide.",
+          "repond": 1
+        }
+      ]
+    },
+    "retour": {
+      "si": [
+        "abri"
+      ],
+      "expire": [
+        "quais",
+        "serres"
+      ],
+      "lignes": [
+        {
+          "voix": "Nève",
+          "texte": "La vitre n’a rien.",
+          "jeu": "Cache une fissure sous sa manche.",
+          "connait": [
+            "verriere"
+          ],
+          "mensonge": [
+            "verriere"
+          ],
+          "alternative": {
+            "si": [
+              "vitre"
+            ],
+            "texte": "Une rayure, ça compte pas. Même à travers les deux épaisseurs."
+          }
+        },
+        {
+          "voix": "Ivo",
+          "texte": "Ma mère tricotait ici avec les vitres ouvertes. Ça lui aurait plu.",
+          "jeu": "Glisse un billet entre les deux plaques.",
+          "connait": [
+            "tricot"
+          ],
+          "transmet": [
+            "tricot"
+          ],
+          "repond": 1
+        }
+      ]
+    },
+    "aide": {
+      "lignes": [
+        {
+          "voix": "Nève",
+          "texte": "Ils auront froid là-haut.",
+          "jeu": "Voix sèche, sans quitter le panneau des yeux.",
+          "si": [
+            "froid"
+          ],
+          "connait": [
+            "chauffage"
+          ]
+        },
+        {
+          "voix": "Ivo",
+          "texte": "Alors ouvre-leur la salle d’attente.",
+          "jeu": "Il fait glisser un trousseau sur le banc.",
+          "si": [
+            "froid"
+          ],
+          "affinite": 1,
+          "repond": 1
+        }
+      ]
+    },
+    "traversee": {
+      "lignes": [
+        {
+          "voix": "Ivo",
+          "texte": "Tu vois les lettres sur le bois ?",
+          "jeu": "Suit les initiales de l’index.",
+          "connait": [
+            "banc"
+          ],
+          "transmet": [
+            "banc"
+          ],
+          "presents": [
+            "Nève"
+          ]
+        },
+        {
+          "voix": "Nève",
+          "texte": "Je croyais que vous la changiez chaque hiver, cette banquette.",
+          "jeu": "Appuie la joue sur le combiné.",
+          "connait": [
+            "banc"
+          ],
+          "repond": 1
+        }
+      ]
+    },
+    "auxiliaire": {
+      "lignes": [
+        {
+          "voix": "Ivo",
+          "texte": "J’ai encore ton billet de la dernière fois.",
+          "jeu": "Il en déplie le coin.",
+          "affinite": 2,
+          "presents": [
+            "Nève"
+          ]
+        },
+        {
+          "voix": "Nève",
+          "texte": "Rends-le-moi quand tu redescends.",
+          "jeu": "Un sourire coupe la phrase.",
+          "repond": 1
+        }
+      ]
+    }
+  }
+}

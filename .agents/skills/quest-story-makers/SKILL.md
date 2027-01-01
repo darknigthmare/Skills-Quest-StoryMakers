@@ -3,7 +3,7 @@ name: quest-story-makers
 description: Concevoir, écrire, auditer, réécrire et intégrer les quêtes, missions, campagnes, arcs de personnages, dialogues, enquêtes et événements procéduraux de jeux vidéo. Utiliser pour un scénario de jeu, une bible narrative, du quest design ou du game writing, des choix et conséquences, des missions FedEx, des objectifs répétitifs, des PNJ peu crédibles, une incohérence de lore, un récit environnemental ou une mission à rendre diégétique et jouable. Convient aux jeux linéaires, émergents, solo et coop. Ne pas déclencher pour une simple tâche technique sans portée narrative.
 ---
 
-# Skills-Quest&StoryMakers · V3
+# Skills-Quest&StoryMakers · V4
 
 ## Chercher d’abord ce qui donne envie de jouer
 
@@ -26,6 +26,15 @@ Pour filtrer les exemples, utiliser la table ou, dans une copie locale du skill,
 2. Séparer **établi**, **supposé**, **proposé** et **contradictoire**. Respecter les décisions explicites de l’auteur et la continuité choisie. Distinguer une croyance locale d’une loi du monde. Si le jeu et la bible divergent, nommer l’écart, préserver ce qui fonctionne et proposer la correction minimale. Sans sources, avancer avec les hypothèses réversibles les plus sobres. Ne jamais présenter un ajout comme canonique.
 3. Reconstituer la situation sans le joueur. Qui veut quoi, pour quelle raison aujourd’hui, que fait cette personne pendant ce temps, que coûte l’inaction ? Pourquoi le protagoniste s’en mêlerait-il et pourquoi un autre habitant ne s’en est-il pas déjà chargé ? Accepter aussi un détour libre, une rivalité, une obligation de métier ou une enquête sans donneur de quête.
 4. Consulter [la liaison avec les outils de production](references/liaisons.md) si le projet utilise Level Design Master, Fidelity Followers, NextGen Contextual Tech, GameFactory-3A ou img2threejs. Vérifier les accès, raccourcis et objectifs à partir du plan actuel. Garder ici la responsabilité du lien entre action, sens et conséquence. N’imposer aucun outil, moteur ou système supplémentaire pour une idée qui fonctionne déjà.
+
+## Du récit au prototype
+
+Choisir uniquement les outils qui aident à résoudre la difficulté rencontrée. Dans les projets reliés à GitHub, lire les ressources à la même révision que ce guide. Les commandes supposent une copie de travail locale vérifiée. Le jeu et ses conventions restent prioritaires.
+
+- **Identité et génération.** Pour une mission liée à un jeu existant, lire [Identité et histoires](references/identite.md). Repérer les sources du métier, des gestes, du ton et des lois du monde. Vérifier les indices en contexte. Pour une offre dynamique, isoler la situation qui la rend nécessaire, consommer les moyens réellement utilisés et régénérer les suites. Supprimer l’offre devenue impossible. Ne jamais remplir une liste en renommant ses éléments.
+- **Dialogue et réalisation.** Lire [Voix et mise en scène](references/regie.md). Donner à chaque voix une préoccupation audible et un geste. Prévoir ce qui arrive si une phrase est coupée, ignorée ou dite hors champ. Sur une demande de cinématique, cadrer le détail qui porte l’émotion, prévoir la reprise du contrôle et adapter les pistes au moteur réellement utilisé. Distinguer une piste exportée d’un rendu vérifié.
+- **Factions, récompenses et temps long.** Lire [Héritage](references/heritage.md). Faire agir les groupes avec leurs réserves et leurs désaccords, même en cas d’absence du joueur. Établir ce qui déclenche une succession. Pour un avantage annoncé, rejouer la prochaine mission avec et sans celui-ci. Reconstituer les faits puis vérifier ce que chaque témoin peut rapporter à la date de son récit.
+- **Énigmes, coopération et essais jouables.** Lire [Contrepoids](references/contrepoids.md). Lier une difficulté à une propriété perceptible du lieu. Donner des informations et des gestes complémentaires à chaque rôle. Jouer une erreur, une relève et un désaccord. Pour un prototype disponible, tester les commandes et la reprise avec les outils du projet ou un parcours d’interface adapté. Signaler séparément ce que l’on n’a pas pu lancer. Ne jamais attribuer l’avis d’un testeur humain à un automate.
 
 ## Choisir les contrôles utiles
 

@@ -1,8 +1,50 @@
-# Quest & StoryMakers · V3
+# Quest & StoryMakers · V4
 
 **Qu’est-ce que le joueur aura envie d’essayer ?** Une quête peut respecter le lore, avoir des dialogues soignés et rester une corvée. Ce skill pour Codex et Claude Code part de ce que le joueur peut faire, puis construit les personnages, la progression et les conséquences autour de cette expérience.
 
 [Guide principal](.agents/skills/quest-story-makers/SKILL.md) · [Corpus de 2 273 cas](.agents/skills/quest-story-makers/references/corpus.md) · [Test du joueur](.agents/skills/quest-story-makers/references/selection.md) · [Relais GitHub](distribution/quest-story-makers/SKILL.md)
+
+## La V4 en jeu · Contrepoids
+
+**Deux cabines, une seule voie libre.** La cabine orange évacue les derniers voyageurs. Le fret bleu fait contrepoids. Pour dégeler l’aiguillage à la vapeur, il faut puiser dans la cuve qui maintient le câble en équilibre. Après le sauvetage, il reste un accumulateur. Aux Serres, les premiers arbres sont en fleurs. Aux Quais, les équipes de relève attendent de remonter.
+
+### Lancer la maquette
+
+Depuis la racine du dépôt, avec Python 3.9 ou plus récent, créer un fichier neuf puis l’ouvrir dans un navigateur moderne. Tout le nécessaire à l’édition autonome tient dans ce fichier.
+
+```sh
+python .agents/skills/quest-story-makers/scripts/contrepoids.py Contrepoids.html
+```
+
+Jouer seul ou se passer les commandes à deux. Pour séparer les postes dans deux fenêtres sur la même machine, lancer `python .agents/skills/quest-story-makers/scripts/equipage.py` et ouvrir les deux liens indiqués. [Le guide de jeu](.agents/skills/quest-story-makers/references/contrepoids.md) détaille les sauvegardes, la coopération, les parcours d’essai et les limites de chaque mode.
+
+Au deuxième voyage, la décision du premier ouvre une autre manœuvre. Les carnets permettent aussi de suivre le sort de celles et ceux qui sont restés dans la vallée. À la graine 42, six histoires courtes proposent 43 parcours de décision cumulés. Deux décisions précises peuvent chacune déclencher un nouvel épisode. Dans le générateur, les offres dépendent des lieux accessibles, des relations, des ressources et des faits déjà accomplis.
+
+### Les dix ajouts
+
+| Pour le projet | Ce que permet la V4 |
+| --- | --- |
+| 1 · Identifier le jeu | [Repérer dans la bible et le code](.agents/skills/quest-story-makers/references/identite.md) les métiers, gestes et interdits. Confronter la mission au profil établi. |
+| 2 · Faire naître une suite | [Assembler des situations écrites](.agents/skills/quest-story-makers/scripts/histoires.py) à partir du monde. La [banque de démonstration](.agents/skills/quest-story-makers/assets/histoires.json) contient dix situations et cinq approches. |
+| 3 · Écrire des voix distinctes | [Réagir aux interruptions](.agents/skills/quest-story-makers/scripts/dialogues.py), aux absences et aux informations effectivement entendues. |
+| 4 · Laisser les factions agir | [Arbitrer des projets concurrents](.agents/skills/quest-story-makers/scripts/factions.py), consommer des ressources et changer de dirigeant. |
+| 5 · Faire jouer une récompense | [Débloquer un véritable geste](.agents/skills/quest-story-makers/scripts/heritage.py) et éprouver le trajet sans l’avoir obtenu. |
+| 6 · Construire une énigme dans le décor | [Tester les commandes, les erreurs et les issues](.agents/skills/quest-story-makers/scripts/mecanismes.py) à partir des règles du lieu. |
+| 7 · Coopérer avec des rôles différents | [Séparer les informations et les actions](.agents/skills/quest-story-makers/scripts/equipage.py), reprendre une place libre et résoudre un désaccord. |
+| 8 · Faire durer une décision | [Rejouer les échéances et confronter les témoignages](.agents/skills/quest-story-makers/references/heritage.md) jusqu’à cinq ans après le sauvetage. |
+| 9 · Préparer la réalisation | [Découper les scènes](.agents/skills/quest-story-makers/references/regie.md) et exporter les caméras en JSON ou en code pour Three.js, Godot, Unity et Unreal. |
+| 10 · Vérifier l’interface jouable | [Jouer les parcours dans Chromium](.agents/skills/quest-story-makers/scripts/essai_web.py) avec Playwright, tester la reprise, l’import tactile et la déconnexion. |
+
+L’édition HTML joue la descente, les dialogues sous-titrés et les carnets. Les outils de campagne et de réalisation restent utilisables séparément. Les exports de caméra demandent une intégration dans le moteur cible. Les parcours automatisés vérifient des comportements observables. Seuls des essais avec des personnes permettront de juger de l’intérêt du jeu.
+
+### Reproduire les essais
+
+```sh
+python -B -m unittest discover -s tests
+python .agents/skills/quest-story-makers/scripts/essai_web.py --duo --journal --rapport bilan.json
+```
+
+La seconde commande est facultative et demande Playwright ainsi qu’un navigateur Chromium compatible. Elle joue quatre parcours de l’édition autonome, un essai tactile et une partie à deux fenêtres. [Installer le banc ou l’adapter à un autre prototype](.agents/skills/quest-story-makers/references/contrepoids.md).
 
 ## La V3 en pratique
 
@@ -36,7 +78,7 @@ python scripts/depot.py . --contrat assets/controle.json
 python scripts/corpus.py --critiques
 ```
 
-Le lecteur de dépôt fonctionne en local. Pour un autre jeu, fournir le chemin de sa racine à la place du point et un contrat adapté à ses fichiers. Un inventaire seul ne permet pas de déclarer une campagne fonctionnelle. Les scènes sont des maquettes textuelles. Les scripts ne lancent ni moteur ni service externe.
+Le lecteur de dépôt fonctionne en local. Pour un autre jeu, fournir le chemin de sa racine à la place du point et un contrat adapté à ses fichiers. Un inventaire seul ne permet pas de déclarer une campagne fonctionnelle. Les scènes de la V3 sont des maquettes textuelles. Ces commandes ne lancent ni moteur ni service externe.
 
 ## Outils complémentaires
 

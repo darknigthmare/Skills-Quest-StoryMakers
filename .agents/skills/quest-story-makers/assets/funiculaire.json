@@ -1,0 +1,320 @@
+{
+  "titre": "Contrepoids",
+  "version": "4.0",
+  "roles": [
+    "pilote",
+    "aiguilleur",
+    "ensemble"
+  ],
+  "variables": {
+    "poste": [
+      "gare",
+      "rampe",
+      "aiguille",
+      "quai",
+      "choix",
+      "fin"
+    ],
+    "lest": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "glace": [
+      "gel",
+      "libre"
+    ],
+    "voie": [
+      "face",
+      "ecart",
+      "service"
+    ],
+    "heritage": [
+      "aucun",
+      "serres",
+      "quais"
+    ],
+    "don": [
+      "aucun",
+      "serres",
+      "quais"
+    ]
+  },
+  "depart": {
+    "poste": "gare",
+    "lest": 4,
+    "glace": "gel",
+    "voie": "face",
+    "heritage": "aucun",
+    "don": "aucun"
+  },
+  "variantes": {
+    "serres": {
+      "heritage": "serres"
+    },
+    "quais": {
+      "heritage": "quais"
+    }
+  },
+  "fins": {
+    "serres": {
+      "poste": "fin",
+      "don": "serres"
+    },
+    "quais": {
+      "poste": "fin",
+      "don": "quais"
+    }
+  },
+  "actions": {
+    "embarquer": {
+      "role": "pilote",
+      "titre": "Faire monter les passagers",
+      "geste": "dialogue",
+      "indice": "Il reste un groupe sur le quai des Hautes-Serres. Ouvrir les portes.",
+      "effet": "Nève compte les visages derrière la vitre. L’équipage est au complet.",
+      "cas": [
+        {
+          "si": {
+            "poste": "gare"
+          },
+          "poser": {
+            "poste": "rampe"
+          }
+        }
+      ]
+    },
+    "vider": {
+      "role": "aiguilleur",
+      "titre": "Vider le lest",
+      "geste": "manoeuvre",
+      "indice": "La cabine bleue retient la rame. Alléger son réservoir rapproche l’aiguille du centre.",
+      "effet": "La vanne s’ouvre. La cabine de fret remonte légèrement.",
+      "cas": [
+        {
+          "si": {
+            "poste": "rampe"
+          },
+          "ajouter": {
+            "lest": -1
+          }
+        },
+        {
+          "si": {
+            "poste": "aiguille"
+          },
+          "ajouter": {
+            "lest": -1
+          }
+        }
+      ]
+    },
+    "remplir": {
+      "role": "aiguilleur",
+      "titre": "Ajouter de l’eau",
+      "geste": "manoeuvre",
+      "indice": "Si les voyageurs tirent trop fort, le fret doit peser davantage.",
+      "effet": "Un jet d’eau frappe le fond de la cuve bleue. La tension du câble change.",
+      "cas": [
+        {
+          "si": {
+            "poste": "rampe"
+          },
+          "ajouter": {
+            "lest": 1
+          }
+        },
+        {
+          "si": {
+            "poste": "aiguille"
+          },
+          "ajouter": {
+            "lest": 1
+          }
+        }
+      ]
+    },
+    "descendre": {
+      "role": "pilote",
+      "titre": "Desserrer le frein",
+      "geste": "trajet",
+      "indice": "Quand le cadran revient au centre, la rame peut quitter la gare.",
+      "effet": "Les deux cabines se rapprochent. Le frein de voie mord le câble avant le pont.",
+      "cas": [
+        {
+          "si": {
+            "poste": "rampe",
+            "lest": 2
+          },
+          "poser": {
+            "poste": "aiguille"
+          }
+        }
+      ]
+    },
+    "vapeur": {
+      "role": "aiguilleur",
+      "titre": "Dégeler à la vapeur",
+      "geste": "manoeuvre",
+      "indice": "L’aiguillage est pris dans le givre. Une partie de l’eau du fret peut alimenter le dégivreur.",
+      "effet": "La vapeur chasse le givre. La cuve de fret s’est allégée.",
+      "cas": [
+        {
+          "si": {
+            "poste": "aiguille",
+            "glace": "gel",
+            "voie": "face"
+          },
+          "poser": {
+            "glace": "libre"
+          },
+          "ajouter": {
+            "lest": -1
+          }
+        }
+      ]
+    },
+    "chauffer": {
+      "role": "aiguilleur",
+      "titre": "Activer le relais des Serres",
+      "geste": "manoeuvre",
+      "indice": "Le relais des serres peut réchauffer l’aiguille sans toucher au lest.",
+      "effet": "Une gaine de chaleur court sous les rails. La glace se fissure.",
+      "cas": [
+        {
+          "si": {
+            "poste": "aiguille",
+            "glace": "gel",
+            "voie": "face",
+            "heritage": "serres"
+          },
+          "poser": {
+            "glace": "libre"
+          }
+        }
+      ]
+    },
+    "decaler": {
+      "role": "aiguilleur",
+      "titre": "Dévier le fret",
+      "geste": "manoeuvre",
+      "indice": "Écarter la cabine de fret de la voie des passagers.",
+      "effet": "La lame bascule. Le fret remontera par la voie intérieure.",
+      "cas": [
+        {
+          "si": {
+            "poste": "aiguille",
+            "glace": "libre",
+            "voie": "face"
+          },
+          "poser": {
+            "voie": "ecart"
+          }
+        }
+      ]
+    },
+    "service": {
+      "role": "aiguilleur",
+      "titre": "Ouvrir la voie de service",
+      "geste": "manoeuvre",
+      "indice": "Le Syndicat a remis en service la galerie qui contourne le pont.",
+      "effet": "Le tunnel de secours s’éclaire. Le fret évitera le pont.",
+      "cas": [
+        {
+          "si": {
+            "poste": "aiguille",
+            "heritage": "quais",
+            "voie": "face"
+          },
+          "poser": {
+            "voie": "service"
+          }
+        }
+      ]
+    },
+    "franchir": {
+      "role": "pilote",
+      "titre": "Reprendre la descente",
+      "geste": "trajet",
+      "indice": "Séparer les deux voies, puis refaire l’équilibre sur la pente raide.",
+      "effet": "Les deux cabines se croisent. Une silhouette court le long du quai pour vous accueillir.",
+      "cas": [
+        {
+          "si": {
+            "poste": "aiguille",
+            "lest": 3,
+            "voie": "ecart"
+          },
+          "poser": {
+            "poste": "quai"
+          }
+        },
+        {
+          "si": {
+            "poste": "aiguille",
+            "lest": 3,
+            "voie": "service"
+          },
+          "poser": {
+            "poste": "quai"
+          }
+        }
+      ]
+    },
+    "ouvrir": {
+      "role": "pilote",
+      "titre": "Ouvrir les portes",
+      "geste": "dialogue",
+      "indice": "Les voyageurs attendent de descendre.",
+      "effet": "Le dernier passager rejoint sa famille. L’accumulateur de secours reste disponible.",
+      "cas": [
+        {
+          "si": {
+            "poste": "quai"
+          },
+          "poser": {
+            "poste": "choix"
+          }
+        }
+      ]
+    },
+    "serres": {
+      "role": "ensemble",
+      "titre": "Chauffer les Serres",
+      "geste": "decision",
+      "indice": "Les plants et le relais de chaleur partageront l’accumulateur.",
+      "effet": "L’air chaud remonte dans les conduites. Les semis passeront la nuit.",
+      "cas": [
+        {
+          "si": {
+            "poste": "choix"
+          },
+          "poser": {
+            "poste": "fin",
+            "don": "serres"
+          }
+        }
+      ]
+    },
+    "quais": {
+      "role": "ensemble",
+      "titre": "Rouvrir la ligne des Quais",
+      "geste": "decision",
+      "indice": "Les équipes du port peuvent remettre la galerie de service en état.",
+      "effet": "Les lampes reviennent une à une dans la galerie des Quais.",
+      "cas": [
+        {
+          "si": {
+            "poste": "choix"
+          },
+          "poser": {
+            "poste": "fin",
+            "don": "quais"
+          }
+        }
+      ]
+    }
+  }
+}

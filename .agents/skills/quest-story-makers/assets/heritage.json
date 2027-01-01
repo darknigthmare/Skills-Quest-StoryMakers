@@ -1,0 +1,293 @@
+{
+  "recompenses": {
+    "degivrage": {
+      "gain": "Relais thermique de Nève",
+      "capacite": "Dégivrer à distance les aiguillages.",
+      "preuve": "antigivre",
+      "ouvre": "chauffer",
+      "origine": "Le retour d’eau des serres conserve assez de chaleur pour libérer une lame gelée."
+    },
+    "voie_service": {
+      "gain": "Laissez-passer d’Ivo",
+      "capacite": "Emprunter la voie de service sans traverser le pont.",
+      "preuve": "bretelle",
+      "ouvre": "contourner",
+      "origine": "Le courant de traction peut rouvrir le portail du tracé d’entretien."
+    },
+    "trace_federation": {
+      "gain": "Droit de passage des deux gares",
+      "capacite": "Faire prendre le relais à l’équipage de la station voisine.",
+      "preuve": "trace_federation",
+      "ouvre": "relayer",
+      "origine": "Le nouvel accord de circulation donne accès au changement d’équipe."
+    },
+    "trace_commune": {
+      "gain": "Halte du col",
+      "capacite": "Faire descendre les voyageurs à la nouvelle gare intermédiaire.",
+      "preuve": "trace_commune",
+      "ouvre": "halte",
+      "origine": "Les habitants ont posé une plateforme à l’emplacement de la barrière."
+    },
+    "trace_coursiers": {
+      "gain": "Sentier des porteurs",
+      "capacite": "Confier le fret à un coursier du col.",
+      "preuve": "trace_coursiers",
+      "ouvre": "porter",
+      "origine": "L’école enseigne le passage par la crête."
+    },
+    "trace_greffes": {
+      "gain": "Atelier des greffeurs",
+      "capacite": "Mettre les jeunes arbres en nourrice à la gare basse.",
+      "preuve": "trace_greffes",
+      "ouvre": "greffer",
+      "origine": "La pépinière peut désormais retenir le chargement jusqu’au dégel."
+    }
+  },
+  "temoignages": [
+    {
+      "auteur": "Nève",
+      "jour": 1,
+      "fait": "chauffage",
+      "theme": "courant",
+      "lecture": "indispensable",
+      "texte": "« Le gel avait déjà pris la première branche. Ces arbres nourrissent les deux gares. »",
+      "mode": "souvenir"
+    },
+    {
+      "auteur": "Ivo",
+      "jour": 1,
+      "fait": "chauffage",
+      "theme": "courant",
+      "lecture": "gaspillé",
+      "texte": "« J’avais déjà ouvert les portes. On a sacrifié le prochain départ pour entretenir des rosiers. »",
+      "mode": "tribune"
+    },
+    {
+      "auteur": "Nève",
+      "jour": 1,
+      "fait": "ligne",
+      "theme": "courant",
+      "lecture": "gaspillé",
+      "texte": "« Les passagers étaient en bas. La cabine est remontée à vide pendant que le gel mordait les branches. »",
+      "mode": "tribune"
+    },
+    {
+      "auteur": "Ivo",
+      "jour": 1,
+      "fait": "ligne",
+      "theme": "courant",
+      "lecture": "indispensable",
+      "texte": "« La première montée était vide, oui. À la descente, les familles qui avaient aidé là-haut ont pu rentrer. »",
+      "mode": "souvenir"
+    },
+    {
+      "auteur": "Nève",
+      "jour": 1,
+      "fait": "panne",
+      "theme": "courant",
+      "lecture": "réparable",
+      "texte": "« Le froid a eu le dernier mot. Si on avait décidé avant la nuit, on l’aurait encore. »",
+      "mode": "hypothèse"
+    },
+    {
+      "auteur": "Ivo",
+      "jour": 1,
+      "fait": "panne",
+      "theme": "courant",
+      "lecture": "irrécupérable",
+      "texte": "« Regarde le givre dans le boîtier. Il était déjà trop tard avant la nuit. »",
+      "mode": "hypothèse"
+    },
+    {
+      "auteur": "Lise",
+      "jour": 1825,
+      "fait": "sauves",
+      "theme": "registre",
+      "lecture": "signé",
+      "texte": "« Sur la feuille, une trace de pouce relie les deux signatures. Je montre ça aux enfants quand les anciens se disputent. »",
+      "mode": "archive"
+    },
+    {
+      "auteur": "Lise",
+      "jour": 1825,
+      "fait": "trace_commune",
+      "theme": "gare",
+      "lecture": "quartier",
+      "texte": "« Sous la peinture du banc, on distingue encore le tarif du péage. »",
+      "mode": "souvenir"
+    },
+    {
+      "auteur": "Lise",
+      "jour": 1825,
+      "fait": "trace_coursiers",
+      "theme": "sentier",
+      "lecture": "traversée",
+      "texte": "« Les anciens disent qu’un enfant a ouvert le chemin. Chacun a sa version du premier hiver. »",
+      "mode": "légende"
+    },
+    {
+      "auteur": "Lise",
+      "jour": 1825,
+      "fait": "trace_greffes",
+      "theme": "verger",
+      "lecture": "origine",
+      "texte": "« On appelle ces fruits les clandestins. Ma grand-mère cherche encore des noyaux dans la sellerie. »",
+      "mode": "légende"
+    }
+  ],
+  "suite": {
+    "depart": "garage",
+    "faits": [
+      "degivrage",
+      "voie_service",
+      "trace_federation",
+      "trace_commune",
+      "trace_coursiers",
+      "trace_greffes",
+      "libre",
+      "pont",
+      "service",
+      "retard"
+    ],
+    "scenes": {
+      "garage": {
+        "texte": "Une seconde gelée bloque l’aiguille. Sous la bâche, des plants à racines nues et leurs deux jardiniers attendent le départ.",
+        "actions": [
+          {
+            "id": "marcher",
+            "texte": "Rejoindre le poste à pied et libérer la lame avec le levier.",
+            "vers": "traversee",
+            "ajoute": [
+              "libre",
+              "retard"
+            ]
+          },
+          {
+            "id": "chauffer",
+            "texte": "Ouvrir le relais d’eau tiède depuis la cabine.",
+            "si": [
+              "degivrage"
+            ],
+            "vers": "traversee",
+            "ajoute": [
+              "libre"
+            ]
+          },
+          {
+            "id": "contourner",
+            "texte": "Engager la cabine sur la bretelle d’entretien.",
+            "si": [
+              "voie_service"
+            ],
+            "vers": "remise",
+            "ajoute": [
+              "service"
+            ]
+          },
+          {
+            "id": "relayer",
+            "texte": "Transmettre la course au second équipage.",
+            "si": [
+              "trace_federation"
+            ],
+            "vers": "relais"
+          },
+          {
+            "id": "halte",
+            "texte": "Conduire les jardiniers et leur chargement à la nouvelle gare.",
+            "si": [
+              "trace_commune"
+            ],
+            "vers": "escale"
+          },
+          {
+            "id": "porter",
+            "texte": "Laisser les porteurs guider les jardiniers à pied.",
+            "si": [
+              "trace_coursiers"
+            ],
+            "vers": "sentier"
+          },
+          {
+            "id": "greffer",
+            "texte": "Reporter la montée et préserver les plants dans le jardin de la gare basse.",
+            "si": [
+              "trace_greffes"
+            ],
+            "vers": "verger"
+          }
+        ]
+      },
+      "traversee": {
+        "texte": "Le tablier se découvre au sortir de la brume.",
+        "actions": [
+          {
+            "id": "franchir",
+            "texte": "Passer le pont à vitesse réduite.",
+            "si": [
+              "libre"
+            ],
+            "vers": "remise",
+            "ajoute": [
+              "pont"
+            ]
+          }
+        ]
+      },
+      "remise": {
+        "texte": "Les jardiniers déchargent les plants à destination.",
+        "fin": true
+      },
+      "relais": {
+        "texte": "La relève du col assure la dernière montée.",
+        "fin": true
+      },
+      "escale": {
+        "texte": "Les jardins du quartier libre reçoivent leurs premiers plants.",
+        "fin": true
+      },
+      "sentier": {
+        "texte": "Le convoi poursuit son chemin entre les mélèzes.",
+        "fin": true
+      },
+      "verger": {
+        "texte": "Les plants attendront le printemps près de l’école.",
+        "fin": true
+      }
+    },
+    "regles": [
+      {
+        "scene": "remise",
+        "sauf": [
+          "service"
+        ],
+        "exige": [
+          "pont"
+        ],
+        "message": "Il faut une voie réellement franchie."
+      },
+      {
+        "si": [
+          "service"
+        ],
+        "exige": [
+          "voie_service"
+        ],
+        "interdit": [
+          "pont"
+        ],
+        "message": "Le panneau de service ne doit pas compter comme un passage du pont."
+      },
+      {
+        "scene": "traversee",
+        "sauf": [
+          "retard"
+        ],
+        "exige": [
+          "degivrage"
+        ],
+        "message": "Une arrivée immédiate exige le relais."
+      }
+    ]
+  }
+}
