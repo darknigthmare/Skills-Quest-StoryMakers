@@ -1,0 +1,1726 @@
+{
+  "version": 1,
+  "genres": [
+    {
+      "id": "traque",
+      "nom": "Chasse et pistage",
+      "question": "Quels indices permettent de devancer la cible, et comment peut-elle tromper le poursuivant ?"
+    },
+    {
+      "id": "sf",
+      "nom": "Science-fiction",
+      "question": "Quelle capacité modifie la décision et quelle règle du monde en limite l’usage ?"
+    },
+    {
+      "id": "asymetrie",
+      "nom": "JcJ asymétrique",
+      "question": "À quelle information chaque camp a-t-il accès et comment l’autre peut-il en fausser la lecture ?"
+    },
+    {
+      "id": "infiltration",
+      "nom": "Infiltration et diversion",
+      "question": "Quel risque le joueur prend-il en utilisant l’environnement pour gagner du temps ?"
+    },
+    {
+      "id": "horreur",
+      "nom": "Horreur et vulnérabilité",
+      "question": "Que consent-on à perdre pour savoir d’où vient le danger ?"
+    },
+    {
+      "id": "escouade",
+      "nom": "Escouade et commandement",
+      "question": "Quelle action restera impossible si une personne quitte le groupe ?"
+    },
+    {
+      "id": "survie",
+      "nom": "Survie et attrition",
+      "question": "Quel bénéfice immédiat fragilise la prochaine sortie ?"
+    },
+    {
+      "id": "defense",
+      "nom": "Défense et vagues",
+      "question": "Que décide-t-on de laisser exposé et à quel moment peut-on changer de plan ?"
+    },
+    {
+      "id": "extraction",
+      "nom": "Extraction et retour",
+      "question": "Quand est-il raisonnable de renoncer à une partie du butin pour rentrer ?"
+    },
+    {
+      "id": "raid",
+      "nom": "Raid et coordination de groupes",
+      "question": "Comment apprendre les rôles avant de devoir les combiner sous pression ?"
+    },
+    {
+      "id": "evenement",
+      "nom": "Événement communautaire",
+      "question": "À quoi voit-on sa propre contribution et que peut encore faire un retardataire ?"
+    },
+    {
+      "id": "conquete",
+      "nom": "Conquête et contrôle territorial",
+      "question": "Que permet ce secteur à celui qui le tient, et qui peut le reprendre ?"
+    },
+    {
+      "id": "logistique",
+      "nom": "Livraison et ravitaillement",
+      "question": "Quel choix de trajet, de charge ou de destinataire change la suite ?"
+    },
+    {
+      "id": "simulation",
+      "nom": "Simulation et métiers",
+      "question": "Quel jugement professionnel le joueur doit-il exercer avec ses propres outils ?"
+    },
+    {
+      "id": "exploration",
+      "nom": "Exploration et découverte",
+      "question": "Comment une découverte transforme-t-elle la lecture d’un espace déjà visité ?"
+    },
+    {
+      "id": "cooperation",
+      "nom": "Coopération et partage de rôles",
+      "question": "Quand faut-il échanger l’information, le contrôle ou un objet entre partenaires ?"
+    },
+    {
+      "id": "enquete",
+      "nom": "Enquête et preuve",
+      "question": "Quel indice peut faire abandonner une hypothèse plausible ?"
+    },
+    {
+      "id": "social",
+      "nom": "Négociation, liens et déduction sociale",
+      "question": "Qui peut changer d’avis, sur quelle preuve et à quel coût ?"
+    },
+    {
+      "id": "gestion",
+      "nom": "Gestion et construction",
+      "question": "Comment une décision d’aménagement devient-elle visible dans la vie du groupe ?"
+    },
+    {
+      "id": "pilotage",
+      "nom": "Pilotage, course et conduite",
+      "question": "Quelle décision précède une manœuvre qu’on ne pourra plus reprendre ?"
+    },
+    {
+      "id": "enigme",
+      "nom": "Énigme et manipulation",
+      "question": "Quel phénomène compréhensible permet de résoudre le problème autrement ?"
+    },
+    {
+      "id": "rejeu",
+      "nom": "Procédural et rejouabilité",
+      "question": "Quelle règle change la meilleure stratégie au prochain essai ?"
+    },
+    {
+      "id": "combat",
+      "nom": "Duel et maîtrise du combat",
+      "question": "Quel geste découvert en sécurité est réutilisé sous pression ?"
+    },
+    {
+      "id": "performance",
+      "nom": "Rythme, sport et performance",
+      "question": "Que permet de ressentir l’amélioration du geste au-delà du score ?"
+    },
+    {
+      "id": "progression",
+      "nom": "Progression et apprentissage",
+      "question": "Quel nouvel usage d’un acquis ouvre un chemin ou une relation ?"
+    },
+    {
+      "id": "cartes",
+      "nom": "Cartes et composition de jeu",
+      "question": "Comment le prochain choix de parcours modifie-t-il la valeur d’une carte ?"
+    },
+    {
+      "id": "creation",
+      "nom": "Création et défis partagés",
+      "question": "Comment une personne peut-elle prouver que son défi est réalisable et intéressant ?"
+    }
+  ],
+  "cas": [
+    {
+      "id": "R001",
+      "jeu": "Predator: Hunting Grounds",
+      "situation": "La piste au-dessus de l’équipe",
+      "genres": [
+        "traque",
+        "sf",
+        "asymetrie"
+      ],
+      "modes": [
+        "JcJ asymétrique"
+      ],
+      "roles": [
+        "chasseur",
+        "éclaireur"
+      ],
+      "verbes": [
+        "traquer",
+        "surplomber"
+      ],
+      "observation": "Le chasseur se déplace au sol et dispose aussi de parcours dans les arbres au-dessus de l’équipe.",
+      "principe": "Un relief partagé donne des lectures différentes de la même poursuite.",
+      "transposition": "Dans une mine suspendue, la vigie passe sous les nacelles. Les convoyeurs repèrent sa charge au balancement des câbles et peuvent changer de ligne.",
+      "risque": "Une voie haute sans indice rend le danger arbitraire.",
+      "essai": "Retirer les marqueurs et faire annoncer au convoi la prochaine traversée probable.",
+      "sources": [
+        {
+          "titre": "PlayStation Blog · Présentation du déplacement à la Gamescom 2019",
+          "url": "https://blog.playstation.com/?p=214860"
+        }
+      ]
+    },
+    {
+      "id": "R002",
+      "jeu": "Predator: Hunting Grounds",
+      "situation": "Quitter le terrain ou inverser la chasse",
+      "genres": [
+        "asymetrie",
+        "extraction",
+        "traque"
+      ],
+      "modes": [
+        "JcJ asymétrique"
+      ],
+      "roles": [
+        "équipe au sol",
+        "chasseur"
+      ],
+      "verbes": [
+        "extraire",
+        "traquer",
+        "renoncer"
+      ],
+      "observation": "L’équipe accomplit des objectifs face à l’IA et peut s’échapper, ou prendre le risque de poursuivre son adversaire.",
+      "principe": "Le camp menacé a une raison de ne pas accepter tous les combats.",
+      "transposition": "Des sauveteurs peuvent regagner le port avec les rescapés ou poursuivre le voilier qui déplace les bouées. Chacun à bord pèse sur la manœuvre.",
+      "risque": "Si la poursuite paie toujours davantage, le sauvetage devient un prétexte.",
+      "essai": "Comparer une équipe presque pleine et une équipe encore mobile face au même voilier.",
+      "sources": [
+        {
+          "titre": "PlayStation Blog · Conseils pour le week-end d’essai de mars 2020",
+          "url": "https://blog.playstation.com/2020/03/26/predator-hunting-grounds-trial-weekend-tips/"
+        }
+      ]
+    },
+    {
+      "id": "R003",
+      "jeu": "Predator: Hunting Grounds",
+      "situation": "Le camouflage se lit en creux",
+      "genres": [
+        "infiltration",
+        "traque",
+        "asymetrie",
+        "sf"
+      ],
+      "modes": [
+        "JcJ asymétrique"
+      ],
+      "roles": [
+        "pisteur",
+        "équipe au sol"
+      ],
+      "verbes": [
+        "masquer",
+        "observer"
+      ],
+      "observation": "La boue dissimule la signature thermique des membres de l’équipe et réduit la fiabilité du repérage adverse.",
+      "principe": "Une information puissante gagne à pouvoir être démentie par un geste de terrain.",
+      "transposition": "Sur une dune sonore, les marcheurs suivent le grondement des chariots pour couvrir leurs pas. Le pisteur peut guetter les envols d’oiseaux.",
+      "risque": "Un contre qui efface absolument toute trace abolit le pistage.",
+      "essai": "Couper le son et vérifier que chaque camp conserve au moins un indice interprétable.",
+      "sources": [
+        {
+          "titre": "PlayStation Blog · Conseils pour le week-end d’essai de mars 2020",
+          "url": "https://blog.playstation.com/2020/03/26/predator-hunting-grounds-trial-weekend-tips/"
+        }
+      ]
+    },
+    {
+      "id": "R004",
+      "jeu": "Aliens vs. Predator",
+      "situation": "Une colonie lue par trois campagnes",
+      "genres": [
+        "sf",
+        "traque",
+        "horreur"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "éclaireur",
+        "chasseur",
+        "soldat"
+      ],
+      "verbes": [
+        "surplomber",
+        "éclairer",
+        "approcher"
+      ],
+      "observation": "Les trois campagnes distinguent notamment le besoin d’éclairage du soldat et l’approche du chasseur par les hauteurs.",
+      "principe": "Changer de point de vue doit modifier les questions que pose un même environnement.",
+      "transposition": "Dans un port à sec, le gardien cherche le faisceau qui a cessé de tourner. La plongeuse profite de son angle mort. La colonie de crabes cherche l’humidité sous le quai.",
+      "risque": "Trois récits peuvent se réduire au même parcours avec trois armes.",
+      "essai": "Cacher les dialogues et comparer les premiers détours choisis pour chaque rôle.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · Aliens vs. Predator",
+          "url": "https://store.steampowered.com/app/10680/Aliens_vs_Predator/"
+        }
+      ]
+    },
+    {
+      "id": "R005",
+      "jeu": "Alien: Isolation",
+      "situation": "Quand le détecteur occupe les mains",
+      "genres": [
+        "sf",
+        "horreur",
+        "infiltration"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "survivant"
+      ],
+      "verbes": [
+        "sonder",
+        "anticiper"
+      ],
+      "observation": "Consulter le détecteur de mouvement empêche de tenir son arme prête au même instant.",
+      "principe": "Le prix de l’information peut se jouer dans la posture du personnage.",
+      "transposition": "Suspendu à une façade, lâcher le frein de la nacelle pour placer les deux mains sur la vitre et sentir les vibrations de la pièce voisine.",
+      "risque": "Une animation longue et imposée décourage toute consultation.",
+      "essai": "Permettre d’interrompre l’écoute et observer à quelle distance du danger les joueurs osent la reprendre.",
+      "sources": [
+        {
+          "titre": "Xbox Wire · Les accessoires d’Alien: Isolation, détecteur de mouvement",
+          "url": "https://news.xbox.com/en-us/2014/09/24/games-8-awesome-retro-gadgets-in-alien-isolation/"
+        }
+      ]
+    },
+    {
+      "id": "R006",
+      "jeu": "Alien: Isolation",
+      "situation": "Un raccourci qui s’entend",
+      "genres": [
+        "survie",
+        "horreur",
+        "infiltration",
+        "sf"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "survivant"
+      ],
+      "verbes": [
+        "courir",
+        "écouter",
+        "contourner"
+      ],
+      "observation": "Courir accélère le déplacement tout en produisant un bruit qui attire la créature.",
+      "principe": "La vitesse est une décision quand le monde répond au bruit.",
+      "transposition": "Dans une bibliothèque de céramique, glisser sur les rampes fait chanter le bâtiment. Les guetteurs se tournent vers la dernière rampe touchée.",
+      "risque": "Un adversaire qui connaît toujours la position exacte invalide la diversion.",
+      "essai": "Changer de direction hors de vue après un bruit et vérifier où le guetteur se rend.",
+      "sources": [
+        {
+          "titre": "PlayStation Blog · Entretien sur la conception de la peur",
+          "url": "https://blog.playstation.com/?p=127046"
+        }
+      ]
+    },
+    {
+      "id": "R007",
+      "jeu": "Aliens: Dark Descent",
+      "situation": "La retraite prépare une autre sortie",
+      "genres": [
+        "escouade",
+        "sf",
+        "survie"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "commandant"
+      ],
+      "verbes": [
+        "ordonner",
+        "replier",
+        "préserver"
+      ],
+      "observation": "Le commandement compose avec l’état physique et mental des soldats entre les missions et avec la possibilité de les perdre définitivement.",
+      "principe": "Une retraite devient intéressante quand le groupe sauvé conserve un savoir utile.",
+      "transposition": "Sur une expédition glaciaire, la seule personne qui reconnaît les plaques creuses perd ses repères. Rentrer lui laisse le temps de transmettre sa méthode avant la prochaine sortie.",
+      "risque": "Un spécialiste indispensable peut rendre la campagne insoluble.",
+      "essai": "Retirer cette personne et confirmer qu’une traversée plus lente reste possible.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · Aliens: Dark Descent",
+          "url": "https://store.steampowered.com/app/1150440/Aliens_Dark_Descent/"
+        }
+      ]
+    },
+    {
+      "id": "R008",
+      "jeu": "Aliens: Dark Descent",
+      "situation": "Laisser une route à l’escouade suivante",
+      "genres": [
+        "sf",
+        "exploration",
+        "escouade"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "commandant",
+        "éclaireur"
+      ],
+      "verbes": [
+        "sécuriser",
+        "baliser",
+        "revenir"
+      ],
+      "observation": "Les raccourcis, les zones sûres et les détecteurs de mouvement participent à la progression dans un monde persistant.",
+      "principe": "La valeur d’un détour se mesure aussi lors du retour.",
+      "transposition": "Sur une station à bascule, verrouiller une passerelle pour le retour des blessés prive l’équipe actuelle de sa descente rapide.",
+      "risque": "Un raccourci qui n’est plus visible au retour n’exprime aucun choix.",
+      "essai": "Revenir après rechargement et regarder si une autre équipe peut comprendre l’état du pont.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · Aliens: Dark Descent",
+          "url": "https://store.steampowered.com/app/1150440/Aliens_Dark_Descent/"
+        }
+      ]
+    },
+    {
+      "id": "R009",
+      "jeu": "Aliens: Fireteam Elite",
+      "situation": "Réapprovisionner les tourelles",
+      "genres": [
+        "sf",
+        "defense",
+        "cooperation"
+      ],
+      "modes": [
+        "coopération"
+      ],
+      "roles": [
+        "défenseur",
+        "ravitailleur"
+      ],
+      "verbes": [
+        "ravitailler",
+        "défendre",
+        "réserver"
+      ],
+      "observation": "Dans Restock Turrets, les tourelles sont déjà installées. Les munitions limitées servent à tenir face à des vagues venues de plusieurs directions.",
+      "principe": "Une réserve commune donne du sens au choix de la prochaine ligne à maintenir.",
+      "transposition": "Pendant une nuit de gel, déplacer le seul brasero mobile entre deux écluses. L’eau commence à prendre sur celle qu’on quitte et la glace y tient parfois lieu de barrage.",
+      "risque": "Une suite fixe de remplissages finit par remplacer la décision.",
+      "essai": "Faire arriver la pression d’un autre côté et vérifier que la meilleure première destination change.",
+      "sources": [
+        {
+          "titre": "Cold Iron Studios · Présentation de la saison 4 et du mode Restock Turrets",
+          "url": "https://www.aliensfireteamelite.com/en/community/afe-season-4-deep-dive/"
+        }
+      ]
+    },
+    {
+      "id": "R010",
+      "jeu": "Monster Hunter: World",
+      "situation": "Des traces à la trajectoire",
+      "genres": [
+        "traque",
+        "exploration",
+        "progression"
+      ],
+      "modes": [
+        "solo",
+        "coopération"
+      ],
+      "roles": [
+        "pisteur"
+      ],
+      "verbes": [
+        "pister",
+        "observer",
+        "anticiper"
+      ],
+      "observation": "Dans la présentation d’Iceborne, les navicioles guident le chasseur vers les traces. Leur examen permet de retrouver la créature.",
+      "principe": "Une découverte de terrain peut réduire l’espace de recherche et modifier le cap.",
+      "transposition": "Deux bancs de poissons remontent le même fleuve. La profondeur des morsures sur les racines révèle celui qui s’approche du barrage. On peut l’attendre à la passe.",
+      "risque": "Des traces qui alimentent seulement une jauge se transforment en collecte.",
+      "essai": "Autoriser l’interception dès que le joueur a compris le trajet, même avec un indice sauté.",
+      "sources": [
+        {
+          "url": "https://blog.playstation.com/?p=212756",
+          "titre": "PlayStation Blog · Présentation de la bêta Iceborne sur PS4"
+        }
+      ]
+    },
+    {
+      "id": "R011",
+      "jeu": "theHunter: Call of the Wild",
+      "situation": "Le flair du chien de sang",
+      "genres": [
+        "traque",
+        "simulation"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "pisteur",
+        "maître-chien"
+      ],
+      "verbes": [
+        "pister",
+        "accompagner"
+      ],
+      "observation": "Le chien de sang retrouve l’odeur laissée par un animal blessé et peut suivre sa piste dans les broussailles.",
+      "principe": "Un compagnon est utile s’il rend perceptible un phénomène inaccessible au joueur.",
+      "transposition": "Sur un lac de brume, un oiseau apprivoisé remonte les courants tièdes du bateau disparu. Ses changements d’altitude guident la barre sans tracer de ligne.",
+      "risque": "Suivre un compagnon infaillible laisse peu de place à l’initiative.",
+      "essai": "Prendre de l’avance sur l’oiseau et vérifier que la découverte est reconnue.",
+      "sources": [
+        {
+          "titre": "Expansive Worlds · Présentation de l’extension Bloodhound",
+          "url": "https://callofthewild.thehunter.com/en/dlc/bloodhound"
+        }
+      ]
+    },
+    {
+      "id": "R012",
+      "jeu": "theHunter: Call of the Wild",
+      "situation": "Attendre la descente du vol",
+      "genres": [
+        "traque",
+        "simulation"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "observateur"
+      ],
+      "verbes": [
+        "observer",
+        "attendre",
+        "renoncer"
+      ],
+      "observation": "Le billet consacré aux oies décrit le repérage du vol puis l’attente de son approche. Une intervention prématurée peut disperser le groupe.",
+      "principe": "Un bon moment d’attente contient des signes qui permettent de réviser sa décision.",
+      "transposition": "Dans un jardin suspendu, des pétales changent d’inclinaison juste avant que les pollinisateurs se posent. Choisir la branche à abaisser vers les fleurs malades.",
+      "risque": "Une fenêtre muette oblige à recommencer sans apprendre.",
+      "essai": "Ouvrir trop tôt et vérifier qu’un autre essaim est lisible depuis le même poste.",
+      "sources": [
+        {
+          "titre": "Expansive Worlds · Archives Steam, observation des oies à Hirschfelden",
+          "url": "https://store.steampowered.com/news/posts/?appids=518790&enddate=1533910678"
+        }
+      ]
+    },
+    {
+      "id": "R013",
+      "jeu": "Dead by Daylight",
+      "situation": "La réparation entendue par le poursuivant",
+      "genres": [
+        "asymetrie",
+        "horreur",
+        "cooperation"
+      ],
+      "modes": [
+        "JcJ asymétrique"
+      ],
+      "roles": [
+        "survivant",
+        "poursuivant"
+      ],
+      "verbes": [
+        "réparer",
+        "écouter",
+        "patrouiller"
+      ],
+      "observation": "Les survivants remettent les générateurs en service pour ouvrir les sorties. Certaines erreurs signalent leur activité au chasseur.",
+      "principe": "Un geste de progression peut devenir un renseignement pour l’autre rôle.",
+      "transposition": "Dans une imprimerie occupée, chaque page sauvée fait vibrer une conduite visible depuis la cour. Une autre équipe peut mettre en marche une presse vide.",
+      "risque": "Un signal trop précis transforme toute erreur en condamnation.",
+      "essai": "Faire commettre une erreur à un débutant et confirmer qu’il reste un choix de fuite ou de couverture.",
+      "sources": [
+        {
+          "titre": "Behaviour Interactive · Objectifs des rôles et déroulement d’une partie",
+          "url": "https://support.deadbydaylight.com/hc/en-us/articles/46161331480468-9-4-2-Patch-Notes"
+        }
+      ]
+    },
+    {
+      "id": "R014",
+      "jeu": "Hunt: Showdown",
+      "situation": "La prime révèle son porteur",
+      "genres": [
+        "extraction",
+        "traque",
+        "horreur"
+      ],
+      "modes": [
+        "JcJ et environnement"
+      ],
+      "roles": [
+        "porteur",
+        "poursuivant"
+      ],
+      "verbes": [
+        "traquer",
+        "extraire",
+        "intercepter"
+      ],
+      "observation": "Dans le manuel de la chasse à la prime, le porteur est localisable par d’autres chasseurs et doit sortir de la carte pour convertir la prise en gain.",
+      "principe": "La récompense modifie le rôle de celui qui l’obtient avant même le retour.",
+      "transposition": "La montgolfière chargée d’ambre perd de l’altitude et devient visible entre les toits. L’équipage peut livrer une partie de la cargaison sur un relais plus proche.",
+      "risque": "Une seule sortie sûre favorise l’attente au même endroit.",
+      "essai": "Comparer le retour à vide, en charge et après délestage.",
+      "sources": [
+        {
+          "titre": "Crytek · Manuel de Hunt: Showdown, chasse à la prime et extraction, p. 6 à 8",
+          "url": "https://www.huntshowdown.com/manual"
+        }
+      ]
+    },
+    {
+      "id": "R015",
+      "jeu": "Hunt: Showdown",
+      "situation": "Partir avant le deuxième contrat",
+      "genres": [
+        "extraction",
+        "survie"
+      ],
+      "modes": [
+        "JcJ et environnement"
+      ],
+      "roles": [
+        "équipe de chasse"
+      ],
+      "verbes": [
+        "renoncer",
+        "extraire",
+        "poursuivre"
+      ],
+      "observation": "Le manuel autorise le départ même sans prime et présente l’option d’aller chercher une seconde cible après une première prise.",
+      "principe": "Repartir tôt doit constituer une décision que l’on peut défendre après coup.",
+      "transposition": "Des archivistes remontent d’une ville engloutie. Un plan de l’autre rive est déjà sauvé, mais descendre encore pourrait révéler les noms des habitants avant la crue.",
+      "risque": "Une sortie vide aussi lucrative qu’une sortie risquée supprimerait la tension.",
+      "essai": "Vérifier que le groupe peut expliquer ce qu’il protège en remontant tôt.",
+      "sources": [
+        {
+          "titre": "Crytek · Manuel de Hunt: Showdown, chasse à la prime et extraction, p. 6 à 8",
+          "url": "https://www.huntshowdown.com/manual"
+        }
+      ]
+    },
+    {
+      "id": "R016",
+      "jeu": "Guild Wars 2",
+      "situation": "Le prélude du Gardien de la Vallée",
+      "genres": [
+        "raid",
+        "progression",
+        "cooperation"
+      ],
+      "modes": [
+        "MMO",
+        "coopération"
+      ],
+      "roles": [
+        "chef de groupe",
+        "défenseur",
+        "spécialiste"
+      ],
+      "verbes": [
+        "apprendre",
+        "répartir",
+        "positionner"
+      ],
+      "observation": "Les gardiens colorés du prélude présentent des comportements distincts. Le combat principal demande ensuite de se placer dans une arène dont des secteurs deviennent dangereux.",
+      "principe": "Enseigner chaque contrainte séparément donne un vocabulaire commun au groupe.",
+      "transposition": "Sur un orgue géant, une équipe apprend à calmer un soufflet et une autre à dévier la vapeur. Lors du concert, le sol se soulève entre elles et impose une relève.",
+      "risque": "Un code de couleur seul exclut une partie du public.",
+      "essai": "Remplacer les couleurs par des formes et échanger les responsables après le prélude.",
+      "sources": [
+        {
+          "titre": "Hardstuck · Guide communautaire du Gardien de la Vallée",
+          "url": "https://hardstuck.gg/gw2/guides/w1-spirit-vale/vale-guardian/"
+        },
+        {
+          "titre": "Snow Crows · Guide communautaire du Gardien de la Vallée",
+          "url": "https://snowcrows.com/guides/raids/bosses/vale-guardian"
+        }
+      ]
+    },
+    {
+      "id": "R017",
+      "jeu": "Final Fantasy XIV",
+      "situation": "The Copied Factory en alliance",
+      "genres": [
+        "raid",
+        "escouade",
+        "cooperation"
+      ],
+      "modes": [
+        "MMO",
+        "coopération"
+      ],
+      "roles": [
+        "défenseur",
+        "soigneur",
+        "attaquant"
+      ],
+      "verbes": [
+        "répartir",
+        "coordonner",
+        "protéger"
+      ],
+      "observation": "La configuration normale indiquée par le jeu répartit les vingt-quatre participants en trois groupes, chacun doté de son propre équilibre de rôles.",
+      "principe": "Former des unités capables d’agir localement avant de réunir leurs résultats.",
+      "transposition": "Chaque équipage conduit une ville flottante jusqu’au même détroit. Les pilotes maintiennent l’écart, les mécaniciens règlent la poussée et les vigies annoncent les vagues qui arrivent de côté.",
+      "risque": "Une équipe en avance peut rester spectatrice de la fin des autres.",
+      "essai": "Permettre au premier équipage arrivé de tendre un câble puis essayer sans cette aide.",
+      "sources": [
+        {
+          "titre": "Square Enix · Base de données Éorzéa, The Copied Factory",
+          "url": "https://na.finalfantasyxiv.com/lodestone/playguide/db/duty/ed86e5291b2"
+        }
+      ]
+    },
+    {
+      "id": "R018",
+      "jeu": "Guild Wars 2",
+      "situation": "Reprendre ce que l’événement a laissé tomber",
+      "genres": [
+        "evenement",
+        "conquete",
+        "defense"
+      ],
+      "modes": [
+        "MMO",
+        "coopération"
+      ],
+      "roles": [
+        "habitants",
+        "renforts"
+      ],
+      "verbes": [
+        "défendre",
+        "reconquérir",
+        "revenir"
+      ],
+      "observation": "Certains événements changent le lieu selon leur issue. Les personnages peuvent se regrouper après un échec ou profiter d’une victoire pour poursuivre leur action.",
+      "principe": "Faire d’une défaite un départ lisible pour la personne suivante.",
+      "transposition": "Si le pont ambulant a quitté la ville sans escorte, les voyageurs se regroupent sur les barges. Une personne arrivée tard peut organiser la traversée de nuit.",
+      "risque": "Réinitialiser la scène en cours de trajet annule la participation.",
+      "essai": "Entrer dans l’événement avant le départ, au milieu de la traversée, puis après l’arrivée.",
+      "sources": [
+        {
+          "url": "https://www.guildwars2.com/en-gb/the-game/dynamic-events/",
+          "titre": "ArenaNet · Guide des événements dynamiques"
+        }
+      ]
+    },
+    {
+      "id": "R019",
+      "jeu": "No Man’s Sky",
+      "situation": "Visions et recherche communautaire",
+      "genres": [
+        "evenement",
+        "sf",
+        "exploration"
+      ],
+      "modes": [
+        "coopération",
+        "asynchrone"
+      ],
+      "roles": [
+        "explorateur",
+        "communauté"
+      ],
+      "verbes": [
+        "partager",
+        "contribuer",
+        "découvrir"
+      ],
+      "observation": "La mise à jour Visions a présenté une recherche dont la progression est partagée et les déblocages communs.",
+      "principe": "Relier le résultat collectif à un effet personnel visible dès la première contribution.",
+      "transposition": "Chaque pilote oriente son observatoire pendant l’éclipse. Le choix du relief détermine la portion révélée sur la carte céleste publique. Chez soi, le projecteur matérialise déjà la trajectoire observée.",
+      "risque": "Un total global rend la première heure insignifiante pour une petite équipe.",
+      "essai": "Simuler une faible participation, puis l’arrivée après la fin de la campagne.",
+      "sources": [
+        {
+          "titre": "Hello Games · Visions, recherche communautaire",
+          "url": "https://www.nomanssky.com/visions-update/"
+        }
+      ]
+    },
+    {
+      "id": "R020",
+      "jeu": "No Man’s Sky",
+      "situation": "Des itinéraires vers un rendez-vous",
+      "genres": [
+        "evenement",
+        "exploration",
+        "sf"
+      ],
+      "modes": [
+        "solo",
+        "coopération"
+      ],
+      "roles": [
+        "explorateur"
+      ],
+      "verbes": [
+        "naviguer",
+        "rejoindre",
+        "préparer"
+      ],
+      "observation": "Dans les expéditions décrites par la mise à jour 3.3, plusieurs jalons conduisent les participants à des points de rendez-vous précis.",
+      "principe": "Partager une destination peut laisser des itinéraires individuels.",
+      "transposition": "Une fête migrante se réunit sur une dune mouvante. Les marins prédisent sa position par le vent, les caravanes par le relief et chacun rapporte sa découverte.",
+      "risque": "Plusieurs chemins tracés sur la même ligne donnent un faux choix.",
+      "essai": "Faire arriver deux groupes par des reliefs différents et comparer ce qu’ils ont appris.",
+      "sources": [
+        {
+          "titre": "Hello Games · Expeditions, notes de version 3.3",
+          "url": "https://www.nomanssky.com/expeditions-update/"
+        }
+      ]
+    },
+    {
+      "id": "R021",
+      "jeu": "Helldivers 2",
+      "situation": "Des opérations qui changent le front",
+      "genres": [
+        "evenement",
+        "conquete",
+        "sf",
+        "cooperation"
+      ],
+      "modes": [
+        "coopération"
+      ],
+      "roles": [
+        "escouade",
+        "communauté"
+      ],
+      "verbes": [
+        "défendre",
+        "libérer",
+        "choisir"
+      ],
+      "observation": "Des missions locales de défense et de libération s’inscrivent dans une guerre galactique évolutive.",
+      "principe": "Faire correspondre un choix d’opération à un lieu que l’on peut suivre ensuite.",
+      "transposition": "À chaque excursion polaire, l’équipe choisit de maintenir un phare ou de rouvrir le canal. Au départ suivant, le trafic des bateaux rend l’état des deux voies visible.",
+      "risque": "Une progression globale qui contredit l’état local brouille la contribution de l’équipe.",
+      "essai": "Après une victoire locale suivie d’une défaite générale, vérifier que les deux résultats peuvent se lire.",
+      "sources": [
+        {
+          "titre": "PlayStation Blog · Présentation de la guerre galactique",
+          "url": "https://blog.playstation.com/?p=388363"
+        }
+      ]
+    },
+    {
+      "id": "R022",
+      "jeu": "Foxhole",
+      "situation": "La ligne de production rejoint le front",
+      "genres": [
+        "logistique",
+        "conquete",
+        "gestion"
+      ],
+      "modes": [
+        "MMO",
+        "JcJ"
+      ],
+      "roles": [
+        "producteur",
+        "transporteur",
+        "éclaireur"
+      ],
+      "verbes": [
+        "fabriquer",
+        "ravitailler",
+        "acheminer"
+      ],
+      "observation": "Dans cette guerre persistante, la production et le transport par des joueurs alimentent les opérations d’autres joueurs.",
+      "principe": "Le trajet prend du sens si la consommation modifie réellement ce qui peut se passer à destination.",
+      "transposition": "Deux chantiers attendent le même rail courbe. L’aiguiller vers la vallée rouvre l’hôpital. L’amener aux hauteurs permet d’acheminer les prochaines pièces sans détour.",
+      "risque": "Un indicateur de pénurie périmé provoque des voyages sans destinataire.",
+      "essai": "Livrer alors qu’un autre convoi vient de passer et observer la destination de repli.",
+      "sources": [
+        {
+          "titre": "Siege Camp · Présentation du système logistique",
+          "url": "https://www.foxholegame.com/about-foxhole"
+        }
+      ]
+    },
+    {
+      "id": "R023",
+      "jeu": "Battlefield 2042",
+      "situation": "Tenir les secteurs en Conquête",
+      "genres": [
+        "conquete",
+        "defense"
+      ],
+      "modes": [
+        "JcJ",
+        "équipe"
+      ],
+      "roles": [
+        "escouade",
+        "défenseur"
+      ],
+      "verbes": [
+        "capturer",
+        "tenir",
+        "renforcer"
+      ],
+      "observation": "Le contrôle des secteurs accélère l’épuisement des renforts adverses. Les gains doivent donc être conservés.",
+      "principe": "Distinguer ce que rapporte l’occupation de ce que demande son entretien.",
+      "transposition": "Dans une course de ballons, tenir une tour météo ouvre des courants ascendants à l’équipe. Le pilote de garde peut l’abandonner pour rejoindre le sprint final.",
+      "risque": "Le meilleur choix ne doit pas condamner toujours la même personne à attendre.",
+      "essai": "Organiser une relève sans réinitialiser le contrôle et vérifier le bénéfice en vol.",
+      "sources": [
+        {
+          "titre": "Electronic Arts · Guide du mode Conquête",
+          "url": "https://www.ea.com/games/battlefield/battlefield-2042/tips-and-tricks-hub/how-to-play-conquest"
+        }
+      ]
+    },
+    {
+      "id": "R024",
+      "jeu": "Hell Let Loose",
+      "situation": "Trois regards dans un blindé",
+      "genres": [
+        "simulation",
+        "escouade",
+        "cooperation"
+      ],
+      "modes": [
+        "JcJ",
+        "équipe"
+      ],
+      "roles": [
+        "pilote",
+        "tireur",
+        "chef de char"
+      ],
+      "verbes": [
+        "piloter",
+        "signaler",
+        "coordonner"
+      ],
+      "observation": "Le billet de conception sur les chars distingue conducteur, tireur et chef de char. Le périscope donne à ce dernier une meilleure visibilité.",
+      "principe": "Une répartition des perceptions peut rendre la communication indispensable sans dicter toutes les répliques.",
+      "transposition": "Dans un engin de secours, la cabine voit la pente, le poste haut voit les survivants et le treuilliste sent la traction. Chacun peut faire suspendre la manœuvre.",
+      "risque": "Le joueur qui voit le moins risque d’être réduit à exécuter des ordres.",
+      "essai": "Couper le canal vocal et vérifier qu’un signal de maintien et une confirmation restent disponibles.",
+      "sources": [
+        {
+          "titre": "Hell Let Loose · Billet de développement n° 3 sur les chars, décembre 2018",
+          "url": "https://store.steampowered.com/news/posts/?appids=686810&enddate=1548350169&feed=steam_community_announcements"
+        }
+      ]
+    },
+    {
+      "id": "R025",
+      "jeu": "Microsoft Flight Simulator 2024",
+      "situation": "Recherche et sauvetage aérien",
+      "genres": [
+        "simulation",
+        "pilotage",
+        "exploration"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "pilote",
+        "observateur"
+      ],
+      "verbes": [
+        "survoler",
+        "repérer",
+        "secourir"
+      ],
+      "observation": "La carrière prévoit la recherche de personnes disparues en avion ou en hélicoptère, dans des paysages aussi différents que le désert et la forêt.",
+      "principe": "La visibilité du terrain peut changer la méthode du pilote avant même la découverte.",
+      "transposition": "Au-dessus d’un marais, une canopée cache les naufragés. Approcher par le soleil permet de voir les reflets d’un miroir, descendre trop vite brouille l’eau.",
+      "risque": "Une balise exacte retire tout le travail d’observation.",
+      "essai": "Vérifier qu’un indice indépendant du reflet permet aussi de réussir par temps couvert.",
+      "sources": [
+        {
+          "titre": "Microsoft · Documentation du mode carrière, Search And Rescue",
+          "url": "https://docs.flightsimulator.com/msfs2024/retail/content-configuration/careers/search-and-rescue/"
+        }
+      ]
+    },
+    {
+      "id": "R026",
+      "jeu": "Farming Simulator",
+      "situation": "Accepter un contrat avec ou sans matériel",
+      "genres": [
+        "simulation",
+        "gestion"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "exploitant",
+        "prestataire"
+      ],
+      "verbes": [
+        "emprunter",
+        "planifier",
+        "choisir"
+      ],
+      "observation": "Le menu des contrats permet d’employer ses propres machines, du matériel loué ou de demander les équipements au commanditaire.",
+      "principe": "L’accès au métier peut être garanti tout en laissant du poids à l’équipement personnel.",
+      "transposition": "Un artisan prête sa presse à pédale pour graver les affiches de la fête. Apporter la sienne permet de travailler depuis le défilé qui change de rue.",
+      "risque": "Une location ne devrait pas engloutir la valeur de l’essai débutant.",
+      "essai": "Commencer sans argent ni équipement et vérifier le trajet disponible puis le résultat net.",
+      "sources": [
+        {
+          "titre": "GIANTS Software · Farming Simulator Academy, contrats",
+          "url": "https://www.farming-simulator.com/newsArticle.php?news_id=285"
+        }
+      ]
+    },
+    {
+      "id": "R027",
+      "jeu": "EA Sports WRC",
+      "situation": "Entendre le virage avant de le voir",
+      "genres": [
+        "pilotage",
+        "simulation",
+        "performance"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "pilote"
+      ],
+      "verbes": [
+        "anticiper",
+        "écouter",
+        "adapter"
+      ],
+      "observation": "Le copilote décrit ce qui attend le conducteur par des notes codifiées. Une version simplifiée de ces indications est proposée.",
+      "principe": "L’information doit parvenir assez tôt pour permettre une décision et assez tard pour rester reliée au relief.",
+      "transposition": "Dans une descente de glaciers, un guide décrit le prochain changement de pente. Le pilote choisit avant la crête s’il garde son élan pour franchir une crevasse.",
+      "risque": "Une consigne trop longue prend fin après la manœuvre.",
+      "essai": "Tester à vitesse lente puis rapide et avec les seules indications visuelles.",
+      "sources": [
+        {
+          "titre": "Electronic Arts · Guide de prise en main du rallye et des notes",
+          "url": "https://www.ea.com/games/ea-sports-wrc/wrc-24/news/ea-sports-wrc-beginners-guide"
+        }
+      ]
+    },
+    {
+      "id": "R028",
+      "jeu": "Gran Turismo 7",
+      "situation": "Le freinage des permis",
+      "genres": [
+        "pilotage",
+        "progression",
+        "performance"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "pilote"
+      ],
+      "verbes": [
+        "freiner",
+        "apprendre",
+        "ajuster"
+      ],
+      "observation": "Les permis isolent un geste sur une voiture imposée, par exemple accélérer puis immobiliser le véhicule dans une zone donnée.",
+      "principe": "L’entraînement est mémorable quand le joueur retrouve le même problème dans une situation investie d’un enjeu.",
+      "transposition": "Apprendre à stopper un tram de montagne au bord du quai. Plus tard, le quai dérive avec le glissement de terrain et les voyageurs doivent monter en mouvement.",
+      "risque": "Un exercice à récompense peut ne rien apprendre sur la conduite réelle.",
+      "essai": "Autoriser les experts à essayer directement le tram chargé et vérifier le transfert après un seul essai.",
+      "sources": [
+        {
+          "titre": "PlayStation Blog · Guide de démarrage et épreuves de permis",
+          "url": "https://blog.playstation.com/?p=361929"
+        }
+      ]
+    },
+    {
+      "id": "R029",
+      "jeu": "Sea of Thieves",
+      "situation": "Un équipage sans postes imposés",
+      "genres": [
+        "cooperation",
+        "social",
+        "exploration"
+      ],
+      "modes": [
+        "solo",
+        "coopération",
+        "JcJ"
+      ],
+      "roles": [
+        "équipage",
+        "navigateur"
+      ],
+      "verbes": [
+        "naviguer",
+        "négocier",
+        "relayer"
+      ],
+      "observation": "Les équipages se répartissent librement les rôles et rencontrent d’autres joueurs susceptibles d’être amicaux ou hostiles.",
+      "principe": "Laisser un outil et une intention visibles permet de négocier une coopération improvisée.",
+      "transposition": "Deux péniches se disputent l’accès au bassin. Chacune peut gagner seule la course, ou déployer sa moitié de passerelle pour franchir le seuil ensemble.",
+      "risque": "Une trahison sans signe ni recours détruit l’intérêt de négocier.",
+      "essai": "Tenter la traversée seul, à deux et après retrait soudain du partenaire.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · Sea of Thieves",
+          "url": "https://store.steampowered.com/app/1172620/Sea_of_Thieves_2025_Edition/"
+        }
+      ]
+    },
+    {
+      "id": "R030",
+      "jeu": "We Were Here",
+      "situation": "Faire passer une image par la voix",
+      "genres": [
+        "cooperation",
+        "enigme"
+      ],
+      "modes": [
+        "coopération"
+      ],
+      "roles": [
+        "observateur",
+        "manipulateur"
+      ],
+      "verbes": [
+        "décrire",
+        "écouter",
+        "interpréter"
+      ],
+      "observation": "Deux partenaires séparés dans un château disposent d’une liaison radio pour organiser leur évasion.",
+      "principe": "Celui qui voit le phénomène doit pouvoir tester le sens que son partenaire donne aux mots.",
+      "transposition": "Dans un atelier sans fenêtres, une personne plie des voiles tandis qu’une autre observe leur ombre sur la place. Un pli d’essai donne leur repère commun.",
+      "risque": "Un seul rôle pourrait résoudre la scène et dicter les gestes.",
+      "essai": "Permuter les postes à mi-parcours et proposer un canal de signes sans microphone.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · We Were Here",
+          "url": "https://store.steampowered.com/app/582500/"
+        }
+      ]
+    },
+    {
+      "id": "R031",
+      "jeu": "Deep Rock Galactic",
+      "situation": "Ouvrir sa propre galerie",
+      "genres": [
+        "cooperation",
+        "exploration",
+        "rejeu",
+        "sf"
+      ],
+      "modes": [
+        "solo",
+        "coopération"
+      ],
+      "roles": [
+        "éclaireur",
+        "foreur",
+        "ingénieur"
+      ],
+      "verbes": [
+        "éclairer",
+        "creuser",
+        "protéger"
+      ],
+      "observation": "Des grottes procédurales peuvent être éclairées, traversées ou creusées par des classes aux capacités distinctes.",
+      "principe": "Une variation du terrain devient utile si elle modifie la personne qui peut proposer la meilleure solution.",
+      "transposition": "Dans une ville de neige, sonder les toits, aménager une rampe de neige ou passer par les greniers sauve des habitants selon le profil de la congère.",
+      "risque": "Une cavité ne doit jamais exiger une classe absente du groupe.",
+      "essai": "Essayer les mêmes reliefs avec la plus petite équipe et sans spécialiste du percement.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · Deep Rock Galactic",
+          "url": "https://store.steampowered.com/app/548430/Deep_Rock_Galactic/"
+        }
+      ]
+    },
+    {
+      "id": "R032",
+      "jeu": "Overcooked! 2",
+      "situation": "Passer un objet entre deux plans de travail",
+      "genres": [
+        "cooperation",
+        "performance"
+      ],
+      "modes": [
+        "coopération",
+        "local"
+      ],
+      "roles": [
+        "cuisinier",
+        "partenaire"
+      ],
+      "verbes": [
+        "lancer",
+        "coordonner",
+        "adapter"
+      ],
+      "observation": "Les cuisines se déplacent et les partenaires peuvent lancer des ingrédients pour gagner du temps.",
+      "principe": "Un geste de transfert peut devenir la décision centrale lorsque la distance se transforme.",
+      "transposition": "Le souffleur de verre passe une bulle à une partenaire sur une scène tournante. La refroidir permet d’attendre la prochaine rotation, au prix d’une forme différente.",
+      "risque": "Une livraison manquée qui annule toute la commande décourage l’expérimentation.",
+      "essai": "Rater un passage et vérifier que chaque partenaire a quelque chose d’utile à faire avant le suivant.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · Overcooked! 2",
+          "url": "https://store.steampowered.com/app/728880/Overcooked_2/"
+        }
+      ]
+    },
+    {
+      "id": "R033",
+      "jeu": "Among Us",
+      "situation": "Accuser ou finir ensemble",
+      "genres": [
+        "social",
+        "asymetrie",
+        "enquete"
+      ],
+      "modes": [
+        "JcJ asymétrique",
+        "équipe"
+      ],
+      "roles": [
+        "équipier",
+        "imposteur"
+      ],
+      "verbes": [
+        "déduire",
+        "convaincre",
+        "saboter"
+      ],
+      "observation": "Les équipiers peuvent accomplir leurs tâches ou faire exclure les imposteurs. Les réunions permettent de discuter des comportements suspects.",
+      "principe": "La progression commune peut fournir les alibis qui la suspendent.",
+      "transposition": "Dans une serre à huis clos, les greffes contaminées fleurissent à contre-saison. Chaque jardinier peut faire examiner sa serre ou sauver une variété avant la prochaine inspection.",
+      "risque": "Une preuve absolue trop tôt transforme la discussion en formalité.",
+      "essai": "Rejouer avec un témoin sincère qui s’est trompé sur l’heure et laisser une voie de correction.",
+      "sources": [
+        {
+          "titre": "Innersloth · Règles des équipiers et des imposteurs",
+          "url": "https://www.innersloth.com/games/among-us/"
+        }
+      ]
+    },
+    {
+      "id": "R034",
+      "jeu": "Phasmophobia",
+      "situation": "Une hypothèse sur le phénomène",
+      "genres": [
+        "enquete",
+        "horreur",
+        "cooperation"
+      ],
+      "modes": [
+        "coopération"
+      ],
+      "roles": [
+        "enquêteur",
+        "observateur"
+      ],
+      "verbes": [
+        "sonder",
+        "comparer",
+        "identifier"
+      ],
+      "observation": "Les enquêteurs emploient du matériel de détection pour réunir des preuves dans un lieu hanté. Les types de fantômes ont des traits différents.",
+      "principe": "L’instrument doit servir à départager des hypothèses qui expliquent déjà une partie des faits.",
+      "transposition": "Dans un théâtre noyé, l’écho d’une berceuse pourrait suivre la hauteur d’eau ou la présence du public. Déplacer la scène flottante permet de trancher.",
+      "risque": "Deux indices toujours présents ensemble n’aident pas à décider.",
+      "essai": "Inverser le premier indice disponible et vérifier que l’enquête peut encore réfuter la première idée.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · Phasmophobia",
+          "url": "https://store.steampowered.com/app/739630/Phasmophobia/"
+        }
+      ]
+    },
+    {
+      "id": "R035",
+      "jeu": "Papers, Please",
+      "situation": "Décider qui franchit la frontière",
+      "genres": [
+        "simulation",
+        "enquete",
+        "social"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "inspecteur"
+      ],
+      "verbes": [
+        "comparer",
+        "interroger",
+        "décider"
+      ],
+      "observation": "Le contrôle des documents, des empreintes et des personnes aboutit à des décisions d’entrée, de refus ou d’arrestation.",
+      "principe": "Un contrôle administratif devient un jeu lorsque les preuves modifient une décision dont on verra les conséquences.",
+      "transposition": "Un conservateur reconnaît le sceau d’un navire disparu sur une caisse réclamée par deux familles. La rendre, la confier au musée ou ouvrir la caisse change qui assiste à la veillée.",
+      "risque": "Si toute erreur se résume à une amende, les personnes deviennent interchangeables.",
+      "essai": "Traiter le dossier dans un autre ordre et suivre la famille qui repart les mains vides.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · Papers, Please",
+          "url": "https://store.steampowered.com/app/239030/Papers_Please/"
+        }
+      ]
+    },
+    {
+      "id": "R036",
+      "jeu": "Outer Wilds",
+      "situation": "Arriver avant l’ensevelissement",
+      "genres": [
+        "exploration",
+        "enquete",
+        "sf"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "explorateur"
+      ],
+      "verbes": [
+        "observer",
+        "anticiper",
+        "revenir"
+      ],
+      "observation": "Un système solaire pris dans une boucle évolue au fil du temps. Le sable peut recouvrir une cité souterraine avant la visite.",
+      "principe": "L’information acquise à un moment donné change l’itinéraire du prochain départ.",
+      "transposition": "Sur une île de craie, la marée révèle sous une arche la silhouette d’un escalier. À marée haute il devient l’entrée d’une maison flottante plus loin sur la rive.",
+      "risque": "Une fenêtre manquée peut imposer une attente sans action.",
+      "essai": "Arriver après la fermeture et vérifier que le lieu enseigne quand ou par où revenir.",
+      "sources": [
+        {
+          "titre": "Annapurna Interactive · Présentation du système planétaire",
+          "url": "https://annapurnainteractive.com/fr/games/outer-wilds"
+        }
+      ]
+    },
+    {
+      "id": "R037",
+      "jeu": "Superliminal",
+      "situation": "Faire de la perspective une commande",
+      "genres": [
+        "enigme",
+        "exploration"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "observateur"
+      ],
+      "verbes": [
+        "aligner",
+        "manipuler",
+        "observer"
+      ],
+      "observation": "Le jeu emploie la perspective forcée et les illusions optiques dans ses énigmes à la première personne.",
+      "principe": "L’interprétation du point de vue peut changer la fonction d’un objet banal.",
+      "transposition": "Depuis la cabine d’une grue, faire coïncider les lignes peintes sur deux toits pour guider un funambule. L’alignement correct se confirme par la tension du câble.",
+      "risque": "Un unique pixel valide remplace le raisonnement par du tâtonnement.",
+      "essai": "Approcher l’alignement par la gauche puis la droite et tester un champ de vision réduit.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · Superliminal",
+          "url": "https://store.steampowered.com/app/1049410/Superliminal/"
+        }
+      ]
+    },
+    {
+      "id": "R038",
+      "jeu": "I Expect You To Die",
+      "situation": "S’évader depuis son poste",
+      "genres": [
+        "enigme",
+        "infiltration"
+      ],
+      "modes": [
+        "solo",
+        "VR"
+      ],
+      "roles": [
+        "agent"
+      ],
+      "verbes": [
+        "saisir",
+        "assembler",
+        "improviser"
+      ],
+      "observation": "Les situations d’évasion en réalité virtuelle accordent à l’agent la télékinésie pour manipuler son environnement.",
+      "principe": "Une capacité à distance doit étendre les solutions sans rendre nécessaires des gestes inconfortables.",
+      "transposition": "Dans une citerne transparente, un aimant extérieur déplace les pièces d’un ancien plongeur. Faire flotter la clé dans son casque ou attirer le verrou offre deux sorties.",
+      "risque": "L’objet critique peut finir hors de portée ou derrière le corps.",
+      "essai": "Tester en position assise, sans rotation du buste et après avoir lâché la pièce derrière soi.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · I Expect You To Die",
+          "url": "https://store.steampowered.com/app/587430/I_Expect_You_To_Die/"
+        }
+      ]
+    },
+    {
+      "id": "R039",
+      "jeu": "Pacific Drive",
+      "situation": "Ce que rapporte une sortie au garage",
+      "genres": [
+        "survie",
+        "extraction",
+        "pilotage"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "pilote",
+        "mécanicien"
+      ],
+      "verbes": [
+        "explorer",
+        "réparer",
+        "rentrer"
+      ],
+      "observation": "Chaque excursion confronte la voiture à des dangers inhabituels. Le garage sert de base pour la restaurer et l’améliorer.",
+      "principe": "Un véhicule persistant peut porter les traces des décisions du trajet.",
+      "transposition": "Un bateau de poste revient avec une voile déchirée dans laquelle un essaim a niché. Réparer la toile rend la vitesse, conserver le nid guide le prochain trajet vers les fleurs d’eau.",
+      "risque": "Une facture au retour systématique peut transformer l’exploration en entretien.",
+      "essai": "Comparer le trajet suivant après réparation complète, réparation partielle et conservation du nid.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · Pacific Drive",
+          "url": "https://store.steampowered.com/app/1458140/Pacific_Drive/"
+        }
+      ]
+    },
+    {
+      "id": "R040",
+      "jeu": "Death Stranding",
+      "situation": "Le détour dont bénéficie un inconnu",
+      "genres": [
+        "logistique",
+        "evenement",
+        "cooperation"
+      ],
+      "modes": [
+        "asynchrone"
+      ],
+      "roles": [
+        "livreur",
+        "bâtisseur"
+      ],
+      "verbes": [
+        "livrer",
+        "partager",
+        "aménager"
+      ],
+      "observation": "Des joueurs utilisent les chemins aménagés par d’autres et peuvent s’entraider par le partage de matériel.",
+      "principe": "La livraison marque davantage si l’effort modifie aussi les trajets de personnes absentes.",
+      "transposition": "Pour transporter des instruments de concert, fixer une passerelle anti-vibrations au-dessus des rails. Au retour, une fanfare y répète et indique un nouveau passage.",
+      "risque": "La contribution des autres ne doit pas supprimer le premier choix de route.",
+      "essai": "Essayer avec une carte entièrement vierge puis avec beaucoup de constructions partagées.",
+      "sources": [
+        {
+          "titre": "PlayStation Blog · Conseils de lancement et partage de matériel",
+          "url": "https://blog.playstation.com/2019/11/07/hit-the-ground-running-with-these-day-one-death-stranding-tips/"
+        }
+      ]
+    },
+    {
+      "id": "R041",
+      "jeu": "Frostpunk",
+      "situation": "Le prix durable d’une loi d’urgence",
+      "genres": [
+        "gestion",
+        "survie",
+        "social"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "dirigeant"
+      ],
+      "verbes": [
+        "arbitrer",
+        "organiser",
+        "protéger"
+      ],
+      "observation": "Les lois encadrent entre autres le travail, les soins et la nourriture. La direction de la cité doit tenir compte de l’espoir et du mécontentement.",
+      "principe": "Une règle de gestion peut laisser une trace sur les personnes qui l’ont subie.",
+      "transposition": "À la suite d’une crue, transformer la salle de bal en dortoir ou laisser les habitants l’administrer. Au retour de la fête, le quartier doit retrouver un lieu commun.",
+      "risque": "Une jauge abstraite peut masquer les personnes lésées.",
+      "essai": "Après la décrue, entrer dans la salle et identifier sans interface qui a conservé les clefs.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · Frostpunk",
+          "url": "https://store.steampowered.com/app/323190/Frostpunk/"
+        }
+      ]
+    },
+    {
+      "id": "R042",
+      "jeu": "Stardew Valley",
+      "situation": "Retrouver quelqu’un dans sa routine",
+      "genres": [
+        "social",
+        "gestion",
+        "simulation"
+      ],
+      "modes": [
+        "solo",
+        "coopération"
+      ],
+      "roles": [
+        "habitant",
+        "exploitant"
+      ],
+      "verbes": [
+        "rencontrer",
+        "observer",
+        "restaurer"
+      ],
+      "observation": "Les habitants suivent leurs propres horaires et des scènes particulières ponctuent les relations. La restauration de lieux participe à la vie de la vallée.",
+      "principe": "L’horaire d’une personne est plus parlant si le joueur comprend ce qui l’attire à cet endroit.",
+      "transposition": "Une couturière vient chaque soir écouter la chorale depuis l’escalier. Restaurer l’acoustique de la salle change l’endroit où elle s’assoit et permet de lui proposer une place.",
+      "risque": "Une personne introuvable peut réduire une relation à consulter un planning.",
+      "essai": "Manquer le rendez-vous et chercher une piste auprès d’un choriste le lendemain.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · Stardew Valley",
+          "url": "https://store.steampowered.com/app/413150/Stardew_Valley/"
+        }
+      ]
+    },
+    {
+      "id": "R043",
+      "jeu": "Slay the Spire",
+      "situation": "Choisir son itinéraire en fonction du paquet",
+      "genres": [
+        "cartes",
+        "rejeu",
+        "combat"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "stratège"
+      ],
+      "verbes": [
+        "composer",
+        "anticiper",
+        "risquer"
+      ],
+      "observation": "Les cartes acquises peuvent fonctionner ensemble. Chaque ascension permet d’arbitrer entre des chemins plus ou moins risqués dans une disposition variable.",
+      "principe": "Un choix de route peut prendre un sens nouveau en fonction des capacités déjà réunies.",
+      "transposition": "Dans un convoi de diplomates, une main riche en serments encourage la route des maisons rivales. Une main d’improvisation rend les marchés itinérants plus accueillants.",
+      "risque": "Un bonus universel finit par imposer la même route à tous les paquets.",
+      "essai": "Proposer les mêmes embranchements avec deux mains opposées et relever la raison du premier détour.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · Slay the Spire",
+          "url": "https://store.steampowered.com/app/646570/Slay_the_Spire/"
+        }
+      ]
+    },
+    {
+      "id": "R044",
+      "jeu": "Hi-Fi Rush",
+      "situation": "BPM Rush et accélération des vagues",
+      "genres": [
+        "performance",
+        "combat",
+        "defense"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "combattant"
+      ],
+      "verbes": [
+        "enchaîner",
+        "anticiper",
+        "esquiver"
+      ],
+      "observation": "Dans le mode BPM Rush, le tempo monte avec les vagues d’adversaires successives.",
+      "principe": "La cadence peut modifier la fenêtre de décision sans enseigner une commande de plus.",
+      "transposition": "Deux percussionnistes de rue font lever les ponts au rythme de leurs pas. Aux dernières rotations, choisir de poursuivre le défilé ou d’ouvrir un passage aux retardataires.",
+      "risque": "Une accélération qui ne se lit que par l’oreille ferme l’accès à une partie du public.",
+      "essai": "Couper le son et essayer une vitesse réduite avec les mouvements des ponts comme repères.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · Hi-Fi Rush",
+          "url": "https://store.steampowered.com/app/1817230/HiFi_RUSH/"
+        }
+      ]
+    },
+    {
+      "id": "R045",
+      "jeu": "Street Fighter 6",
+      "situation": "World Tour et apprentissage auprès de maîtres",
+      "genres": [
+        "combat",
+        "progression",
+        "social"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "apprenti"
+      ],
+      "verbes": [
+        "rencontrer",
+        "apprendre",
+        "combattre"
+      ],
+      "observation": "Dans World Tour, le personnage créé explore des lieux, rencontre des maîtres et apprend leur style et leurs techniques.",
+      "principe": "Faire d’un apprentissage une relation reconnaissable au prochain combat.",
+      "transposition": "Une ancienne escrimeuse transmet une esquive du métier de passeuse. L’utiliser sur le quai lors du tournoi pousse son rival à reconnaître qui a formé le joueur.",
+      "risque": "Si l’apprentissage se réduit au prix en monnaie, la rencontre perd sa fonction.",
+      "essai": "Affronter le rival avec la technique puis avec une autre école et comparer sa réaction.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · Street Fighter 6",
+          "url": "https://store.steampowered.com/app/1364780/Street_Fighter_6/"
+        }
+      ]
+    },
+    {
+      "id": "R046",
+      "jeu": "Bomb Rush Cyberfunk",
+      "situation": "Gagner une confrontation par la ville",
+      "genres": [
+        "performance",
+        "conquete",
+        "exploration"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "patineur",
+        "équipe"
+      ],
+      "verbes": [
+        "enchaîner",
+        "explorer",
+        "défier"
+      ],
+      "observation": "La réputation gagnée grâce aux graffitis des quartiers permet de défier les équipes rivales. Les figures accompagnent la traversée.",
+      "principe": "Une pratique de déplacement peut ouvrir un conflit avec les habitants qui connaissent le mieux le terrain.",
+      "transposition": "Les messagers de la crue signent les façades depuis leurs planches. Un rival répond au-dessus de la ligne des eaux et oblige à inventer une trajectoire entre les toits.",
+      "risque": "Un quota de surfaces identiques ferait disparaître le style du déplacement.",
+      "essai": "Accepter une ligne difficile qui rejoint directement le rival et comparer avec l’itinéraire facile.",
+      "sources": [
+        {
+          "titre": "Fiche du jeu sur Steam · Bomb Rush Cyberfunk",
+          "url": "https://store.steampowered.com/app/1353230/Bomb_Rush_Cyberfunk/"
+        }
+      ]
+    },
+    {
+      "id": "R047",
+      "jeu": "Hitman World of Assassination",
+      "situation": "Freelancer et dernière destination",
+      "genres": [
+        "rejeu",
+        "infiltration",
+        "progression"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "roles": [
+        "agent"
+      ],
+      "verbes": [
+        "planifier",
+        "infiltrer",
+        "préparer"
+      ],
+      "observation": "Entre les missions, l’agent se réapprovisionne dans son refuge. La destination conservée pour la fin conditionne l’endroit de la confrontation avec le chef.",
+      "principe": "Le joueur peut préparer indirectement la finale par l’ordre des missions.",
+      "transposition": "Dans une tournée de témoins, la dernière auberge encore neutre accueillera l’audience. Visiter maintenant celle qui possède le passage secret revient à renoncer à cette sortie pour la fin.",
+      "risque": "Une conséquence non annoncée rend l’ordre des étapes arbitraire.",
+      "essai": "Laisser deux destinations et demander au joueur de prédire où se jouera la confrontation.",
+      "sources": [
+        {
+          "titre": "IO Interactive · Guide des modes de jeu",
+          "url": "https://ioi.dk/hitman/game-modes"
+        }
+      ]
+    },
+    {
+      "id": "R048",
+      "jeu": "Hitman World of Assassination",
+      "situation": "Créer un contrat en l’accomplissant",
+      "genres": [
+        "creation",
+        "infiltration",
+        "rejeu"
+      ],
+      "modes": [
+        "solo",
+        "asynchrone"
+      ],
+      "roles": [
+        "créateur",
+        "challenger"
+      ],
+      "verbes": [
+        "démontrer",
+        "partager",
+        "improviser"
+      ],
+      "observation": "En mode Contrats, une personne choisit une situation et ses cibles, réalise le défi elle-même puis peut le proposer à d’autres joueurs.",
+      "principe": "La première réussite d’un auteur peut servir de preuve de faisabilité, sans devenir la seule solution admise.",
+      "transposition": "Dans une école de voltige, un élève ouvre une route avec une aile empruntée. Le suivant doit toucher la même girouette mais peut profiter d’un courant différent.",
+      "risque": "Un défi réussi avant une modification du terrain peut devenir impraticable.",
+      "essai": "Changer la météo puis réessayer avec l’équipement de départ avant de repartager le défi.",
+      "sources": [
+        {
+          "titre": "IO Interactive · Guide des modes de jeu",
+          "url": "https://ioi.dk/hitman/game-modes"
+        }
+      ]
+    }
+  ]
+}

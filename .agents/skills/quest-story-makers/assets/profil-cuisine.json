@@ -1,0 +1,50 @@
+{
+  "titre": "La table des aveux",
+  "regles": {
+    "memoire": "la vapeur restitue la dernière phrase entendue"
+  },
+  "actions": {
+    "infuser": {
+      "confirme": true
+    },
+    "refroidir": {
+      "confirme": true,
+      "requiert": [
+        "glace"
+      ]
+    },
+    "verser": {
+      "confirme": true
+    }
+  },
+  "carte": {
+    "lieux": [
+      "Cuisine",
+      "Banquet",
+      "Office"
+    ],
+    "liaisons": [
+      {
+        "de": "Cuisine",
+        "vers": "Banquet"
+      },
+      {
+        "de": "Cuisine",
+        "vers": "Office",
+        "requiert": [
+          "glace"
+        ],
+        "consomme": [
+          "glace"
+        ]
+      },
+      {
+        "de": "Office",
+        "vers": "Cuisine",
+        "requiert": [
+          "glace"
+        ]
+      }
+    ]
+  }
+}

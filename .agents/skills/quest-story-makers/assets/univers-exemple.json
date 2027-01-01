@@ -1,0 +1,97 @@
+{
+  "titre": "Le dernier bac de Brume",
+  "regles": {
+    "entrée des verriers": "en silence",
+    "droit de passage": "un seul usage"
+  },
+  "chronologie": [
+    {
+      "id": "crue",
+      "date": "2041-05-08"
+    },
+    {
+      "id": "arrivée des verriers",
+      "date": "2041-05-09",
+      "apres": [
+        "crue"
+      ]
+    },
+    {
+      "id": "départ du bac",
+      "date": "2041-05-10",
+      "apres": [
+        "arrivée des verriers"
+      ]
+    }
+  ],
+  "actions": {
+    "fixer_cable": {
+      "requiert": [
+        "crochet"
+      ],
+      "confirme": true
+    },
+    "nager": {
+      "confirme": true
+    },
+    "ouvrir_ecluse": {
+      "requiert": [
+        "cle_atelier"
+      ]
+    },
+    "sonner_cloche": {
+      "interdit": true
+    }
+  },
+  "carte": {
+    "lieux": [
+      "quai",
+      "atelier",
+      "écluse",
+      "bac"
+    ],
+    "liaisons": [
+      {
+        "de": "quai",
+        "vers": "bac",
+        "consomme": [
+          "jeton"
+        ]
+      },
+      {
+        "de": "quai",
+        "vers": "atelier",
+        "requiert": [
+          "crochet"
+        ],
+        "donne": [
+          "cle_atelier"
+        ]
+      },
+      {
+        "de": "atelier",
+        "vers": "écluse",
+        "requiert": [
+          "cle_atelier"
+        ],
+        "interdit": [
+          "vannes_ouvertes"
+        ]
+      },
+      {
+        "de": "écluse",
+        "vers": "bac",
+        "donne": [
+          "amarre"
+        ]
+      },
+      {
+        "de": "bac",
+        "vers": "quai",
+        "consomme": [
+          "amarre"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "titre": "La galerie des échos",
+  "regles": {
+    "echo": "sept secondes"
+  },
+  "actions": {
+    "frapper": {
+      "confirme": true
+    },
+    "glisser": {
+      "confirme": true
+    },
+    "accorder": {
+      "confirme": true,
+      "requiert": [
+        "diapason"
+      ]
+    }
+  },
+  "chronologie": [
+    {
+      "id": "salle_ouverte",
+      "date": 1
+    },
+    {
+      "id": "fin_du_bal",
+      "date": 2,
+      "apres": [
+        "salle_ouverte"
+      ]
+    }
+  ],
+  "carte": {
+    "lieux": [
+      "Corbeille",
+      "Fosse",
+      "Loge",
+      "Combles"
+    ],
+    "liaisons": [
+      {
+        "de": "Corbeille",
+        "vers": "Fosse"
+      },
+      {
+        "de": "Fosse",
+        "vers": "Loge"
+      },
+      {
+        "de": "Corbeille",
+        "vers": "Combles",
+        "requiert": [
+          "corde"
+        ]
+      },
+      {
+        "de": "Combles",
+        "vers": "Loge"
+      },
+      {
+        "de": "Loge",
+        "vers": "Corbeille"
+      }
+    ]
+  }
+}

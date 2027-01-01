@@ -1,0 +1,41 @@
+{
+  "id": "soupe",
+  "titre": "Servez très froid",
+  "role": "Cuisinière de la cour",
+  "lieu": "Cuisine",
+  "amorce": "Le régent vient d’avouer sa trahison devant la soupière. Sa fille entre avec les bols du banquet.",
+  "indices": [
+    "Un murmure s’échappe du couvercle.",
+    "Le régent retire précipitamment le plat du feu."
+  ],
+  "obstacle": "La vapeur restitue les derniers mots prononcés à proximité du plat. Une seule question mal placée effacerait l’aveu.",
+  "regles": {
+    "memoire": "la vapeur restitue la dernière phrase entendue"
+  },
+  "absence": "Le marmiton appelle le service et sa voix recouvre l’aveu.",
+  "voies": [
+    {
+      "id": "public",
+      "geste": "infuser",
+      "texte": "Faire signe aux serveurs de se taire puis libérer la vapeur au banquet.",
+      "vers": "Banquet",
+      "effet": "Les invités entendent l’aveu de la bouche fumante du plat.",
+      "retour": "Le service se fait désormais sous des cloches de verre scellées."
+    },
+    {
+      "id": "prive",
+      "geste": "refroidir",
+      "texte": "Glacer le bouillon et remettre le bol à la fille du régent dans l’office.",
+      "vers": "Office",
+      "effet": "Elle décide de réchauffer le bol devant le seul témoin menacé.",
+      "retour": "Une chaise à sa droite t’attend au prochain conseil."
+    },
+    {
+      "id": "alibi",
+      "geste": "verser",
+      "texte": "Prononcer la recette à voix haute et verser le potage en cuisine.",
+      "effet": "Le secret disparaît. Sa fille t’a vue faire et comprend ce que tu as couvert.",
+      "retour": "La prochaine invitation arrive avec une soupière vide et un mot manuscrit."
+    }
+  ]
+}

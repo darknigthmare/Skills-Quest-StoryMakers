@@ -198,5 +198,350 @@
     "situation": "Saluer pour masquer le déploiement d’un bras sous le regard d’une collègue.",
     "question": "Quel témoin peut interpréter le geste autrement ?",
     "exemple": "Q041"
+  },
+  {
+    "nom": "Évasion sous pression",
+    "indices": [
+      [
+        "escape game",
+        "escape room",
+        "escape",
+        "piege",
+        "evasion",
+        "prisonnier",
+        "locked room"
+      ],
+      [
+        "impact",
+        "assemblage",
+        "assemblages",
+        "mobilite limitee",
+        "chaine",
+        "verrou",
+        "reach",
+        "restraint",
+        "contrainte"
+      ]
+    ],
+    "promesse": "Libérer son corps ou sa machine avant l’impact.",
+    "situation": "Gagner de la portée en sacrifiant un appui qui gardait la scène stable.",
+    "question": "Quel objet reste à portée si le premier outil tombe ?",
+    "exemple": "Q004",
+    "axes": [
+      "enigme",
+      "infiltration"
+    ]
+  },
+  {
+    "nom": "Raid coordonné",
+    "indices": [
+      [
+        "raid",
+        "raids",
+        "donjon",
+        "instance",
+        "dungeon"
+      ],
+      [
+        "healer",
+        "soigneur",
+        "rotation",
+        "team mechanic",
+        "aggro",
+        "groupe",
+        "escouade"
+      ]
+    ],
+    "promesse": "Se passer une responsabilité au moment critique.",
+    "situation": "Un porteur doit céder sa charge pendant que l’équipe stabilise le passage.",
+    "question": "Comment un remplaçant comprend-il le geste manqué ?",
+    "exemple": "Q051",
+    "axes": [
+      "raid",
+      "cooperation"
+    ]
+  },
+  {
+    "nom": "Extraction à risque",
+    "indices": [
+      [
+        "extraction",
+        "exfil",
+        "evacuation",
+        "extract"
+      ],
+      [
+        "inventaire",
+        "butin",
+        "stash",
+        "loot",
+        "perte",
+        "backpack"
+      ]
+    ],
+    "promesse": "Savoir quand renoncer à un gain.",
+    "situation": "Un signal de retour est trop lourd pour emporter aussi les réserves.",
+    "question": "Que conserve-t-on si l’on repart sans terminer ?",
+    "exemple": "Q056",
+    "axes": [
+      "extraction",
+      "survie"
+    ]
+  },
+  {
+    "nom": "Front vivant",
+    "indices": [
+      [
+        "conquete",
+        "conquest",
+        "territoire",
+        "territory",
+        "territoires",
+        "frontline"
+      ],
+      [
+        "ravitaillement",
+        "supply",
+        "line of sight",
+        "reinforcements",
+        "renforts",
+        "poste avance"
+      ]
+    ],
+    "promesse": "Gagner une position qui transforme les combats suivants.",
+    "situation": "Tenir une voie secondaire rend à une garnison sa liberté de mouvement.",
+    "question": "Qu’est-ce qui tient encore sans le joueur ?",
+    "exemple": "Q071",
+    "axes": [
+      "conquete",
+      "logistique"
+    ]
+  },
+  {
+    "nom": "Métiers et logistique",
+    "indices": [
+      [
+        "farming",
+        "simulation agricole",
+        "simulateur",
+        "simulator",
+        "chantier"
+      ],
+      [
+        "chargement",
+        "cargo",
+        "maintenance",
+        "livraison",
+        "recolte",
+        "irrigation"
+      ]
+    ],
+    "promesse": "Maîtriser un métier avec ses propres risques.",
+    "situation": "Livrer avant le gel en choisissant la température qui conserve la charge.",
+    "question": "Quelle opération change l’état de la cargaison ?",
+    "exemple": "Q091",
+    "axes": [
+      "simulation",
+      "logistique"
+    ]
+  },
+  {
+    "nom": "Duel asymétrique",
+    "indices": [
+      [
+        "asymmetrical",
+        "asymetrique",
+        "asymmetric",
+        "1v4",
+        "4v1"
+      ],
+      [
+        "pvp",
+        "jcj",
+        "killer",
+        "chasseur",
+        "survivants",
+        "survivors"
+      ]
+    ],
+    "promesse": "Comprendre ce que l’autre camp peut réellement percevoir.",
+    "situation": "Une fuite discrète pour l’équipe devient une piste audible pour son adversaire.",
+    "question": "Où chaque camp peut-il retourner le rapport de force ?",
+    "exemple": "Q031",
+    "axes": [
+      "asymetrie",
+      "traque"
+    ]
+  },
+  {
+    "nom": "Pilotage de précision",
+    "indices": [
+      [
+        "rallye",
+        "rally",
+        "course automobile",
+        "racing",
+        "circuit",
+        "velodrome"
+      ],
+      [
+        "derapage",
+        "freinage",
+        "braking",
+        "trajectoire",
+        "virage",
+        "pit stop",
+        "drift"
+      ]
+    ],
+    "promesse": "Faire d’une trajectoire un engagement.",
+    "situation": "Le pilote peut offrir son aspiration à un concurrent en panne.",
+    "question": "Qu’apprend-on de l’adversaire en regardant son freinage ?",
+    "exemple": "Q081",
+    "axes": [
+      "pilotage",
+      "performance"
+    ]
+  },
+  {
+    "nom": "Paquet et itinéraire",
+    "indices": [
+      [
+        "deckbuilding",
+        "deck builder",
+        "deckbuilder",
+        "paquet",
+        "deck"
+      ],
+      [
+        "pioche",
+        "draw",
+        "cartes",
+        "cards",
+        "defausse",
+        "discard"
+      ]
+    ],
+    "promesse": "Choisir une menace selon les actions encore disponibles.",
+    "situation": "Emprunter une carte à un partenaire et traverser la prochaine manche avec le manque créé.",
+    "question": "Quelle décision subsiste après une mauvaise pioche ?",
+    "exemple": "Q071",
+    "axes": [
+      "cartes",
+      "rejeu"
+    ]
+  },
+  {
+    "nom": "Cité sous tension",
+    "indices": [
+      [
+        "city builder",
+        "city building",
+        "gestion de ville",
+        "colonie",
+        "settlement"
+      ],
+      [
+        "loi",
+        "reseau de chaleur",
+        "approvisionnement",
+        "taxes",
+        "housing",
+        "production",
+        "logement"
+      ]
+    ],
+    "promesse": "Arbitrer un conflit visible dans la ville.",
+    "situation": "Fermer une voie de fret libère l’accès au refuge et entrave le marché.",
+    "question": "Quel quartier change d’usage sous cette décision ?",
+    "exemple": "Q004",
+    "axes": [
+      "gestion",
+      "social"
+    ]
+  },
+  {
+    "nom": "Spectacle et rythme",
+    "indices": [
+      [
+        "rythme",
+        "rythmique",
+        "bpm",
+        "rhythm",
+        "concert"
+      ],
+      [
+        "mesure",
+        "beat",
+        "tempo",
+        "cadence",
+        "rhythm game",
+        "combo"
+      ]
+    ],
+    "promesse": "S’entendre avec un rival sans arrêter de jouer.",
+    "situation": "Un défaut d’instrument devient un motif que l’autre doit pouvoir reprendre.",
+    "question": "Quel indice permet de reprendre le tempo sans le son ?",
+    "exemple": "Q006",
+    "axes": [
+      "performance",
+      "cooperation"
+    ]
+  },
+  {
+    "nom": "Expédition collective",
+    "indices": [
+      [
+        "world event",
+        "evenement mondial",
+        "evenement communautaire",
+        "community event",
+        "mmo"
+      ],
+      [
+        "contribution",
+        "saison",
+        "season",
+        "serveur",
+        "server",
+        "communaute"
+      ]
+    ],
+    "promesse": "Laisser une trace utile au prochain groupe.",
+    "situation": "Ouvrir un détour par lequel un nouveau venu peut secourir un vétéran.",
+    "question": "Comment peut-on encore participer quand l’objectif est presque atteint ?",
+    "exemple": "Q071",
+    "axes": [
+      "evenement",
+      "cooperation"
+    ]
+  },
+  {
+    "nom": "Énigme de témoignages",
+    "indices": [
+      [
+        "temoin",
+        "testimony",
+        "interrogatoire",
+        "witness",
+        "alibi"
+      ],
+      [
+        "preuve",
+        "evidence",
+        "contradiction",
+        "crime",
+        "indice",
+        "clue"
+      ]
+    ],
+    "promesse": "Défendre une hypothèse devant une personne concernée.",
+    "situation": "Une contradiction innocente le témoin sans lui donner raison sur le reste.",
+    "question": "Que devient l’affaire si la preuve la plus visible manque ?",
+    "exemple": "Q021",
+    "axes": [
+      "enquete",
+      "social"
+    ]
   }
 ]

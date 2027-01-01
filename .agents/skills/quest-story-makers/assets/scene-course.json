@@ -1,0 +1,37 @@
+{
+  "id": "course",
+  "titre": "Dans ma roue",
+  "role": "Dernière relayeuse",
+  "lieu": "Virage",
+  "amorce": "À la cloche du dernier tour, le favori prend le large. Une roue saute à chaque latte dans le peloton de tête.",
+  "indices": [
+    "Une main se tend à la sortie du virage.",
+    "Un pneu laisse une marque noire discontinue."
+  ],
+  "noms": [
+    "Inès"
+  ],
+  "obstacle": "La transmission doit se faire au contact. À l’extérieur du virage, l’aspiration profite aussi à l’équipe rivale.",
+  "regles": {
+    "relais": "au contact"
+  },
+  "absence": "Le favori s’envole et gagne la dernière manche.",
+  "voies": [
+    {
+      "id": "abri",
+      "geste": "aspirer",
+      "texte": "Garder la corde et prendre la roue du favori avant de déboîter dans la dernière ligne droite.",
+      "vers": "Ligne",
+      "effet": "Tu conserves ta vitesse. Le peloton te ferme le passage jusqu’à la dernière latte.",
+      "retour": "Le favori demande à rouler avec toi sur l’anneau d’entraînement."
+    },
+    {
+      "id": "main",
+      "geste": "relayer",
+      "texte": "Sortir dans le vent et saisir la main d’Inès avant le prochain soubresaut.",
+      "vers": "Ligne",
+      "effet": "Elle te lance dans la ligne droite et peut quitter la piste avant de casser sa roue.",
+      "retour": "Au départ de la revanche, elle prend le premier relais sur la même roue réparée."
+    }
+  ]
+}

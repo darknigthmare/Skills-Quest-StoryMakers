@@ -1,0 +1,534 @@
+{
+  "titre": "La dernière mue",
+  "ouverture": "Le vent gonfle une mue abandonnée au-dessus des falaises. De face, on dirait un rapace en piqué. Un pied pris dans les fils de soie, la jeune Lio se balance sous la peau vide. Ta nacelle est la seule assez proche pour la décrocher. À la quatrième rafale, le câble cassera. En bas, Sève garde le filet de réception. Son frère Odran, ton rival à la course, longe la falaise à contre-jour.",
+  "limite": 4,
+  "faits": [
+    "approche",
+    "sous_la_mue",
+    "a_portee",
+    "filet",
+    "volet",
+    "enveloppe_ouverte",
+    "partenaire",
+    "derniere_rafale",
+    "atterrissage",
+    "cable_tranche",
+    "vol_double",
+    "emporte"
+  ],
+  "debut": [
+    "approche"
+  ],
+  "indices": {
+    "pouls": "Trois chocs irréguliers d’un petit pied",
+    "silhouette": "Ombre aux ailes déployées",
+    "danger": "Un appel long, signe d’un rapace",
+    "coque": "La lumière traverse une fente de la mue",
+    "rectificatif": "Deux notes descendantes annulent l’alerte",
+    "invitation": "Le bout bleu tendu entre deux nacelles",
+    "rebond": "Le filet porte deux poids distincts",
+    "main": "Les mains de Lio serrent la barre du second pilote",
+    "rupture": "Deux mousquetons frappent le rail puis le câble cède",
+    "vibration": "Une vibration brusque au bord de la passerelle"
+  },
+  "canaux": {
+    "rail": "vibrations du rail",
+    "vue": "contre-jour dans le col",
+    "corne": "corne de brume"
+  },
+  "cultures": {
+    "apprentis": {
+      "nom": "Maison des nacelles",
+      "origine": "Coutume locale fictive des falaises de Lisse",
+      "usage": "Qui porte secours transmet son art à la relève. La mue d’un enfant appartient à l’enfant.",
+      "interdits": [
+        "commerce_de_mue"
+      ]
+    }
+  },
+  "materiel": {
+    "couteau": 1,
+    "longe": 1
+  },
+  "acteurs": {
+    "seve": {
+      "nom": "Sève",
+      "espece": "Porcelaine des falaises",
+      "culture": "apprentis",
+      "role": "Gardienne aveugle du filet sous la passerelle",
+      "interpretation": "Sève a déjà perdu un élève. Pour elle, transmettre commence par ramener chaque petit au sol.",
+      "but": "Abriter la couvée sans laisser une enfant suspendue.",
+      "sens": [
+        "rail",
+        "corne"
+      ],
+      "reserve": 3,
+      "valeurs": {
+        "proteger": 4,
+        "prudence": 2
+      },
+      "refus": [
+        "medaille"
+      ],
+      "actions": {
+        "tendre": {
+          "titre": "Tendre le filet",
+          "raison": "Elle reconnaît la cadence d’un petit pris dans les fils, sans pouvoir en deviner le nom.",
+          "si": [
+            "pouls"
+          ],
+          "poids": {
+            "proteger": 2
+          },
+          "cout": 1,
+          "ajoute": [
+            "filet"
+          ],
+          "texte": "Sous la nacelle, les mailles du grand filet se tendent."
+        },
+        "couvrir": {
+          "titre": "Fermer le volet par précaution",
+          "raison": "La gardienne choisit d’abriter les plus jeunes sous les planches. Elle ignore encore la cause des vibrations.",
+          "si": [
+            "vibration"
+          ],
+          "poids": {
+            "prudence": 2
+          },
+          "cout": 1,
+          "ajoute": [
+            "volet"
+          ],
+          "texte": "Sève sent le rail vibrer. Elle couvre le filet d’un volet de bois pour abriter les petits."
+        },
+        "barrer": {
+          "titre": "Couvrir la couvée",
+          "raison": "Sève connaît le signal de son frère et ignore ce qui produit l’ombre.",
+          "si": [
+            "danger"
+          ],
+          "sauf": [
+            "rectificatif"
+          ],
+          "poids": {
+            "prudence": 5
+          },
+          "cout": 1,
+          "ajoute": [
+            "volet"
+          ],
+          "retire": [
+            "filet"
+          ],
+          "texte": "La corne résonne sur la passerelle. Sève rabat un toit de planches sur le filet."
+        },
+        "rouvrir": {
+          "titre": "Rouvrir le filet",
+          "raison": "La seconde sonnerie d’Odran dément la première. La couvée ne risque plus une attaque.",
+          "si": [
+            "danger",
+            "rectificatif"
+          ],
+          "poids": {
+            "proteger": 3
+          },
+          "cout": 2,
+          "retire": [
+            "volet"
+          ],
+          "ajoute": [
+            "filet"
+          ],
+          "texte": "Deux notes tombent sur la passerelle. Les planches s’écartent et le filet reprend le vent."
+        }
+      }
+    },
+    "odran": {
+      "nom": "Odran",
+      "espece": "Porcelaine des falaises",
+      "culture": "apprentis",
+      "role": "Pilote concurrent et frère de Sève",
+      "interpretation": "Il protège les apprentis à sa façon. Dans sa nacelle, c’est le plus jeune qui tient la barre.",
+      "but": "Prendre la tête de la course, quitte à partager l’arrivée avec une apprentie.",
+      "sens": [
+        "vue"
+      ],
+      "reserve": 3,
+      "valeurs": {
+        "audace": 4,
+        "famille": 3
+      },
+      "actions": {
+        "alerter": {
+          "titre": "Sonner l’alarme",
+          "raison": "À cette distance, il confond les nervures de l’enveloppe éclairée avec les ailes d’un rapace.",
+          "si": [
+            "silhouette"
+          ],
+          "sauf": [
+            "coque"
+          ],
+          "poids": {
+            "famille": 3
+          },
+          "cout": 1,
+          "signaux": [
+            {
+              "indice": "danger",
+              "canal": "corne"
+            }
+          ],
+          "texte": "Sur l’autre versant, Odran lève sa corne et souffle une note longue."
+        },
+        "detromper": {
+          "titre": "Rectifier l’alarme",
+          "raison": "La fente révèle la peau vide. Il sait que son premier appel va condamner le filet.",
+          "si": [
+            "coque",
+            "silhouette"
+          ],
+          "poids": {
+            "famille": 4
+          },
+          "cout": 1,
+          "signaux": [
+            {
+              "indice": "rectificatif",
+              "canal": "corne"
+            }
+          ],
+          "texte": "Odran baisse le nez de sa nacelle pour voir à travers la déchirure. Deux notes brèves se perdent dans la rafale."
+        },
+        "hisser": {
+          "titre": "Accepter la longe",
+          "raison": "Odran reconnaît le bout bleu. À Lisse, deux nacelles attachées sont classées sous le nom du pilote de tête.",
+          "si": [
+            "invitation"
+          ],
+          "poids": {
+            "audace": 2
+          },
+          "cout": 2,
+          "ajoute": [
+            "partenaire"
+          ],
+          "texte": "Odran attrape le bout bleu. Il te fait signe de passer derrière son sillage."
+        },
+        "eviter": {
+          "titre": "Couper la route au second pilote",
+          "raison": "Il pense toujours qu’un rapace suit la nacelle. Il préfère protéger sa sœur et garder la tête plutôt que risquer un attelage.",
+          "si": [
+            "silhouette",
+            "invitation"
+          ],
+          "sauf": [
+            "coque"
+          ],
+          "poids": {
+            "famille": 4
+          },
+          "cout": 1,
+          "texte": "Odran rentre ses bras. Son sillage te repousse hors de la ligne de course. La longe bat dans le vide."
+        }
+      }
+    }
+  },
+  "gestes": {
+    "sonder": {
+      "titre": "Appuyer un patin contre le rail sous les pieds de Lio.",
+      "texte": "Le rail sous ta semelle transmet trois petits coups, puis un autre, trop tôt. Lio cherche encore un appui.",
+      "si": [
+        "approche"
+      ],
+      "retire": [
+        "approche"
+      ],
+      "ajoute": [
+        "sous_la_mue"
+      ],
+      "signaux": [
+        {
+          "indice": "pouls",
+          "canal": "rail",
+          "duree": 1
+        },
+        {
+          "indice": "vibration",
+          "canal": "rail",
+          "duree": 1
+        }
+      ]
+    },
+    "eclairer": {
+      "titre": "Éclairer les fils avec le projecteur de course.",
+      "texte": "Le faisceau trouve le nœud à la cheville de Lio. Sur la paroi d’en face, une ombre immense déploie ses ailes.",
+      "si": [
+        "approche"
+      ],
+      "retire": [
+        "approche"
+      ],
+      "ajoute": [
+        "sous_la_mue"
+      ],
+      "signaux": [
+        {
+          "indice": "silhouette",
+          "canal": "vue"
+        }
+      ]
+    },
+    "longer": {
+      "titre": "Glisser à ras du rail dans l’ombre de la paroi.",
+      "texte": "La nacelle frôle le rail dans l’ombre. Tu passes sous le nœud. Lio te voit et tend les bras.",
+      "si": [
+        "approche"
+      ],
+      "retire": [
+        "approche"
+      ],
+      "ajoute": [
+        "sous_la_mue"
+      ],
+      "signaux": [
+        {
+          "indice": "vibration",
+          "canal": "rail",
+          "duree": 1
+        }
+      ]
+    },
+    "decrocher": {
+      "titre": "Fendre la mue à la main pour décrocher Lio.",
+      "texte": "La lumière passe par la déchirure. Lio tombe sur la toile de ta nacelle. Le câble se met à gémir sous le poids.",
+      "si": [
+        "sous_la_mue"
+      ],
+      "retire": [
+        "sous_la_mue"
+      ],
+      "ajoute": [
+        "a_portee",
+        "enveloppe_ouverte"
+      ],
+      "signaux": [
+        {
+          "indice": "coque",
+          "canal": "vue"
+        }
+      ]
+    },
+    "tendre": {
+      "titre": "Tendre la longe bleue à ton rival et lui offrir la tête de la course.",
+      "texte": "D’une main tu défais les fils, de l’autre tu lances la longe. Lio s’accroche à ton banc.",
+      "si": [
+        "sous_la_mue"
+      ],
+      "retire": [
+        "sous_la_mue"
+      ],
+      "ajoute": [
+        "a_portee"
+      ],
+      "cout": {
+        "longe": 1
+      },
+      "signaux": [
+        {
+          "indice": "invitation",
+          "canal": "vue",
+          "duree": 1
+        }
+      ]
+    },
+    "rebondir": {
+      "titre": "Plonger dans le filet et jouer du rebond pour gagner le quai.",
+      "texte": "Le filet plie sous vos deux poids et vous relance à hauteur du quai.",
+      "si": [
+        "a_portee",
+        "filet"
+      ],
+      "sauf": [
+        "volet"
+      ],
+      "ajoute": [
+        "atterrissage"
+      ],
+      "signaux": [
+        {
+          "indice": "rebond",
+          "canal": "rail"
+        }
+      ]
+    },
+    "plonger": {
+      "titre": "Trancher le câble et sacrifier la nacelle pour gagner la corniche.",
+      "texte": "Tu coinces vos mousquetons sur le rail de secours et coupes le câble. La nacelle se disloque dans les embruns.",
+      "si": [
+        "a_portee"
+      ],
+      "cout": {
+        "couteau": 1
+      },
+      "ajoute": [
+        "cable_tranche"
+      ],
+      "signaux": [
+        {
+          "indice": "rupture",
+          "canal": "rail"
+        }
+      ]
+    },
+    "partager": {
+      "titre": "Passer Lio dans la nacelle de tête au croisement des voiles.",
+      "texte": "Les deux voiles se frôlent. Tu soulèves Lio, ses doigts attrapent la barre d’Odran.",
+      "si": [
+        "a_portee",
+        "partenaire"
+      ],
+      "ajoute": [
+        "vol_double"
+      ],
+      "signaux": [
+        {
+          "indice": "main",
+          "canal": "vue"
+        }
+      ]
+    },
+    "temporiser": {
+      "titre": "Cabrer la nacelle et attendre une dernière rafale.",
+      "texte": "Tu remontes au ras de la paroi. Le câble s’effiloche. Il ne tiendra plus après la prochaine manœuvre.",
+      "si": [
+        "a_portee"
+      ],
+      "sauf": [
+        "derniere_rafale"
+      ],
+      "ajoute": [
+        "derniere_rafale"
+      ]
+    },
+    "lacher": {
+      "titre": "Lâcher la barre et te rouler autour de Lio pour amortir la chute.",
+      "texte": "La rafale arrache la voile et vous emporte dans les cordages du port.",
+      "si": [
+        "a_portee",
+        "derniere_rafale"
+      ],
+      "ajoute": [
+        "emporte"
+      ]
+    }
+  },
+  "fins": {
+    "quai": {
+      "si": [
+        "atterrissage"
+      ],
+      "texte": "Lio prend ton patin et refait son appel sur le quai. Cette fois, la réponse de Sève arrive sans retard."
+    },
+    "corniche": {
+      "si": [
+        "cable_tranche"
+      ],
+      "texte": "Vous retrouvez le sol. En bas, il ne reste de ta nacelle qu’un pan de toile. Lio le suit des yeux jusqu’à la mer."
+    },
+    "releve": {
+      "si": [
+        "vol_double"
+      ],
+      "texte": "La nacelle d’Odran franchit la ligne la première. La foule cherche le pilote. Debout sur la barre, c’est Lio qui salue."
+    },
+    "derive": {
+      "si": [
+        "emporte"
+      ],
+      "terme": true,
+      "texte": "Les réparateurs vous trouvent suspendus au-dessus des bassins. Lio serre une plume brisée. Le port ferme le col pour le reste de la saison."
+    }
+  },
+  "economie": {
+    "valeurs": {
+      "cle": 3,
+      "atelier": 2,
+      "voile": 4
+    },
+    "plafonds": {
+      "cle": 1,
+      "atelier": 1,
+      "voile": 1
+    },
+    "acquis": {},
+    "stocks": {
+      "seve": {
+        "cle": 1,
+        "atelier": 1
+      },
+      "odran": {
+        "voile": 1
+      }
+    },
+    "budget": 4
+  },
+  "recompenses": {
+    "envol": {
+      "par": "seve",
+      "fins": [
+        "quai"
+      ],
+      "si": [
+        "atterrissage"
+      ],
+      "sauf": [
+        "volet"
+      ],
+      "preuves": [
+        "rebond"
+      ],
+      "nature": "transmission",
+      "motif": "Le double appui sur le filet atteste une arrivée à deux. La gardienne peut confier le matériel d’instruction.",
+      "lot": {
+        "cle": 1
+      },
+      "texte": "Sève te laisse la clé du portique. Au prochain départ, tu pourras entraîner les plus jeunes au rebond."
+    },
+    "chantier": {
+      "par": "seve",
+      "fins": [
+        "corniche"
+      ],
+      "si": [
+        "cable_tranche"
+      ],
+      "preuves": [
+        "rupture"
+      ],
+      "nature": "entraide",
+      "motif": "Sève a senti vos deux attaches puis le câble céder. Elle peut ouvrir le chantier, sans financer une nacelle entière.",
+      "lot": {
+        "atelier": 1
+      },
+      "texte": "Sève t’ouvre son atelier de nuit pour reconstruire ta nacelle."
+    },
+    "tandem": {
+      "par": "odran",
+      "fins": [
+        "releve"
+      ],
+      "si": [
+        "partenaire"
+      ],
+      "preuves": [
+        "main"
+      ],
+      "nature": "transmission",
+      "motif": "Odran a vu Lio tenir la barre. Il transmet à son partenaire la voile à double commande de ses débuts.",
+      "lot": {
+        "voile": 1
+      },
+      "texte": "Odran te passe sa voile d’école. Au prochain vol, Lio pourra tenir la seconde commande."
+    }
+  }
+}

@@ -3,7 +3,7 @@ name: quest-story-makers
 description: Concevoir, écrire, auditer, réécrire et intégrer les quêtes, missions, campagnes, arcs de personnages, dialogues, enquêtes et événements procéduraux de jeux vidéo. Utiliser pour un scénario de jeu, une bible narrative, du quest design ou du game writing, des choix et conséquences, des missions FedEx, des objectifs répétitifs, des PNJ peu crédibles, une incohérence de lore, un récit environnemental ou une mission à rendre diégétique et jouable. Convient aux jeux linéaires, émergents, solo et coop. Ne pas déclencher pour une simple tâche technique sans portée narrative.
 ---
 
-# Skills-Quest&StoryMakers · V6
+# Skills-Quest&StoryMakers · V7
 
 ## Chercher d’abord ce qui donne envie de jouer
 
@@ -18,7 +18,17 @@ Partir d’une action qu’on aurait plaisir à tenter, d’un risque qu’on ch
 
 Les [250 archétypes](references/archetypes.md) fournissent les verbes à tester. Choisir une situation réellement jouable, éventuellement deux si la première transforme la seconde. Pour une commande précise, filtrer via `python scripts/atelier.py --verbe piloter`. Pour une mission existante, vérifier les dix axes du [laboratoire](references/laboratoire.md) et confronter le résultat au contenu avant de réécrire. Un formulaire rempli n’est pas une preuve d’intérêt.
 
-Pour filtrer les exemples, utiliser la table ou, dans une copie locale du skill, `python scripts/corpus.py --tag fedex`, `--tag infiltration`, `--jeu "Death Stranding"` ou `--id M03 M11 M24`. Pour une comparaison interactive locale, `python scripts/atlas.py atelier.html` exporte les cas, les archétypes, les diagnostics et trois récits interactifs et la régie de campagne. Ne pas prétendre avoir consulté le corpus si la ressource manque.
+Pour filtrer les exemples, utiliser la table ou, dans une copie locale du skill, `python scripts/corpus.py --tag fedex`, `--tag infiltration`, `--jeu "Death Stranding"` ou `--id M03 M11 M24`. Pour une comparaison interactive locale, `python scripts/atlas.py atelier.html` exporte les cas, les archétypes, les diagnostics, les récits jouables et la régie de campagne. Ne pas prétendre avoir consulté le corpus si la ressource manque.
+
+## Travailler dans l’univers de l’équipe
+
+Appliquer [la méthode publique](references/public.md) à tout jeu, moteur, projet sans code ou jeu de table. Répondre dans la langue souhaitée par l’équipe. Ne présumer ni licence, ni architecture, ni vocabulaire propre à un projet antérieur. Pour une simple proposition, utiliser ces contrôles mentalement, puis raconter la situation. Pour un lot, une intégration ou un audit, les vérifier sur les sources disponibles.
+
+1. Lire [les règles, les gestes et la carte](references/univers.md). Dans une copie locale du guide, `python scripts/conseiller.py CHEMIN_DU_JEU` rapproche les indices du projet et les références. Sinon, identifier manuellement les mêmes preuves. Un choix de genre fourni par l’équipe prime sur l’orientation automatique. Séparer règles de la campagne, usages contestables d’un groupe, état de sauvegarde et capacités réellement exécutables. Une source contradictoire exige une variante explicite ou la suspension du seul élément concerné.
+2. Choisir les [repères spécialisés](references/reperes.md) par rôle, mode et geste. Pour un genre absent, décrire la décision et proposer un cas local. Transférer le principe, jamais les noms, la carte ou les lois du modèle. Composer la mission avec les moyens et les coûts propres au projet.
+3. Vérifier ce que chaque personnage veut, perçoit ou ignore et quand le message peut arriver. Pour les antagonistes, le groupe ou les récompenses, appliquer [le modèle de réaction](references/acteurs.md). Donner à deux individus d’un même groupe des raisons crédibles de ne pas réagir pareil. Distinguer interdiction absolue, faute de mission et conséquence sociale.
+4. Mettre la scène à l’épreuve. Échanger les noms et le lieu avec une autre mission. Si tout fonctionne encore, rendre une décision dépendante du monde. Retirer un acquis, bloquer un trajet, déplacer la date et examiner la conséquence de l’inaction. Un comptage ne se justifie que si sa disparition change une décision, une déduction ou une contrainte concrète. Les [contrôles de singularité](scripts/singularite.py) aident à examiner les propositions écrites.
+5. Pour plusieurs jeux, employer [les contrôles de lot](scripts/projets.py) sur des chemins locaux fournis. Rendre un bilan centré sur les écarts. Garder bibles, profils, traces et données privées hors du dépôt partagé. Séparer le résultat statique, le parcours simulé et l’observation d’une vraie partie.
 
 ## Partir du jeu réel
 
@@ -29,7 +39,7 @@ Pour filtrer les exemples, utiliser la table ou, dans une copie locale du skill,
 
 ## Concevoir et essayer une mission
 
-- **Ancrer la proposition.** Pour un projet existant, utiliser [le guide de terrain](references/studio.md) et, si une copie locale est disponible, `python scripts/ancrage.py CHEMIN_DU_JEU`. Lire les indices dans leurs fichiers. Le rapprochement avec une des huit orientations reste une hypothèse. Contrôler le rôle, les capacités et les interdits du jeu avant de la retenir.
+- **Ancrer la proposition.** Pour un projet existant, utiliser [le guide de terrain](references/studio.md) et, si une copie locale est disponible, `python scripts/ancrage.py CHEMIN_DU_JEU`. Lire les indices dans leurs fichiers. Le rapprochement avec une des vingt orientations reste une hypothèse. Contrôler le rôle, les capacités et les interdits du jeu avant de la retenir.
 - **Écarter les corvées.** Pour chercher un geste transposable, consulter les [cent missions originales](references/studio.md) ou `python scripts/repertoire.py --famille Livraisons`. Demander ce que le joueur décide, anticipe, découvre ou maîtrise pendant le trajet. Faire disparaître les quotas et le comptage sans effet. Un dénombrement est pertinent quand il permet réellement de déduire une solution, de gérer une ressource ou de mettre un plan à l’épreuve. Si le besoin tient en une interaction, la laisser courte.
 - **Faire lire le monde.** Fournir deux signes de provenance distincte pour un objectif difficile à trouver, éprouver chaque signe seul et préserver les aides d’accessibilité. Vérifier le retour au lieu, la reprise après erreur et l’effet d’un départ sans intervention. Si le relief modifie les choix, faire l’[aller-retour avec Level Design Master](references/passerelle.md) sur le plan réel et fermer une liaison à la fois.
 - **Simuler selon le besoin.** Pour un mystère, éprouver les [preuves et contre-hypothèses](references/instruction.md) dans plusieurs ordres et après perte d’un indice. Pour une initiative libre ou un ordre à une équipe, suivre [la chaîne des réactions](references/initiatives.md) jusqu’au retour des personnages. Pour une campagne, contrôler [les émotions visées et les acquis](references/finale.md), y compris l’arrivée sans les détours facultatifs.

@@ -18,7 +18,7 @@ def verifier(browser, fichier, tmp):
         page.on("pageerror",lambda e:erreurs.append(str(e)))
         page.on("request",lambda r:erreurs.append("Réseau") if r.url.startswith(("http:","https:")) else None)
         page.set_default_timeout(3700)
-        page.goto(fichier.resolve().as_uri())
+        page.goto(fichier.resolve().as_uri()+"#v6")
         return page
 
     def clic(*ids):

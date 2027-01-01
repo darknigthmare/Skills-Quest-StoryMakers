@@ -1,15 +1,75 @@
-# Quest & StoryMakers · V6
+# Quest & StoryMakers · V7
 
 **Qu’est-ce que le joueur aura envie d’essayer ?** Une quête peut respecter le lore, avoir des dialogues soignés et rester une corvée. Ce skill pour Codex et Claude Code part de ce que le joueur peut faire, puis construit les personnages, la progression et les conséquences autour de cette expérience.
 
 [Guide principal](.agents/skills/quest-story-makers/SKILL.md) · [Corpus de 5 070 cas](.agents/skills/quest-story-makers/references/corpus.md) · [Test du joueur](.agents/skills/quest-story-makers/references/selection.md) · [Relais GitHub](distribution/quest-story-makers/SKILL.md)
 
+## V7 · Partir de n’importe quel projet
+
+**Une alerte arrive trop tard.** Au-dessus d’une falaise, une nacelle de course passe sous une immense aile. Un enfant est pris dans les fils. Ton projecteur te permet de voir où couper. Pour le pilote d’en face, il projette l’ombre d’un rapace sur toute la paroi. Son signal d’alerte atteindra la gardienne du filet au prochain tour. Est-ce encore une bonne idée d’éclairer la scène ?
+
+[Premiers pas et formats, avec résumé en anglais](.agents/skills/quest-story-makers/references/public.md) · [Lire un univers](.agents/skills/quest-story-makers/references/univers.md) · [Acteurs et récompenses](.agents/skills/quest-story-makers/references/acteurs.md) · [Genres et sources](.agents/skills/quest-story-makers/references/reperes.md)
+
+### Essayer sans importer un jeu
+
+Depuis la racine d’une copie du dépôt, utiliser Python 3.9 ou plus récent avec la bibliothèque standard. Ouvrir le fichier HTML créé. Les vérifications facultatives dans un navigateur demandent aussi Playwright et Chromium ou Chrome.
+
+```sh
+python .agents/skills/quest-story-makers/scripts/atlas.py Quest-StoryMakers-Atlas-V7.html
+python .agents/skills/quest-story-makers/scripts/projets.py --manifeste .agents/skills/quest-story-makers/assets/banc-essai.json
+```
+
+- **La dernière mue** met en scène deux décisions différentes devant le même incident. Déplier les perceptions pour comprendre les réactions. Le modèle propose 27 parcours et quatre issues.
+- **Tester une scène** permet de retirer une ressource ou de modifier l’heure, de constater les voies perdues et d’exporter les profils et les scènes. Trois jeux fictifs couvrent 20 configurations.
+- **Genres et références** ajoute 48 études sur 39 jeux, 45 adresses de référence et 27 axes croisés, du raid au métier simulé. Les titres peuvent également figurer dans le corpus général.
+
+### Travailler avec un jeu existant
+
+Remplacer `../mon-jeu` par une racine locale. Les lecteurs traitent du texte et du code comme des données. Ils n’installent rien dans le jeu.
+
+```sh
+python .agents/skills/quest-story-makers/scripts/conseiller.py ../mon-jeu
+python .agents/skills/quest-story-makers/scripts/univers.py ../mon-jeu --synthese
+python .agents/skills/quest-story-makers/scripts/reperes.py --genre traque
+python install.py --user --dry-run
+```
+
+Le dernier appel prévisualise l’installation pour le compte local. Lancer `python install.py --user` pour poser les relais Codex et Claude Code une seule fois. À chaque nouvelle tâche, ils consultent la version centrale, en gardant la même révision pour toute la tâche. Dans une copie hors ligne, mettre à jour le dépôt puis régénérer les exports quand on souhaite la nouvelle version. Un projet utilisant un relais existant ne demande aucune recopie.
+
+| Besoin | Fonctionnement |
+| --- | --- |
+| 1. Lore et continuité | Distinguer une règle déclarée, une proposition, un témoignage et une contradiction chronologique. |
+| 2. Capacités | Rapprocher entrée et implémentation ou utiliser une confirmation explicite. Une fonction interne seule reste à vérifier. |
+| 3. Géographie | Vérifier les liaisons, verrouillages, ressources consommées et retours avant de proposer un détour. |
+| 4. Culture | Individualiser valeurs, responsabilités, intérêts et exceptions, même à rang identique. |
+| 5. Références | Comparer des décisions de jeu avec leurs sources, limites et pistes de transposition. |
+| 6. Remplissage | Masquer les noms, comparer les effets et examiner ce qui reste après suppression de la prime. |
+| 7. Adversaires | Suivre leurs observations, délais, souvenirs et décisions sans connaissance omnisciente. |
+| 8. Récompenses | Contrôler légitimité, preuves, stocks, plafonds et versements antérieurs. |
+| 9. Genres | Ajouter une famille ou des cas locaux sans modifier les références des autres équipes. |
+| 10. Essais | Tester un ensemble de jeux ou de variantes avec un manifeste local et des attentes explicites. |
+
+Une orientation est une hypothèse. Si un projet n’entre dans aucune des vingt orientations, utiliser les gestes confirmés et le genre indiqué par l’équipe. Les profils et tests privés restent locaux. Le code de lecture statique ne remplace ni l’intégration moteur ni un essai avec des joueurs.
+
+**English.** Start with [the practical guide](.agents/skills/quest-story-makers/references/public.md). The reader works locally with project folders, source files and explicit JSON profiles. Use your own project terms, genre and language. The bundled user interface is in French.
+
+### Vérifier une révision
+
+```sh
+python -B -m unittest discover -s tests
+python .agents/skills/quest-story-makers/scripts/essai_pupitre.py Quest-StoryMakers-Atlas-V7.html
+python .agents/skills/quest-story-makers/scripts/essai_studio.py Quest-StoryMakers-Atlas-V7.html
+python .agents/skills/quest-story-makers/scripts/essai_regie.py --atlas Quest-StoryMakers-Atlas-V7.html
+```
+
 ## V6 · Les Détroits de verre
+
+Dans l’Atlas actuel, sélectionner **Les Détroits de verre** ou **100 originales** pour ouvrir les scènes de la V6.
 
 **Une seule charge de chaleur.** Au sommet du phare, les ailes du dernier planeur sont couvertes de givre. Sous tes pieds, des ouvriers frappent sur un treuil bloqué dans la glace. Tu peux éclairer l’un ou l’autre. Quand le convoi reviendra dans la baie, il aura une carte des récifs ou une brèche dans la digue.
 
 ```sh
-python .agents/skills/quest-story-makers/scripts/atlas.py Quest-StoryMakers-Atlas-V6.html
+python .agents/skills/quest-story-makers/scripts/atlas.py Detroits.html
 ```
 
 Ouvrir le fichier généré dans un navigateur. Les trois épisodes se jouent hors ligne, au clavier, à la souris ou au toucher. **100 originales** donne accès aux lectures interactives. **Corpus** ouvre les analyses de jeux publiés. Python 3.9 ou plus récent suffit pour créer le fichier. Les vérifications automatiques dans un navigateur demandent aussi Playwright.
@@ -39,7 +99,7 @@ python .agents/skills/quest-story-makers/scripts/finale.py --profil direct --jou
 
 ```sh
 python -B -m unittest discover -s tests
-python .agents/skills/quest-story-makers/scripts/essai_studio.py Quest-StoryMakers-Atlas-V6.html
+python .agents/skills/quest-story-makers/scripts/essai_studio.py Detroits.html
 ```
 
 La vérification hors ligne rejoue dix traversées, les deux retours des cent fiches et le cas où l’on poursuit sa route. Le [protocole de test](.agents/skills/quest-story-makers/references/studio.md) précise les limites de ces essais et la façon de recueillir les observations de vrais joueurs. L’Atlas exporté est un instantané. Le relais GitHub continue de lire la dernière révision centrale à chaque nouvelle activation.

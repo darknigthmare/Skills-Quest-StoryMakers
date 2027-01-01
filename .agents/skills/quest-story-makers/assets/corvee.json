@@ -1,0 +1,21 @@
+{
+  "id": "bruit",
+  "titre": "Les dalles",
+  "role": "Apprentie",
+  "lieu": "Cour",
+  "amorce": "Le concierge demande un service.",
+  "indices": [
+    "Il montre la cour."
+  ],
+  "obstacle": "Le sol est grand.",
+  "absence": "Il attend.",
+  "voies": [
+    {
+      "id": "total",
+      "geste": "compter",
+      "texte": "Compter les dalles de la cour.",
+      "effet": "100 crédits",
+      "retour": "20 XP"
+    }
+  ]
+}

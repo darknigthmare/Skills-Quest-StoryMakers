@@ -1,0 +1,56 @@
+{
+  "id": "echo",
+  "titre": "La note de trop",
+  "role": "Accordeuse",
+  "lieu": "Corbeille",
+  "amorce": "Ton frère joue ce soir sous un faux nom. Quand il quitte le piano, une dernière note retentit dans sa loge. Le garde sort sa clé.",
+  "indices": [
+    "Une corde vibre seule dans la fosse.",
+    "Le garde compte les secondes sur sa montre avant de se retourner."
+  ],
+  "obstacle": "La salle renvoie chaque son sept secondes plus tard. Le garde connaît le délai. Il ne se déplacera qu’en entendant une note qui ne devrait pas être là.",
+  "regles": {
+    "echo": "sept secondes"
+  },
+  "apres": [
+    "salle_ouverte"
+  ],
+  "avant": [
+    "fin_du_bal"
+  ],
+  "absence": "Le garde attend la fin du bal et accompagne le pianiste jusqu’au poste.",
+  "noms": [
+    "le pianiste",
+    "le garde"
+  ],
+  "voies": [
+    {
+      "id": "contretemps",
+      "geste": "frapper",
+      "texte": "Frapper une seconde touche juste avant le retour de la première note, puis descendre dans la fosse.",
+      "vers": "Loge",
+      "effet": "Le garde suit l’accord impossible jusqu’au piano. Ton frère sort encore maquillé.",
+      "retour": "La nuit suivante, le garde revient avec un second veilleur."
+    },
+    {
+      "id": "poulie",
+      "geste": "glisser",
+      "texte": "Faire glisser la corde depuis les combles pour l’extraire par la trappe de scène.",
+      "vers": "Combles",
+      "requiert": [
+        "corde"
+      ],
+      "effet": "Le piano continue de jouer sous les doigts du remplaçant. La loge reste fermée.",
+      "retour": "Les machinistes ont gardé la corde pour ouvrir une voie entre les cintres."
+    },
+    {
+      "id": "unisson",
+      "geste": "accorder",
+      "texte": "Poser le diapason sur la cloison et entretenir la note jusqu’à couvrir le verrou.",
+      "vers": "Loge",
+      "retour_requis": true,
+      "effet": "Dans la loge, le pianiste pousse le verrou au moment où le bois vibre.",
+      "retour": "Ton frère rejoue l’accord à ton arrivée en signe de reconnaissance."
+    }
+  ]
+}

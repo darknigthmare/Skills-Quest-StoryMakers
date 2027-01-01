@@ -1,0 +1,130 @@
+{
+  "projets": [
+    {
+      "racine": ".",
+      "sources": [
+        "profil-oreille.json"
+      ],
+      "attendus": {
+        "statut": "lu",
+        "lus": 1,
+        "lieux": 4
+      },
+      "sondes": [
+        {
+          "besoin": {
+            "actions": [
+              "frapper"
+            ]
+          },
+          "attendu": "à vérifier"
+        },
+        {
+          "besoin": {
+            "depart": "Corbeille",
+            "arrivee": "Combles",
+            "acquis": []
+          },
+          "attendu": "incompatible"
+        },
+        {
+          "besoin": {
+            "depart": "Corbeille",
+            "arrivee": "Combles",
+            "acquis": [
+              "corde"
+            ],
+            "retour": true
+          },
+          "attendu": "compatible"
+        },
+        {
+          "besoin": {
+            "apres": [
+              "salle_ouverte"
+            ],
+            "avant": [
+              "fin_du_bal"
+            ],
+            "acquis": [
+              "salle_ouverte",
+              "fin_du_bal"
+            ]
+          },
+          "attendu": "incompatible"
+        }
+      ]
+    },
+    {
+      "racine": ".",
+      "sources": [
+        "profil-cuisine.json"
+      ],
+      "attendus": {
+        "statut": "lu",
+        "lus": 1,
+        "lieux": 3
+      },
+      "sondes": [
+        {
+          "besoin": {
+            "depart": "Cuisine",
+            "arrivee": "Office",
+            "acquis": [
+              "glace"
+            ]
+          },
+          "attendu": "compatible"
+        },
+        {
+          "besoin": {
+            "depart": "Cuisine",
+            "arrivee": "Office",
+            "acquis": [
+              "glace"
+            ],
+            "retour": true
+          },
+          "attendu": "incompatible"
+        }
+      ]
+    },
+    {
+      "racine": ".",
+      "sources": [
+        "profil-course.json"
+      ],
+      "attendus": {
+        "statut": "lu",
+        "lus": 1,
+        "lieux": 2
+      },
+      "sondes": [
+        {
+          "besoin": {
+            "actions": [
+              "raccourcir"
+            ]
+          },
+          "attendu": "incompatible"
+        },
+        {
+          "besoin": {
+            "regles": {
+              "relais": "à distance"
+            }
+          },
+          "attendu": "incompatible"
+        },
+        {
+          "besoin": {
+            "regles": {
+              "relais": "au contact"
+            }
+          },
+          "attendu": "compatible"
+        }
+      ]
+    }
+  ]
+}

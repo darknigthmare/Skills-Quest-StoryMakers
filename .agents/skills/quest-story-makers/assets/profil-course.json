@@ -1,0 +1,32 @@
+{
+  "titre": "Le dernier vélodrome",
+  "regles": {
+    "relais": "au contact"
+  },
+  "actions": {
+    "aspirer": {
+      "confirme": true
+    },
+    "relayer": {
+      "confirme": true,
+      "requiert": [
+        "coéquipière"
+      ]
+    },
+    "raccourcir": {
+      "interdit": true
+    }
+  },
+  "carte": {
+    "lieux": [
+      "Virage",
+      "Ligne"
+    ],
+    "liaisons": [
+      {
+        "de": "Virage",
+        "vers": "Ligne"
+      }
+    ]
+  }
+}
