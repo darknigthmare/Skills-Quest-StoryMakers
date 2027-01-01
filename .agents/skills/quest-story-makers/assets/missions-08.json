@@ -1,0 +1,412 @@
+[
+  {
+    "id": "Q071",
+    "titre": "Le pont des cocottes",
+    "univers": "La Confédération des cuisines",
+    "role": "Arbitre de quartier",
+    "lieu": "Quai partagé des deux halles",
+    "condition": "Les boulangers et les marmitons revendiquent la même heure de passage sur un pont à bascule. On pousse déjà les chariots face à face.",
+    "signal": "Les roues font bouger le tablier comme une balançoire géante.",
+    "alternative": "Les enfants installés sur les marches prennent les paris en parts de tarte.",
+    "pnj": "Sana, cheffe de la halle basse, veut servir les dockers avant le départ des navires tout en préservant le jour de repos des porteurs.",
+    "replique": "Le dernier qui m’a parlé de priorité est reparti avec sa soupe dans le chapeau.",
+    "geste": "Prendre la tête d’un convoi et équilibrer la bascule avec les marchandises de l’autre camp pendant la traversée.",
+    "obstacle": "Descendre avant l’autre convoi ferait basculer le pont sous ses chariots.",
+    "voies": [
+      {
+        "action": "Marier une charrette de pain avec une marmite et les amarrer au câble du pont.",
+        "effet": "Les deux charges passent ensemble et les équipes se partagent les poignées.",
+        "retour": "Les halles vendent aux dockers un plat de soupe servi dans une miche creusée."
+      },
+      {
+        "action": "Louer le pont aux enfants comme piste de course et placer les halles aux deux arrivées.",
+        "effet": "La course distribue les chariots sur chaque rive à mesure que le pont bascule.",
+        "retour": "La guilde remplace un jour de livraison par une fête dont les bénéfices paient les porteurs."
+      }
+    ],
+    "echec": {
+      "cause": "Une marmite renversée bloque le milieu du pont.",
+      "reprise": "Faire asseoir les clients sur les garde-corps et transformer le tablier en longue table.",
+      "trace": "La première table du quartier garde la marque circulaire de la marmite."
+    },
+    "absence": "Le passeur impose ses tarifs pour le transport en barque et les deux halles s’unissent contre lui.",
+    "emotion": "Comédie sociale",
+    "besoins": [
+      "Pont soumis aux charges roulantes",
+      "Convois capables de se mettre en paire"
+    ],
+    "tests": [
+      "Arriver du côté des boulangers avec un chariot déjà vide.",
+      "Faire descendre une équipe avant l’autre et proposer le repas sur place."
+    ]
+  },
+  {
+    "id": "Q072",
+    "titre": "Le droit de ne pas chanter",
+    "univers": "La République des voix",
+    "role": "Délégué des ateliers",
+    "lieu": "Tribune des choristes",
+    "condition": "L’assemblée valide les lois en chantant un accord commun. Les ouvriers du métal, privés de voix par le travail, refusent de quitter la tribune.",
+    "signal": "Le même vers recommence depuis l’aube sans que le drapeau ne se lève.",
+    "alternative": "Au pied de l’escalier, un marteau reproduit la partie manquante sur les marches.",
+    "pnj": "Lio, ancien soliste des fonderies, veut que ses collègues gardent le droit de voter eux-mêmes.",
+    "replique": "Si tu chantes à ma place aujourd’hui, demain c’est toi qui décideras quand on se tait.",
+    "geste": "Mener un vote où chaque atelier doit pouvoir changer sa réponse jusqu’au dernier signe du chef de chœur.",
+    "obstacle": "Les sièges de la tribune transmettent les vibrations mais le pupitre officiel repose sur une dalle isolée.",
+    "voies": [
+      {
+        "action": "Déplacer le pupitre sur la passerelle métallique et laisser Lio battre sa réponse.",
+        "effet": "Les délégués sentent les abstentions dans leurs pieds et la motion est réexaminée.",
+        "retour": "Les enfants du quartier apprennent désormais à voter avec les mains autant qu’avec la voix."
+      },
+      {
+        "action": "Distribuer les bannières de cérémonie et faire reprendre le vote par gestes depuis les balcons.",
+        "effet": "Tout le monde voit qui soutient la loi, au prix de l’anonymat habituel du chœur.",
+        "retour": "Les ateliers réclament des paravents pour le prochain scrutin et commandent une scène mobile."
+      }
+    ],
+    "echec": {
+      "cause": "Le chef prononce la clôture avant l’entrée de Lio.",
+      "reprise": "Faire retentir le droit de rappel dans la rue et engager une seconde séance ouverte.",
+      "trace": "On distingue encore deux signatures de président au bas de la même loi."
+    },
+    "absence": "Les ouvriers cessent de frapper les pièces de monnaie jusqu’à la convocation d’une nouvelle assemblée.",
+    "emotion": "Dignité",
+    "besoins": [
+      "Appuis vibrants traduits en gestes",
+      "Scrutin dont chaque groupe peut changer l’état"
+    ],
+    "tests": [
+      "Défendre l’abstention sans forcer une victoire.",
+      "Jouer sans retour sonore et confirmer le vote depuis le pupitre."
+    ]
+  },
+  {
+    "id": "Q073",
+    "titre": "Le sauf-conduit des morts",
+    "univers": "Les Bastions de corail",
+    "role": "Porte-drapeau de trêve",
+    "lieu": "Passe du Reflux",
+    "condition": "Deux flottes cessent le combat pour rendre leurs disparus à leurs familles. Un marin réapparaît vivant sous la bannière des morts.",
+    "signal": "Une main enroule le cordage d’un linceul suivant le nœud des veilleurs.",
+    "alternative": "La vigie de la flotte ennemie signale la présence de son frère et demande le silence.",
+    "pnj": "Mare, émissaire des récifs, veut éviter que le retour d’un vivant annule l’immunité du convoi funéraire.",
+    "replique": "Il s’est réveillé au pire moment. Je lui ai déjà dit que j’en étais heureuse.",
+    "geste": "Conduire le canot cérémoniel entre les lignes et choisir devant quels témoins le marin doit se montrer.",
+    "obstacle": "Les deux amiraux ont juré de laisser passer les morts. Les prisonniers, eux, font l’objet d’un échange distinct.",
+    "voies": [
+      {
+        "action": "Aborder le navire-hôpital sous la bannière des deux médecins.",
+        "effet": "Le marin passe sous leur garde et le convoi poursuit son chemin sans lui.",
+        "retour": "Le bâtiment devient un refuge neutre, même lorsque les flottes reprennent le combat."
+      },
+      {
+        "action": "Faire monter sa sœur à bord et lui laisser annoncer la nouvelle aux deux équipages.",
+        "effet": "Les équipages obtiennent un échange immédiat contre un pêcheur captif.",
+        "retour": "Les familles arment un canot civil pour négocier les prochains retours."
+      }
+    ],
+    "echec": {
+      "cause": "Les gardes reconnaissent un uniforme vivant et ferment la passe.",
+      "reprise": "S’échouer sur le banc neutre avant la marée haute et tenir conseil sur place.",
+      "trace": "Un fanion mi-vert mi-blanc signale désormais le banc pendant les trêves."
+    },
+    "absence": "Les médecins ramènent le marin à la forteresse en secret. La vigie entreprend de le retrouver seule.",
+    "emotion": "Soulagement fragile",
+    "besoins": [
+      "Reconnaissance visuelle des pavillons",
+      "Liste évolutive des passagers et témoins"
+    ],
+    "tests": [
+      "Entrer dans la passe sans la sœur à bord.",
+      "Rendre le pêcheur en amont et vérifier la renégociation d’un échange déjà mené."
+    ]
+  },
+  {
+    "id": "Q074",
+    "titre": "La course des vaincus",
+    "univers": "Royaumes d’argile",
+    "role": "Capitaine d’une écurie de frontière",
+    "lieu": "Anneau des digues",
+    "condition": "Le vainqueur de la course reçoit le droit d’ouvrir les vannes. Les quartiers inondés ont décidé de concourir à pied contre les équipages montés.",
+    "signal": "Les coureurs nus-pieds se placent dans les traces plus sèches des sabots.",
+    "alternative": "Un vieux palefrenier peint sur sa selle le niveau de l’eau dans sa maison.",
+    "pnj": "Kéla, championne en titre, veut préserver son record sans passer pour celle qui a noyé le quartier bas.",
+    "replique": "Si je te laisse gagner, ils diront que les digues appartiennent encore à mon bon vouloir.",
+    "geste": "Conduire sa monture sur le bord de l’anneau où la boue projetée peut ouvrir une voie sèche aux coureurs de l’autre camp.",
+    "obstacle": "Le chemin le plus rapide emprunte les flaques qui se déversent sur la voie intérieure.",
+    "voies": [
+      {
+        "action": "Longer la rigole de drainage et offrir un sillage praticable aux coureurs.",
+        "effet": "Le quartier bas franchit la ligne avec toi et réclame un droit d’ouverture commun.",
+        "retour": "Des écuries mixtes s’installent sur l’anneau où les enfants s’entraînent à pied."
+      },
+      {
+        "action": "Battre Kéla sur sa ligne favorite puis confier publiquement la roue des vannes au quartier inondé.",
+        "effet": "Les portes s’ouvrent immédiatement, mais les propriétaires d’écuries contestent la transmission.",
+        "retour": "Une audience s’ouvre aux prochaines pluies sur la propriété des digues."
+      }
+    ],
+    "echec": {
+      "cause": "Tu perds la course et Kéla remporte les vannes.",
+      "reprise": "Négocier avec elle un tour de démonstration montrant l’effet des chevaux sur les conduites.",
+      "trace": "Les juges interrompent les courses dès que l’eau déborde sur la piste intérieure."
+    },
+    "absence": "Le quartier bas creuse son propre chenal. L’anneau devient une piste en fer à cheval.",
+    "emotion": "Rivalité respectueuse",
+    "besoins": [
+      "Boue déplacée par les montures",
+      "Course avec arrivées simultanées"
+    ],
+    "tests": [
+      "Obtenir une égalité avec Kéla sans effacer son ancien record.",
+      "Essayer une course entièrement à pied en suivant une autre écurie."
+    ]
+  },
+  {
+    "id": "Q075",
+    "titre": "Pas de porte",
+    "univers": "Les Marchés pliants",
+    "role": "Conciliatrice des marchands",
+    "lieu": "Ruelle des Trois Saisons",
+    "condition": "Une guilde a acheté les façades d’une rue entière. La nuit suivante, les commerces déplacent leur activité dans les arrière-cours des locataires.",
+    "signal": "Un marchand sert les clients à travers la boîte aux lettres.",
+    "alternative": "Des bannières publicitaires apparaissent sur le plancher au lieu de pendre des fenêtres.",
+    "pnj": "Ysel, couturière de rue, veut garder sa clientèle sans réveiller les familles de la cour avant l’aube.",
+    "replique": "On m’a acheté la devanture. On n’a pas acheté ma façon de dire bonjour.",
+    "geste": "Redisposer les cloisons du marché pendant la visite des délégués pour leur faire éprouver le trajet des habitants.",
+    "obstacle": "Ouvrir une boutique côté cour obstrue les passages que les familles utilisent pour rentrer.",
+    "voies": [
+      {
+        "action": "Plier les étals contre les façades pendant la nuit et réserver la largeur libre aux locataires.",
+        "effet": "La guilde accepte de louer seulement les heures de pointe. Les commerces ferment au coucher du soleil.",
+        "retour": "Une petite compagnie de théâtre joue sur les étals repliés après la fermeture."
+      },
+      {
+        "action": "Faire pivoter les comptoirs vers le balcon commun et y faire livrer les rouleaux par poulie.",
+        "effet": "Les commerçants gardent leur indépendance mais doivent entretenir les balcons.",
+        "retour": "Une coursive marchande relie les toits des rues voisines."
+      }
+    ],
+    "echec": {
+      "cause": "Une cloison trop large sépare le cortège en deux.",
+      "reprise": "Démonter une devanture pour faire passer les familles, puis négocier sa réparation avec le propriétaire.",
+      "trace": "La devanture de rechange pivote désormais autour d’un axe accessible des deux côtés."
+    },
+    "absence": "Les familles organisent une fermeture tournante. Le marché change de cour chaque semaine.",
+    "emotion": "Malice",
+    "besoins": [
+      "Cloisons sur charnières",
+      "Flux de clients et de résidents concurrents"
+    ],
+    "tests": [
+      "Plier toutes les devantures avant d’inviter les délégués.",
+      "Vérifier l’accès aux logements avec le marché complet."
+    ]
+  },
+  {
+    "id": "Q076",
+    "titre": "Un renard dans la loge",
+    "univers": "Les Provinces du masque",
+    "role": "Meneur de parade",
+    "lieu": "Palais de l’Érable noir",
+    "condition": "La règle du bal soumet les porteurs de masque à l’autorité du personnage qu’ils jouent. Un jeune page a hérité du masque de la reine par erreur.",
+    "signal": "Les gardes s’agenouillent en regardant à hauteur d’enfant.",
+    "alternative": "Sur la terrasse, la véritable reine tente maladroitement de porter les plateaux du service.",
+    "pnj": "Esmé, page de cour, veut profiter de cette étrange autorité pour obtenir un jour de liberté pour le personnel.",
+    "replique": "Si je dois mourir à la fin de la pièce, est-ce que je peux signer avant ?",
+    "geste": "Faire passer les deux souverains par les figures du bal qui donnent accès à la table des édits.",
+    "obstacle": "Toute personne quittant la danse doit rendre son masque aux hérauts.",
+    "voies": [
+      {
+        "action": "Faire jouer à la reine incognito le rôle de témoin au moment où le page appose le sceau.",
+        "effet": "Le décret reçoit une seconde signature de la main d’une servante laissée anonyme.",
+        "retour": "La reine revient en cuisine chaque année pour renouveler la signature sans témoin officiel."
+      },
+      {
+        "action": "Organiser une chaîne de changement de partenaires jusqu’à réunir Esmé et la reine derrière le rideau.",
+        "effet": "Les masques changent de main et la reine négocie une journée de repos contre une représentation privée.",
+        "retour": "La cour voit se former une compagnie de comédiens issus du service."
+      }
+    ],
+    "echec": {
+      "cause": "Un héraut interrompt la musique et retire le masque du page.",
+      "reprise": "Proposer le jugement burlesque du faux souverain et confier la sentence au personnel de table.",
+      "trace": "Un petit trône à hauteur d’enfant reste dans la salle des audiences."
+    },
+    "absence": "Esmé signe seul. Les hérauts suspendent la décision et le personnel garde ses masques en signe de protestation.",
+    "emotion": "Audace",
+    "besoins": [
+      "Statuts liés aux costumes",
+      "Trajectoires de danse avec changement de partenaires"
+    ],
+    "tests": [
+      "Révéler l’erreur à la première figure.",
+      "Passer par la terrasse avec la vraie reine déjà démasquée."
+    ]
+  },
+  {
+    "id": "Q077",
+    "titre": "L’antenne des adieux",
+    "univers": "La Ceinture des exilés",
+    "role": "Régisseur des transmissions",
+    "lieu": "Anneau extérieur de la station",
+    "condition": "L’unique parabole capable d’atteindre la Terre doit être vendue pour payer le voyage de retour. Les familles veulent l’utiliser une dernière fois avant démontage.",
+    "signal": "Des messages privés résonnent dans le hall des ventes parce que les cabines débordent.",
+    "alternative": "Les ouvriers ont laissé les boulons de l’antenne dans des enveloppes adressées à leurs proches.",
+    "pnj": "Véra, mécanicienne des ventes, veut trouver de quoi payer les places des familles dont personne ne réclame le retour.",
+    "replique": "Moi, je n’ai personne à appeler. Ça ne veut pas dire que j’ai envie de rester.",
+    "geste": "Piloter la parabole entre les secteurs d’émission et donner une place aux absents pendant la vente.",
+    "obstacle": "Plus l’antenne tourne vers les anciennes colonies, plus les acheteurs perdent le retour vidéo du hall.",
+    "voies": [
+      {
+        "action": "Inviter les enchérisseurs à recueillir les messages avec leurs propres antennes.",
+        "effet": "Les acheteurs financent la transmission contre des contrats de relais après le voyage.",
+        "retour": "Une coopérative de télégraphistes accueille les familles isolées dans le port de retour."
+      },
+      {
+        "action": "Orienter l’antenne vers les cabines des passagers et leur faire conduire eux-mêmes la vente.",
+        "effet": "Une famille cède sa cabine de luxe pour embarquer Véra avec les volontaires du dernier quart.",
+        "retour": "Un salon commun s’ouvre dans la cabine pendant la traversée."
+      }
+    ],
+    "echec": {
+      "cause": "L’antenne est démontée avant la fin des messages.",
+      "reprise": "Embarquer les enregistrements incomplets à bord du remorqueur et convaincre son pilote de changer d’orbite.",
+      "trace": "Les familles gardent une carte du ciel marquée de l’endroit où leur voix est partie."
+    },
+    "absence": "Les ouvriers honorent la vente et ouvrent une cabine de messages à remettre après le voyage.",
+    "emotion": "Mélancolie",
+    "besoins": [
+      "Couverture variable selon l’orientation",
+      "Vente avec participants distants"
+    ],
+    "tests": [
+      "Retourner la parabole avant le début des enchères.",
+      "Jouer sans archives personnelles à transmettre."
+    ]
+  },
+  {
+    "id": "Q078",
+    "titre": "La reine des roseaux",
+    "univers": "Les Terres à coquilles",
+    "role": "Ambassadrice des rives",
+    "lieu": "Roselière des Grands Corps",
+    "condition": "Les engins d’un chantier de digue ont réveillé un immense animal que les habitants des roseaux reconnaissent comme leur souveraine.",
+    "signal": "Chaque coup de pilon fait reculer les maisons flottantes.",
+    "alternative": "Les gardes du chantier déposent leurs casques devant un œil ouvert au ras de l’eau.",
+    "pnj": "Alban, géomètre du chantier, veut faire franchir la rive aux familles avant l’arrivée de la crue.",
+    "replique": "Je sais construire un refuge. Je ne sais pas comment lui demander de se pousser.",
+    "geste": "Faire visiter au conseil les lieux où l’animal pose ses pattes pour dessiner une protection compatible avec ses pas.",
+    "obstacle": "La carte des fleuves devient fausse à chaque fois que la souveraine s’assoit.",
+    "voies": [
+      {
+        "action": "Faire dériver les maisons dans les empreintes des pattes et les relier au passage de la reine.",
+        "effet": "La roselière devient une suite d’abris mobiles et les ouvriers se mettent à fabriquer des pontons.",
+        "retour": "Les familles se réunissent dans les pas de la souveraine à chaque changement de saison."
+      },
+      {
+        "action": "Détourner le bruit du chantier vers la carrière et laisser le conseil choisir une digue courbe.",
+        "effet": "Le nouvel ouvrage contourne le lit de la reine et garde deux accès privés à l’eau.",
+        "retour": "Les hameaux de l’intérieur réclament à leur tour un droit de pêche."
+      }
+    ],
+    "echec": {
+      "cause": "Les piquets se brisent sous la patte de l’animal.",
+      "reprise": "Prendre place sur sa carapace avec les délégués et chercher depuis là-haut un autre emplacement.",
+      "trace": "Le conseil de la crue se tient désormais sur une estrade mobile derrière la tête de la reine."
+    },
+    "absence": "La souveraine déplace le lit du fleuve. Le chantier de la digue se retrouve en pleine prairie.",
+    "emotion": "Respect du vivant",
+    "besoins": [
+      "Terrain modifié par le cycle de marche",
+      "Maisons flottantes remorquables"
+    ],
+    "tests": [
+      "Tenter la négociation depuis le dos de l’animal dès l’approche.",
+      "Recalculer les berges au retour de la reine."
+    ]
+  },
+  {
+    "id": "Q079",
+    "titre": "La paix par forfait",
+    "univers": "La Ligue des verrières",
+    "role": "Gardien de salle d’armes",
+    "lieu": "Cour du cloître des souffleurs",
+    "condition": "Les chefs rivaux refusent de sortir du cercle du duel, de peur d’être déclarés perdants devant leurs apprentis. La verrière surchauffe au-dessus d’eux.",
+    "signal": "Deux épées couvertes de buée ne se touchent plus depuis des minutes.",
+    "alternative": "Un apprenti te glisse sa gourde par la grille et demande si son maître tient encore debout.",
+    "pnj": "Orso, arbitre vieillissant, cherche une manière d’arrêter le duel qui ne lui coûtera pas la dernière parcelle de sa crédibilité.",
+    "replique": "Je n’ai vu que deux hommes aussi têtus. C’étaient déjà eux, il y a vingt ans.",
+    "geste": "Entrer dans le cercle avec la perche d’arbitrage et modifier les limites du duel à chaque parade.",
+    "obstacle": "Le règlement n’autorise un changement de bordure qu’à l’endroit où les deux lames ont touché ta perche.",
+    "voies": [
+      {
+        "action": "Reculer le cercle jusqu’au bassin et recevoir les deux maîtres sur sa margelle.",
+        "effet": "Les rivaux tombent ensemble dans l’eau froide et Orso déclare une sortie simultanée.",
+        "retour": "Les deux écoles enseignent désormais une chute commune avant le premier duel."
+      },
+      {
+        "action": "Refermer le cercle autour des seules lames pour obliger les duellistes à lâcher prise.",
+        "effet": "Les maîtres sortent sans arme. Les apprentis négocient la restitution autour de la même table.",
+        "retour": "Une école d’arbitrage remplace le guichet des paris."
+      }
+    ],
+    "echec": {
+      "cause": "La perche se brise et les maîtres reprennent leur affrontement.",
+      "reprise": "Inviter les apprentis à réclamer un changement de combattants et leur céder le cercle.",
+      "trace": "Les anciens n’ont plus le droit d’engager seuls l’honneur de l’école."
+    },
+    "absence": "Orso quitte la cour en emportant le registre. Le duel s’arrête faute de public pour en certifier l’issue.",
+    "emotion": "Soulagement comique",
+    "besoins": [
+      "Lignes de terrain déformables",
+      "Réaction à la rencontre de trois armes"
+    ],
+    "tests": [
+      "Réussir une sortie simultanée par un bord différent.",
+      "Entrer sans perche après avoir convaincu les apprentis."
+    ]
+  },
+  {
+    "id": "Q080",
+    "titre": "Le jour où la mer vota",
+    "univers": "Les Chambres du large",
+    "role": "Pilote du bateau électoral",
+    "lieu": "Baie aux maisons amarrées",
+    "condition": "Le vote de rattachement à la côte dépend de la position des maisons au coucher du soleil. Les habitants ont commencé à déménager avec leurs amarres.",
+    "signal": "Une rue entière glisse vers le large en emportant les draps aux fenêtres.",
+    "alternative": "Les enfants inscrits à l’école du continent reviennent avec les pupitres sur leurs radeaux.",
+    "pnj": "Fara, institutrice des deux rives, refuse de perdre la moitié de sa classe quel que soit le résultat du vote.",
+    "replique": "J’ai deux cartes dans la classe. Sur aucune je ne trouve tout le monde.",
+    "geste": "Remorquer les maisons dont les habitants te le demandent et maintenir un passage pour la navette scolaire.",
+    "obstacle": "Une seule chaîne de maisons suffit à fermer le courant d’accès à l’école.",
+    "voies": [
+      {
+        "action": "Faire pivoter les deux rues en arc et laisser chaque famille choisir son côté du chenal.",
+        "effet": "Le scrutin établit deux communes reliées par un passage protégé des tempêtes.",
+        "retour": "Les enfants servent de guides aux nouveaux arrivants entre les deux administrations."
+      },
+      {
+        "action": "Remorquer l’école au milieu de la baie et proposer d’y tenir le vote au lieu du rivage.",
+        "effet": "Les deux factions accordent à l’école un statut partagé avant de décider du rattachement.",
+        "retour": "La bibliothèque devient un lieu de négociation ouvert même quand les ports ferment."
+      }
+    ],
+    "echec": {
+      "cause": "Les maisons ferment le chenal avant la dernière tournée.",
+      "reprise": "Faire traverser les familles de toit en toit en passant par les coursives des deux camps.",
+      "trace": "La commune commande une promenade de bois en souvenir de cette traversée."
+    },
+    "absence": "La marée sépare les maisons. Le premier conseil de chaque commune est consacré au coût de la navette.",
+    "emotion": "Espoir",
+    "besoins": [
+      "Maisons remorquées avec consentement des occupants",
+      "Trajets de la navette réévalués après déplacement"
+    ],
+    "tests": [
+      "Laisser une famille changer de rive en pleine manœuvre.",
+      "Vérifier l’accès de toutes les maisons si le vote est reporté."
+    ]
+  }
+]

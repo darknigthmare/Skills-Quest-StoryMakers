@@ -6,6 +6,7 @@ from pathlib import Path
 import sys
 from atelier import RACINE, catalogue
 from corpus import lire
+from studio import dossier6, STYLE6, PILOTE6
 from regard import dossier, STYLE, PILOTE
 from parcours import audit
 from terrain import charger, compiler
@@ -45,8 +46,8 @@ footer{border-top:1px solid #cfdbd6;color:#4f6766;font-size:13px}
 @media(max-width:940px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.grid{grid-template-columns:1fr}.frame{padding:20px 16px}.tools>*{flex:1 1 100%;max-width:none}nav button{padding:8px 10px;font-size:14px}article{padding:18px}}
 </style></head>
-<body><header><div class="frame"><div class="top"><h1>Quest &amp; StoryMakers</h1><small>Atelier narratif &nbsp; / &nbsp; 05</small></div>
-<nav aria-label="Sections"><button id="rappel">Campagne</button><button id="cas">Missions</button><button id="formes">Archétypes</button><button id="jeu">Les Voleurs de foudre</button><button id="terrain">Les Amarres</button><button id="risques">Diagnostics</button><button id="revers5">Revers</button><button id="regie5">Comité</button><button id="etudes5">Analyses</button><button id="lecons5">Transferts</button></nav>
+<body><header><div class="frame"><div class="top"><h1>Quest &amp; StoryMakers</h1><small>Atelier narratif &nbsp; / &nbsp; 06</small></div>
+<nav aria-label="Sections"><button id="detroits">Les Détroits de verre</button><button id="originaux">100 originales</button><button id="rappel">Le troisième rappel</button><button id="cas">Corpus</button><button id="formes">Archétypes</button><button id="jeu">Les Voleurs de foudre</button><button id="terrain">Les Amarres</button><button id="risques">Diagnostics</button><button id="revers5">Revers</button><button id="regie5">Comité</button><button id="etudes5">Analyses</button><button id="lecons5">Transferts</button></nav>
 </div></header>
 <main id="contenu" class="frame"></main><footer><div class="frame">Lecture locale · Les liens des sources ouvrent un site externe. Les analyses de conception sont des interprétations. Attention aux révélations sur les jeux.</div></footer>
 <script id="data" type="application/json">__DATA__</script>
@@ -57,8 +58,8 @@ function el(tag,txt="",cls=""){const n=document.createElement(tag);n.textContent
 function btn(t,f,c=""){const b=el("button",t,c);b.onclick=f;return b}
 function norm(s){return s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/’/g,"'")}
 let mode="cas",selection=[],compare=false,page=0,scene=mission.depart,facts=new Set(mission.acquis||[]),historyStack=[];
-function onglet(id){mode=id;page=0;selection=[];compare=false;for(const b of document.querySelectorAll("nav button"))b.setAttribute("aria-pressed",b.id===mode?"true":"false");if(mode==="rappel")rappel();else if(mode==="revers5")revers5();else if(mode==="regie5")lecture5();else if(mode==="etudes5")etudes5();else if(mode==="lecons5")lecons5();else if(mode==="jeu")recit();else if(mode==="terrain")maree();else if(mode==="risques")revoir();else bibliotheque()}
-for(const id of ["cas","formes","jeu","terrain","risques","rappel","revers5","regie5","etudes5","lecons5"])$(id).onclick=()=>onglet(id);
+function onglet(id){if(mode!==id)sortir6();mode=id;page=0;selection=[];compare=false;for(const b of document.querySelectorAll("nav button"))b.setAttribute("aria-pressed",b.id===mode?"true":"false");if(mode==="detroits")detroits6();else if(mode==="originaux")originaux6();else if(mode==="rappel")rappel();else if(mode==="revers5")revers5();else if(mode==="regie5")lecture5();else if(mode==="etudes5")etudes5();else if(mode==="lecons5")lecons5();else if(mode==="jeu")recit();else if(mode==="terrain")maree();else if(mode==="risques")revoir();else bibliotheque()}
+for(const id of ["cas","formes","jeu","terrain","risques","rappel","revers5","regie5","etudes5","lecons5","detroits","originaux"])$(id).onclick=()=>onglet(id);
 function select(nom,label,options){const s=el("select");s.id=nom;s.setAttribute("aria-label",label);s.add(new Option(label,""));for(const x of Array.from(new Set(options)).sort((a,b)=>a.localeCompare(b,"fr")))s.add(new Option(x,x));s.onchange=filtrer;return s}
 function filtrer(){page=0;compare=false;peindre()}
 function bibliotheque(){
@@ -130,7 +131,7 @@ function revoir(){
  card.append(el("span",r.id+" / "+r.risque,"id"),el("p",r.jeu,"key"),el("h3",r.titre),el("p",r.lecture),el("p",r.correction,"lesson"),el("p",r.essai,"muted"),el("br"),li);grid.append(card)}
 }
 __PILOTE__
-onglet("rappel")
+onglet(V5.exemple&&location.hash!=="#v5"?"detroits":"rappel")
 </script></body></html>"""
 
 
@@ -151,9 +152,9 @@ def produire(serie=None,lot=None):
              for e in r["graphe"]]
     port = dict(question=mystere["question"],textes=list(index),lieux=lieux,
                 preuves={k:[i["nature"],i["source"],i["observation"]] for k,i in mystere["preuves"].items()})
-    paquet = dict(v5=dossier(serie,lot),cas=lire(), formes=list(catalogue().values()), mission=mission,port=port,
+    paquet = dict(v6=dossier6(),v5=dossier(serie,lot),cas=lire(), formes=list(catalogue().values()), mission=mission,port=port,
                   critiques=charger(RACINE / "assets/critiques.json"))
-    return PAGE.replace("</style>",STYLE+"</style>").replace("__PILOTE__",PILOTE).replace("__DATA__", json.dumps(paquet, ensure_ascii=False, separators=(",",":")).replace("<", "\\u003c"))
+    return PAGE.replace("</style>",STYLE+STYLE6+"</style>").replace("__PILOTE__",PILOTE+PILOTE6).replace("__DATA__", json.dumps(paquet, ensure_ascii=False, separators=(",",":")).replace("<", "\\u003c"))
 
 
 if __name__ == "__main__":

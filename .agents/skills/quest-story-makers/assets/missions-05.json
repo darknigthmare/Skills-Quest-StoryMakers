@@ -1,0 +1,412 @@
+[
+  {
+    "id": "Q041",
+    "titre": "Les mains du saint",
+    "univers": "Calendrier des foules",
+    "role": "Restauratrice de statues",
+    "lieu": "Procession des fondeurs vers la cour ducale",
+    "condition": "Le duc interdit aux familles des mineurs l’entrée de son domaine.",
+    "signal": "Un billet roulé dans une fissure lance une invitation à celui qui réparera la main du saint.",
+    "alternative": "Un enfant des mines mime la marche de la statue en exagérant le mouvement de son poignet.",
+    "pnj": "Mire, porteuse de la procession, a caché une pétition dans le bras de cuivre.",
+    "replique": "Ne lui redresse pas les doigts. On a besoin qu’il garde le poing fermé.",
+    "geste": "Soutenir le balancement du saint entre les porteurs pour démêler le bras de cuivre des banderoles et entrer à leur rythme.",
+    "obstacle": "La garde relève la visière de chaque porteur qui quitte sa place sous le dais.",
+    "voies": [
+      {
+        "action": "Prendre l’appui du porteur blessé et tourner le saint face au balcon lors du salut.",
+        "effet": "Le poing s’ouvre devant le duc et la pétition tombe dans la main de sa fille.",
+        "retour": "Les familles sont invitées au prochain conseil par une porte latérale."
+      },
+      {
+        "action": "Passer pour la restauratrice du cortège en stabilisant le bras depuis les balcons de service.",
+        "effet": "La pétition rejoint les archives par la trappe des offrandes. Le secrétaire doit la lire en public.",
+        "retour": "La main réparée pointe désormais vers les mines au départ de la procession."
+      }
+    ],
+    "echec": {
+      "cause": "Le cuivre se coince dans une banderole et le cortège s’interrompt.",
+      "reprise": "Monter à la tribune avec les couturières et faire glisser le rouleau dans la tenture officielle.",
+      "trace": "Les porteurs reconnaissent le motif recousu sur les bannières du conseil."
+    },
+    "absence": "La pétition retourne à la mine. Un second cortège prend le départ à la nuit tombée.",
+    "emotion": "Solidarité",
+    "besoins": [
+      "Portage collectif à équilibre partagé",
+      "Banderoles et bras articulé"
+    ],
+    "tests": [
+      "Changer de poste en plein cortège.",
+      "Franchir la cour avec le porteur blessé déjà remplacé."
+    ]
+  },
+  {
+    "id": "Q042",
+    "titre": "Le banquet sans cuisine",
+    "univers": "Écumes orbitales",
+    "role": "Second de bord",
+    "lieu": "Salon panoramique d’un paquebot sans pesanteur",
+    "condition": "Le consulat vend les places d’un navire de secours pendant un banquet privé.",
+    "signal": "Des bulles de bouillon entrent dans le salon par une bouche de recyclage.",
+    "alternative": "L’hôtesse cherche une personne capable de servir à la volée depuis que le plancher magnétique est en panne.",
+    "pnj": "Ola, intendante du pont inférieur, veut projeter le prix des places devant les passagers.",
+    "replique": "Une assiette revient toujours au passe avec quelque chose de plus lourd que le dessert.",
+    "geste": "Suivre la trajectoire des assiettes pour rapprocher une plaque réfléchissante de la liste de vente sans attirer le regard des convives.",
+    "obstacle": "Le banquet tourne autour du hublot et les miroirs personnels renvoient les gestes du service.",
+    "voies": [
+      {
+        "action": "Rattraper les assiettes à la main et intercaler la plaque au retour du dessert.",
+        "effet": "Les prix apparaissent sur la paroi de la coursive et les familles reconnaissent les numéros de cabine.",
+        "retour": "L’intendante attribue les couchettes par tirage public au voyage suivant."
+      },
+      {
+        "action": "Passer avec le mobilier dans le sas d’entretien et basculer le hublot en mode miroir.",
+        "effet": "Le commissaire voit la liste se refléter derrière les familles et interrompt la vente.",
+        "retour": "Une cabine est transformée en guichet où les passagers peuvent faire appel."
+      }
+    ],
+    "echec": {
+      "cause": "Un plat dérive sous le nez de l’hôte et attire toute l’attention.",
+      "reprise": "Rejoindre la brigade de nettoyage et récupérer le reçu imprimé que la mousse a détaché.",
+      "trace": "Les invités font désormais servir leurs repas dans des boîtes fermées."
+    },
+    "absence": "Les ponts inférieurs reçoivent des billets d’attente en lieu et place des couchettes promises.",
+    "emotion": "Indignation",
+    "besoins": [
+      "Impulsion en apesanteur",
+      "Reflets fonctionnels sur les surfaces mobiles"
+    ],
+    "tests": [
+      "Capturer le reçu après une alerte générale.",
+      "Prendre le service sans équipement magnétique."
+    ]
+  },
+  {
+    "id": "Q043",
+    "titre": "La maison qui baisse les yeux",
+    "univers": "Pluie de papier",
+    "role": "Faussaire repentie",
+    "lieu": "Résidence d’un collectionneur de minces paravents",
+    "condition": "Une vente de souvenirs de famille attire les anciens propriétaires ruinés.",
+    "signal": "Tous les portraits du vestibule semblent s’incliner quand la cloche du jardin sonne.",
+    "alternative": "Une soubrette replace une tasse sur un plateau déjà peint dans le décor.",
+    "pnj": "Suna, peintre mise à l’écart, veut replacer le nom de sa mère au bas de l’œuvre centrale.",
+    "replique": "La maison aime qu’on la regarde de face. De côté, elle avoue tout.",
+    "geste": "Faire coulisser les panneaux pour prolonger les silhouettes peintes avec son corps et traverser la salle pendant la visite.",
+    "obstacle": "Les paravents changent de place selon les enchères et ouvrent de nouvelles lignes de vue.",
+    "voies": [
+      {
+        "action": "Endosser le manteau du personnage inachevé et achever sa marche jusqu’au tableau central.",
+        "effet": "L’ancienne signature réapparaît lorsque le manteau soulève une couche rapportée.",
+        "retour": "Les enfants du quartier viennent poser devant la signature restaurée."
+      },
+      {
+        "action": "Longer la coursive du jardin et faire pivoter le tableau sur ses gonds pour présenter son revers.",
+        "effet": "Le nom figure dans la dédicace au dos. L’acheteur suspend son paiement.",
+        "retour": "Suna expose ses propres travaux de dos à la prochaine foire."
+      }
+    ],
+    "echec": {
+      "cause": "Un visiteur croit reconnaître la faussaire et l’interpelle.",
+      "reprise": "Défier le collectionneur de faire examiner les pigments en pleine vente.",
+      "trace": "La visite suivante se fait sous les yeux d’un restaurateur indépendant."
+    },
+    "absence": "Le tableau est divisé entre plusieurs acheteurs. Le manteau reste dans la vitrine de l’entrée.",
+    "emotion": "Satisfaction",
+    "besoins": [
+      "Paravents coulissants et lignes de vue dynamiques",
+      "Tableau recto verso et couche amovible"
+    ],
+    "tests": [
+      "Jouer le visiteur déjà reconnu à l’entrée.",
+      "Examiner le dos avant le début des enchères."
+    ]
+  },
+  {
+    "id": "Q044",
+    "titre": "Le souffle des prisonniers",
+    "univers": "Royaumes d’argile",
+    "role": "Apprentie potière",
+    "lieu": "Four à tirage renversé d’une cité assiégée",
+    "condition": "Des captifs travaillent dans les galeries sous le four de campagne.",
+    "signal": "Sur une brique encore humide, une paume a imprimé le signe d’une aile blessée.",
+    "alternative": "Une toux répond au souffle du grand pédalier lorsque le feu tombe.",
+    "pnj": "Rach, contremaître captif, a promis aux plus faibles une sortie à la prochaine cuisson.",
+    "replique": "Quand on fermera le four, j’aurai les mains libres. J’aimerais mieux avoir de l’air.",
+    "geste": "Prendre le pédalier pour sentir les appels des captifs et renverser le tirage au moment du changement de bois.",
+    "obstacle": "Les gardes cherchent toute baisse de flamme depuis le haut des gradins.",
+    "voies": [
+      {
+        "action": "Dévier le courant d’air par la galerie des moules pour dissimuler la sortie sous la vapeur.",
+        "effet": "Les captifs traversent avec les potiers et la cuisson se termine en retard.",
+        "retour": "Les pièces fendues de cette fournée portent le signe des rescapés."
+      },
+      {
+        "action": "Entrer par la fosse à cendres avec une charrette d’argile humide et ouvrir un passage sous le foyer froid.",
+        "effet": "Les captifs rejoignent la carrière avec la relève. La galerie reste accessible de nuit.",
+        "retour": "D’autres prisonniers y font passer leurs lettres de l’autre côté du siège."
+      }
+    ],
+    "echec": {
+      "cause": "Une volute de fumée trahit la déviation et le contremaître est déplacé.",
+      "reprise": "Conduire l’équipe chargée de le transférer vers l’infirmerie des potiers.",
+      "trace": "Une jarre fêlée sert de boîte aux lettres à l’infirmerie."
+    },
+    "absence": "Les prisonniers passent à la carrière avant l’hiver et les signes se raréfient sur les briques.",
+    "emotion": "Soulagement",
+    "besoins": [
+      "Circulation des fumées par galeries",
+      "Relève et changement de poste des prisonniers"
+    ],
+    "tests": [
+      "Fermer la galerie des moules avant la tentative.",
+      "Réussir le transfert sans rencontrer le contremaître au four."
+    ]
+  },
+  {
+    "id": "Q045",
+    "titre": "Les invités du sous-sol",
+    "univers": "Rétrograde 97",
+    "role": "Technicienne de salle d’arcade",
+    "lieu": "Concours clandestin sous un bowling",
+    "condition": "Un organisateur efface les meilleurs scores des joueurs non affiliés.",
+    "signal": "Le nom du champion change sur la borne et reste intact dans le reflet d’un écran publicitaire.",
+    "alternative": "Un enfant repart avec un ticket gagnant marqué du nom d’un adulte qui n’a jamais joué.",
+    "pnj": "Tao, ancien finaliste devenu livreur, veut renvoyer son père dans les tribunes pour sa dernière partie.",
+    "replique": "J’ai gagné devant lui une fois. Le temps qu’il me rejoigne, c’était un autre sur la photo.",
+    "geste": "Gagner l’accès aux coulisses en faisant voyager une boule mal aiguillée dans le circuit de retour et en suivant le dépanneur.",
+    "obstacle": "Les quilles se remettent en place derrière le passage et le directeur surveille les jeux interrompus.",
+    "voies": [
+      {
+        "action": "Rejoindre la cabine des finales dans le chariot de pièces et orienter la caméra vers le tableau des joueurs.",
+        "effet": "Le public voit les vrais scores pendant la remise de la coupe.",
+        "retour": "Les anciens champions viennent défier Tao devant le même écran."
+      },
+      {
+        "action": "Passer pour une candidate retardataire et aligner la dernière partie avec Tao dans la salle réservée.",
+        "effet": "Chaque passe de main révèle le changement d’identité au jury assis derrière vous.",
+        "retour": "Le bowling accueille une compétition en binômes le dimanche."
+      }
+    ],
+    "echec": {
+      "cause": "Le directeur arrête la piste avant l’arrivée du dépanneur.",
+      "reprise": "Faire rejouer la partie dans le hall à partir des billets gagnants que les proches ont conservés.",
+      "trace": "Le public tapisse les murs de billets signés du vrai nom des gagnants."
+    },
+    "absence": "Le père repart avant la finale. Tao l’attend à la dernière borne encore allumée.",
+    "emotion": "Fierté",
+    "besoins": [
+      "Circuit de retour des boules accessible",
+      "Classements public et interne avec relecture"
+    ],
+    "tests": [
+      "Rejoindre la cabine par les gradins déjà ouverts.",
+      "Vérifier que le père reconnaît une partie jouée à deux."
+    ]
+  },
+  {
+    "id": "Q046",
+    "titre": "Nuit blanche au musée",
+    "univers": "Lac des lanternes",
+    "role": "Conservateur de rêves",
+    "lieu": "Musée dont les salles changent au réveil des gardiens",
+    "condition": "Une visiteuse n’a pas émergé de la dernière exposition.",
+    "signal": "Sa voix continue de lire les cartels dans la boutique fermée.",
+    "alternative": "Sur le sol, une flaque reflète des empreintes de pieds qui ne s’y trouvent pas.",
+    "pnj": "Dune, veilleuse de la salle des paysages, refuse d’effacer le rêve où elle revoit sa maison.",
+    "replique": "Laisse-moi la cuisine. Même si tu dois démonter toute la montagne, laisse-moi la cuisine.",
+    "geste": "Franchir les cadres pendant le bref instant où les gardiens ferment les yeux en changeant de rêve.",
+    "obstacle": "Une salle s’efface si la personne qui en rêve se réveille avant la traversée.",
+    "voies": [
+      {
+        "action": "Transporter le cadre de la cuisine jusqu’à la chambre où la visiteuse tente de dormir.",
+        "effet": "En suivant l’odeur du pain, la visiteuse rejoint la sortie avec Dune.",
+        "retour": "Le musée sert le petit déjeuner devant la cuisine restée intacte."
+      },
+      {
+        "action": "Suivre le reflet des pas dans les œuvres vernies et détourner le parcours de la visite guidée.",
+        "effet": "La visiteuse traverse la boutique avec le premier groupe du matin.",
+        "retour": "Une petite silhouette marche ensuite d’un tableau à l’autre quand la salle se vide."
+      }
+    ],
+    "echec": {
+      "cause": "Dune s’éveille et sa montagne disparaît.",
+      "reprise": "Récupérer la visiteuse dans la réserve des toiles roulées en guidant sa voix par le tube du conservateur.",
+      "trace": "Une cuisine miniature tient désormais sur le bureau de Dune."
+    },
+    "absence": "À l’ouverture suivante, les enfants entendent une voix corriger les commentaires du guide.",
+    "emotion": "Merveille",
+    "besoins": [
+      "Salles superposées à travers les cadres",
+      "Cycle de sommeil lisible à la respiration"
+    ],
+    "tests": [
+      "Réveiller Dune avant de rencontrer la visiteuse.",
+      "Guider la voix avec les sous-titres spatiaux seuls."
+    ]
+  },
+  {
+    "id": "Q047",
+    "titre": "Le dernier coup de sifflet",
+    "univers": "Archipel des carcasses",
+    "role": "Ferrailleuse du large",
+    "lieu": "Navire-usine promis à la découpe",
+    "condition": "L’équipage est à terre mais le remorqueur refuse de lâcher une ancienne coque.",
+    "signal": "Un treuil remonte seul une combinaison de plongée taillée pour un enfant.",
+    "alternative": "Les perruches du cambusier imitent le sifflement de la cabine des machines.",
+    "pnj": "Yol, mousse clandestin caché à bord, croit que les ouvriers vont le livrer au port d’où il a fui.",
+    "replique": "Ils ont déjà enlevé l’escalier. Si tu cries, c’est eux qui m’entendront.",
+    "geste": "Entrer par une découpe de la coque et traverser la salle des machines à l’abri des blocs de métal en mouvement.",
+    "obstacle": "Les ouvriers enlèvent les planchers au fil de la progression. Chaque accélération des treuils annonce une nouvelle coupe.",
+    "voies": [
+      {
+        "action": "Se hisser avec une chaudière suspendue et rejoindre le mousse au niveau du sifflet.",
+        "effet": "L’enfant descend dans l’élingue à l’abri des regards.",
+        "retour": "Sur le prochain chantier, un sifflet avertit les habitants avant la première coupe."
+      },
+      {
+        "action": "Arrêter le chantier en faisant sonner la cloche du capitaine depuis le pont disparu.",
+        "effet": "Les ouvriers évacuent le dernier carré. Le mousse rejoint la file en tenue de plongée.",
+        "retour": "Une plaque de cuivre rappelle le dernier appel du navire au local des ouvriers."
+      }
+    ],
+    "echec": {
+      "cause": "Un contremaître aperçoit l’enfant et verrouille l’accès au quai.",
+      "reprise": "Utiliser la partie de coque déjà détachée comme radeau vers le remorqueur.",
+      "trace": "Une marque de tirant d’eau subsiste sur le radeau devenu atelier."
+    },
+    "absence": "Le remorqueur finit par aborder le navire-usine et recueille le mousse après l’effondrement de la cabine.",
+    "emotion": "Inquiétude",
+    "besoins": [
+      "Découpe progressive de passerelles",
+      "Accroches de treuil et section flottante"
+    ],
+    "tests": [
+      "Laisser disparaître le dernier escalier.",
+      "Retrouver le mousse après arrêt anticipé du chantier."
+    ]
+  },
+  {
+    "id": "Q048",
+    "titre": "L’autre côté du miroir d’eau",
+    "univers": "Citadelles d’obsidienne",
+    "role": "Émissaire d’un peuple amphibie",
+    "lieu": "Assemblée installée sur une dalle de verre au-dessus d’une lagune",
+    "condition": "Une loi d’assèchement doit être ratifiée sans inviter les habitants du fond.",
+    "signal": "Un banc de poissons dessine sous les sièges le symbole d’une demande de parole.",
+    "alternative": "Une chaise vide remonte du fond à chaque délibération et les huissiers la repoussent sous l’eau.",
+    "pnj": "Sili, déléguée dont la voix ne porte qu’en immersion, veut faire acte de présence avant le vote.",
+    "replique": "Sur votre papier ma maison est blanche. C’est la couleur des terrains à vendre.",
+    "geste": "S’insérer sous les sièges des délégués en suivant les ombres des barques de cérémonie et faire vibrer les cannes de parole.",
+    "obstacle": "Les huissiers balayent le fond avec des prismes qui dégagent des cônes de lumière.",
+    "voies": [
+      {
+        "action": "Accorder la vibration de la dalle au chant de Sili pendant que le président se lève.",
+        "effet": "Sa voix passe dans les cannes des délégués. Le président lui cède sa place.",
+        "retour": "Les audiences futures installent un pupitre à moitié immergé."
+      },
+      {
+        "action": "Faire remonter la chaise vide dans la barque de la province qui défend le projet.",
+        "effet": "La déléguée s’y installe devant la foule et demande un relevé des maisons menacées.",
+        "retour": "La prochaine carte montre les deux étages de la cité."
+      }
+    ],
+    "echec": {
+      "cause": "Les prismes éclairent la délégation et les huissiers baissent le rideau de coquillages.",
+      "reprise": "Emprunter les goulottes de lest des barques pour rejoindre le bassin extérieur de l’assemblée.",
+      "trace": "Les enfants viennent poser leurs questions à travers le rideau resté en place."
+    },
+    "absence": "Le vote passe. Des pilotis marquent les quartiers promis au drainage.",
+    "emotion": "Audace",
+    "besoins": [
+      "Cônes lumineux à travers une surface réfringente",
+      "Couplage entre chant et vibration des cannes"
+    ],
+    "tests": [
+      "Changer la disposition des barques avant la séance.",
+      "Conclure côté eau sans jamais monter sur la dalle."
+    ]
+  },
+  {
+    "id": "Q049",
+    "titre": "Ensemble de chambre",
+    "univers": "Radio des frontières",
+    "role": "Accordeuse de piano",
+    "lieu": "Studio de concert à cheval sur deux fuseaux horaires",
+    "condition": "La radio a refusé la dernière intervention d’une musicienne exilée.",
+    "signal": "La bande de répétition conserve le grincement d’une porte située après le dernier accord.",
+    "alternative": "Le concierge accuse deux chefs d’orchestre de lui avoir réclamé la même loge à la même heure.",
+    "pnj": "Mila, ancienne directrice du studio, tient à rendre son temps de parole à la musicienne.",
+    "replique": "Chez eux le concert est fini. Ici, on attend seulement qu’on ouvre le rideau.",
+    "geste": "Passer d’une équipe de plateau à l’autre en poussant le piano de répétition au bon moment sur la scène commune.",
+    "obstacle": "Les horloges portent des heures différentes et la régie coupe les micros dès qu’un visage inconnu entre en champ.",
+    "voies": [
+      {
+        "action": "Installer le piano au milieu de la scène en cours de démontage et faire asseoir l’exilée côté public.",
+        "effet": "Elle répond à l’interview depuis la frontière au moment où le second présentateur prend l’antenne.",
+        "retour": "L’émission suivante invite des auditeurs des deux territoires dans la même salle."
+      },
+      {
+        "action": "Ouvrir les portes du studio de répétition sur la salle de concert et laisser les derniers spectateurs entrer.",
+        "effet": "La musicienne raconte son exil devant les retardataires et les équipes du matin.",
+        "retour": "Un cercle de chaises demeure dans le studio de répétition entre deux émissions."
+      }
+    ],
+    "echec": {
+      "cause": "La régie reconnaît Mila et coupe l’antenne avant l’interview.",
+      "reprise": "Faire passer le piano par la cour et retrouver les auditeurs venus écouter derrière les fenêtres.",
+      "trace": "Les voisins gardent leurs volets ouverts à l’heure du concert."
+    },
+    "absence": "Le créneau est vendu à un annonceur. Mila réserve une salle pour le mois suivant.",
+    "emotion": "Nervosité",
+    "besoins": [
+      "Relèves selon deux horaires locaux",
+      "Changement de scène sur roulettes et cônes de caméra"
+    ],
+    "tests": [
+      "Circuler sans Mila dans le champ des caméras.",
+      "Éprouver le passage une fois les micros déjà coupés."
+    ]
+  },
+  {
+    "id": "Q050",
+    "titre": "Parrain de fortune",
+    "univers": "Côte des grands hôtels",
+    "role": "Ancien employé du palace",
+    "lieu": "Mariage commun à deux clans de contrebandiers",
+    "condition": "La mariée cherche quelqu’un pour faire sortir son frère de l’hôtel avant le discours de famille.",
+    "signal": "Un bouquet tombe du balcon et le garçon d’étage le remonte une troisième fois.",
+    "alternative": "L’orchestre interrompt systématiquement la danse près de l’escalier du personnel.",
+    "pnj": "Lio, frère adoptif de la mariée, veut ouvrir son atelier loin des deux clans.",
+    "replique": "On m’a mis à la table des enfants. J’ai vingt-sept ans. Profite de l’erreur.",
+    "geste": "Suivre les enfants dans leur jeu de cache-cache entre les tables pour atteindre Lio sans passer devant le photographe.",
+    "obstacle": "Les parrains vérifient les places au moment des photos et les enfants changent les règles dès qu’un adulte les suit.",
+    "voies": [
+      {
+        "action": "Faire monter les deux familles pour le lancer du bouquet et partir avec Lio sous l’auvent de la voiture des mariés.",
+        "effet": "La limousine emporte le frère pendant que le photographe tente de réunir les cousins.",
+        "retour": "Un atelier de carrosserie s’installe derrière la gare avec une photo de famille où il manque un siège."
+      },
+      {
+        "action": "Se laisser prendre au jeu et inviter le photographe à suivre Lio dans la cuisine pour une dernière photo.",
+        "effet": "Le frère échange sa veste avec le pâtissier et quitte l’hôtel au milieu de l’équipe.",
+        "retour": "La mariée envoie au joueur une photo signée de toute la brigade."
+      }
+    ],
+    "echec": {
+      "cause": "Un parrain reconnaît Lio sur une épreuve photographique.",
+      "reprise": "Retarder le discours en prenant le micro pour raconter la première disparition du frère pendant qu’il rejoint la plage.",
+      "trace": "La famille reprend cette histoire à chaque réunion en changeant le nom du complice."
+    },
+    "absence": "Lio disparaît au dessert par ses propres moyens, laissant son argent et ses outils à l’hôtel.",
+    "emotion": "Complicité",
+    "besoins": [
+      "Jeu de cache-cache à règles locales",
+      "Photographies selon présence et costume"
+    ],
+    "tests": [
+      "Faire arriver le photographe avant le dessert.",
+      "Laisser Lio sortir seul puis retrouver son atelier sans ses outils."
+    ]
+  }
+]

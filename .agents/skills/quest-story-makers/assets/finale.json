@@ -1,0 +1,725 @@
+{
+  "mission": "Q091",
+  "palette": {
+    "émerveillement": {
+      "registre": "découverte",
+      "intensite": 3,
+      "levier": "Agir sur l’échelle de l’image, puis laisser un instant pour la regarder.",
+      "signe": "Le troupeau devient une constellation quand on gagne la crête.",
+      "vigilance": "Offrir un autre point d’observation après le premier passage."
+    },
+    "humour": {
+      "registre": "comédie",
+      "intensite": 3,
+      "levier": "Accorder à un objet ordinaire un comportement digne d’un rival.",
+      "signe": "Le public se range derrière la mascotte qui vient de gagner seule.",
+      "vigilance": "Une seconde tentative peut écourter la plaisanterie."
+    },
+    "absurdité": {
+      "registre": "comédie",
+      "intensite": 4,
+      "levier": "Conserver une règle physique très sérieuse au milieu d’un incident invraisemblable.",
+      "signe": "L’archiviste tamponne le dossier arrivé à dos de chaise.",
+      "vigilance": "Faire payer le rire au personnage qui détient le pouvoir."
+    },
+    "contemplation": {
+      "registre": "respiration",
+      "intensite": 1,
+      "levier": "Laisser une activité vivante se poursuivre au rythme du joueur.",
+      "signe": "La nuit fait apparaître une autre forme sur le même mur.",
+      "vigilance": "Accepter le départ immédiat."
+    },
+    "nostalgie": {
+      "registre": "mémoire",
+      "intensite": 2,
+      "levier": "Réutiliser un trajet connu en laissant disparaître un de ses repères.",
+      "signe": "Le corps fait un pas pour franchir une marche qui n’existe plus.",
+      "vigilance": "Fournir un indice à qui n’a jamais vu le lieu."
+    },
+    "joie": {
+      "registre": "partage",
+      "intensite": 4,
+      "levier": "Faire d’un geste individuel le départ d’un jeu collectif.",
+      "signe": "Les autres coureurs inventent une règle en voyant le premier saut.",
+      "vigilance": "Garder la fête possible même après une performance médiocre."
+    },
+    "rivalité": {
+      "registre": "défi",
+      "intensite": 4,
+      "levier": "Donner au rival les mêmes moyens de gagner par un geste que le joueur reconnaît.",
+      "signe": "Le rival réutilise la feinte apprise ensemble.",
+      "vigilance": "Prévoir une scène après une défaite loyale."
+    },
+    "confiance": {
+      "registre": "intimité",
+      "intensite": 3,
+      "levier": "Faire jouer une courte action dont l’autre personne choisit le moment.",
+      "signe": "Le compagnon rend un signe qu’on lui a appris.",
+      "vigilance": "Préserver un refus et une possibilité de réessayer."
+    },
+    "réconfort": {
+      "registre": "respiration",
+      "intensite": 1,
+      "levier": "Mettre une routine ordinaire à disposition après un bouleversement.",
+      "signe": "Un membre du groupe s’assoit enfin et demande une deuxième portion.",
+      "vigilance": "Laisser l’autre personne choisir la durée du silence."
+    },
+    "gratitude": {
+      "registre": "partage",
+      "intensite": 2,
+      "levier": "Donner une utilité concrète à un geste autrefois reçu.",
+      "signe": "La cheffe s’assoit comme cliente à sa propre table.",
+      "vigilance": "Éviter de transformer le geste en remboursement."
+    },
+    "fierté": {
+      "registre": "défi",
+      "intensite": 4,
+      "levier": "Montrer une technique maîtrisée par un élève sans intervention obligatoire.",
+      "signe": "La monture traverse la dernière rafale et attend les autres.",
+      "vigilance": "Ne pas attribuer au joueur le mérite d’un entraînement manqué."
+    },
+    "tendresse": {
+      "registre": "intimité",
+      "intensite": 2,
+      "levier": "Laisser ajuster la prise d’un objet partagé.",
+      "signe": "Les deux personnages modifient leur geste pour préserver la maladresse de l’autre.",
+      "vigilance": "Respecter la distance si le partenaire refuse le contact."
+    },
+    "deuil": {
+      "registre": "mémoire",
+      "intensite": 2,
+      "levier": "Donner deux usages recevables à un objet lié à l’absent.",
+      "signe": "Une voix familière fait place à celle de la personne restée là.",
+      "vigilance": "Prévoir le choix de garder l’objet intact."
+    },
+    "réconciliation": {
+      "registre": "intimité",
+      "intensite": 3,
+      "levier": "Confier au partenaire une décision autrefois confisquée.",
+      "signe": "Le prochain rendez-vous est proposé de son propre chef.",
+      "vigilance": "Garder le désaccord possible après l’explication."
+    },
+    "surprise": {
+      "registre": "découverte",
+      "intensite": 4,
+      "levier": "Faire découvrir une autre fonction d’un geste déjà appris.",
+      "signe": "Le tir raté devient une passe quand on change de point de vue.",
+      "vigilance": "Permettre à qui l’a compris de le faire plus tôt."
+    },
+    "suspense": {
+      "registre": "tension",
+      "intensite": 4,
+      "levier": "Faire percevoir l’approche d’un phénomène avant le prochain mouvement.",
+      "signe": "Les vibrations de la rambarde annoncent le train.",
+      "vigilance": "Tout signal déterminant existe par deux canaux."
+    },
+    "inquiétude": {
+      "registre": "tension",
+      "intensite": 3,
+      "levier": "Introduire un décalage d’un geste dans un lieu déjà maîtrisé.",
+      "signe": "Une ombre reste dans le passage alors que la personne en est sortie.",
+      "vigilance": "Le décalage doit pouvoir être distingué d’un défaut d’affichage."
+    },
+    "horreur": {
+      "registre": "tension",
+      "intensite": 5,
+      "levier": "Laisser la menace apprendre un signal dont on se croyait propriétaire.",
+      "signe": "Le refuge répond avant que la main atteigne la porte.",
+      "vigilance": "Rendre une voie de retrait lisible sans exiger d’affronter la menace."
+    },
+    "soulagement": {
+      "registre": "respiration",
+      "intensite": 1,
+      "levier": "Rendre l’initiative et un geste sûr après le passage dangereux.",
+      "signe": "L’oiseau replie les ailes et se laisse approcher.",
+      "vigilance": "Résoudre la menace annoncée avant d’en annoncer une autre."
+    },
+    "maîtrise": {
+      "registre": "défi",
+      "intensite": 5,
+      "levier": "Combiner deux gestes travaillés dans des lieux différents.",
+      "signe": "Le char se stabilise au virage et laisse le chargement à portée du palan.",
+      "vigilance": "Vérifier la voie de base sur une partie sans détour."
+    },
+    "mystère": {
+      "registre": "découverte",
+      "intensite": 2,
+      "levier": "Faire manipuler une anomalie à partir de deux explications crédibles.",
+      "signe": "Le miroir reflète un outil rangé depuis la veille.",
+      "vigilance": "Laisser essayer l’hypothèse la plus simple avant tout dialogue."
+    },
+    "responsabilité": {
+      "registre": "engagement",
+      "intensite": 4,
+      "levier": "Partager une ressource qu’on devait garder pour sa propre équipe.",
+      "signe": "La seconde cordée repart en attendant que la première répare son harnais.",
+      "vigilance": "Montrer le coût du partage avant de tendre la main."
+    },
+    "délivrance": {
+      "registre": "respiration",
+      "intensite": 3,
+      "levier": "Lever l’interdiction qui pesait sur un geste appris dès le départ.",
+      "signe": "Après le couvre-feu, un passant se met à courir sans se cacher.",
+      "vigilance": "Laisser profiter de l’espace rendu disponible."
+    },
+    "vertige": {
+      "registre": "tension",
+      "intensite": 4,
+      "levier": "Faire réapparaître en contrebas le point de départ à travers une ouverture.",
+      "signe": "Les cloches de la gare sonnent sous les pieds.",
+      "vigilance": "Prévoir une vue fixe et des repères sonores."
+    },
+    "complicité": {
+      "registre": "intimité",
+      "intensite": 2,
+      "levier": "Confier le début d’une feinte à l’autre personnage.",
+      "signe": "Le marchand feint d’éternuer au moment où on approche du comptoir.",
+      "vigilance": "Faire comprendre le signal à qui a manqué la préparation."
+    },
+    "exaltation": {
+      "registre": "défi",
+      "intensite": 5,
+      "levier": "Donner une durée inhabituelle à un enchaînement réussi.",
+      "signe": "La descente continue sur le toit du train qui vient de nous rattraper.",
+      "vigilance": "Proposer une sortie anticipée avant la prochaine accélération."
+    },
+    "élan": {
+      "registre": "mouvement",
+      "intensite": 3,
+      "levier": "Transformer une arrivée en nouveau départ sans interrompre le geste.",
+      "signe": "Un courant ascendant porte le dernier saut au-dessus du col.",
+      "vigilance": "Rendre la destination visible dès l’impulsion."
+    },
+    "doute": {
+      "registre": "découverte",
+      "intensite": 3,
+      "levier": "Offrir deux interprétations vérifiables d’une promesse.",
+      "signe": "Le même sceau figure sur la trêve et sur l’ordre de marche.",
+      "vigilance": "Préserver une méthode pour écarter chaque hypothèse."
+    },
+    "curiosité": {
+      "registre": "découverte",
+      "intensite": 2,
+      "levier": "Faire déborder une activité hors de son territoire habituel.",
+      "signe": "Une trace de luge quitte la neige et court sur le lac.",
+      "vigilance": "Payer la découverte même si on interrompt la poursuite."
+    },
+    "étonnement": {
+      "registre": "découverte",
+      "intensite": 3,
+      "levier": "Laisser tester une exception à une règle familière.",
+      "signe": "La cloche ne sonne qu’au moment où son ombre touche le clocher.",
+      "vigilance": "Permettre de répéter l’expérience."
+    },
+    "indignation": {
+      "registre": "engagement",
+      "intensite": 4,
+      "levier": "Laisser le joueur constater une règle appliquée à sens unique.",
+      "signe": "Le douanier laisse passer sa propre charrette chargée du fruit saisi.",
+      "vigilance": "Donner prise sur la situation dès la découverte."
+    },
+    "amusement": {
+      "registre": "comédie",
+      "intensite": 2,
+      "levier": "Proposer un détour dont le seul prix est la surprise de son résultat.",
+      "signe": "Une coiffe trop large choisit le mauvais gagnant au défilé.",
+      "vigilance": "Éviter le détour obligatoire à la reprise."
+    },
+    "mélancolie": {
+      "registre": "mémoire",
+      "intensite": 2,
+      "levier": "Rendre une activité ancienne praticable à une personne de moins.",
+      "signe": "Le bal s’achève avec une place vide dans la ronde.",
+      "vigilance": "Laisser le joueur décider qui occupera la place."
+    },
+    "comédie": {
+      "registre": "comédie",
+      "intensite": 3,
+      "levier": "Confier à deux personnages des objectifs compatibles qu’ils pensent opposés.",
+      "signe": "Les deux duellistes se cachent dans le même coffre pour éviter le combat.",
+      "vigilance": "Conserver le droit de dévoiler le malentendu tôt."
+    },
+    "apaisement": {
+      "registre": "respiration",
+      "intensite": 1,
+      "levier": "Ralentir une action répétée en retirant progressivement ses dangers.",
+      "signe": "Le chien surveille la porte puis s’installe sur la seule couverture.",
+      "vigilance": "Éviter un réveil punitif au premier mouvement."
+    },
+    "liberté": {
+      "registre": "mouvement",
+      "intensite": 4,
+      "levier": "Transformer la dernière barrière sur le chemin en tremplin.",
+      "signe": "Les anciens postes de garde deviennent des points d’envol.",
+      "vigilance": "Garantir un chemin pour rentrer."
+    },
+    "tension": {
+      "registre": "tension",
+      "intensite": 4,
+      "levier": "Faire converger deux trajectoires avant un passage étroit.",
+      "signe": "Le chariot et la vague de sable approchent ensemble du tunnel.",
+      "vigilance": "Accorder une marge lisible à la manœuvre."
+    },
+    "malice": {
+      "registre": "comédie",
+      "intensite": 2,
+      "levier": "Retourner une règle du rival contre lui avec ses propres accessoires.",
+      "signe": "Le juge confisque son propre couvre-chef à l’entrée du bal.",
+      "vigilance": "Permettre une victoire loyale."
+    },
+    "appréhension": {
+      "registre": "tension",
+      "intensite": 3,
+      "levier": "Montrer les traces d’un danger dont le rythme reste à comprendre.",
+      "signe": "Le toit de l’abri est criblé de flèches toutes couchées vers le nord.",
+      "vigilance": "Laisser un point d’observation protégé."
+    },
+    "solidarité": {
+      "registre": "partage",
+      "intensite": 4,
+      "levier": "Déléguer une partie du risque à des volontaires déjà rencontrés.",
+      "signe": "Les voisins mettent leurs barques bord à bord pour former une passerelle.",
+      "vigilance": "Rendre visible le coût assumé par chacun."
+    },
+    "satisfaction": {
+      "registre": "défi",
+      "intensite": 2,
+      "levier": "Faire sentir qu’une manœuvre auparavant laborieuse tient en un seul geste.",
+      "signe": "Le chargement se loge seul dans les rainures du quai.",
+      "vigilance": "Conserver cet avantage lors du retour."
+    },
+    "merveille": {
+      "registre": "découverte",
+      "intensite": 3,
+      "levier": "Laisser approcher un phénomène aperçu au loin.",
+      "signe": "Sous son ventre, la baleine de pierre abrite un jardin de coquillages.",
+      "vigilance": "Donner au joueur une action autre que regarder."
+    },
+    "audace": {
+      "registre": "défi",
+      "intensite": 4,
+      "levier": "Ouvrir une brève prise de risque facultative dont on peut estimer le gain.",
+      "signe": "Le tremplin du concurrent mène directement sur la voile du leader.",
+      "vigilance": "Prévoir une arrivée digne sur la route prudente."
+    },
+    "nervosité": {
+      "registre": "tension",
+      "intensite": 3,
+      "levier": "Faire apparaître des hésitations crédibles chez un partenaire expérimenté.",
+      "signe": "Le vieux pilote recommence son nœud sans quitter la mer des yeux.",
+      "vigilance": "Distinguer ce geste d’une panne de son comportement."
+    },
+    "courage joyeux": {
+      "registre": "défi",
+      "intensite": 4,
+      "levier": "Partager une prise de risque avec une équipe qui célèbre déjà le départ.",
+      "signe": "Les cadets lancent leurs chapeaux avant de plonger à leur tour.",
+      "vigilance": "Garder possible le renoncement sans humiliation."
+    },
+    "tension silencieuse": {
+      "registre": "tension",
+      "intensite": 4,
+      "levier": "Laisser le joueur choisir le moment de rompre un silence protecteur.",
+      "signe": "Une sentinelle s’arrête devant les vibrations d’un verre.",
+      "vigilance": "Doubler le signal sonore d’un mouvement lisible."
+    },
+    "émerveillement inquiet": {
+      "registre": "découverte",
+      "intensite": 4,
+      "levier": "Révéler une beauté dont la taille ou le rythme oblige à changer de trajet.",
+      "signe": "Les fenêtres de la cité sous-marine clignent toutes ensemble.",
+      "vigilance": "Donner un indice avant que le phénomène devienne dangereux."
+    },
+    "délicatesse": {
+      "registre": "intimité",
+      "intensite": 2,
+      "levier": "Laisser la personne aidée guider la pression ou la distance du geste.",
+      "signe": "L’oiseau pose lui-même sa patte sur la main immobile.",
+      "vigilance": "Accepter qu’il s’éloigne et revienne."
+    },
+    "convoitise": {
+      "registre": "engagement",
+      "intensite": 3,
+      "levier": "Permettre de goûter un avantage temporaire avant son partage.",
+      "signe": "Le traîneau double sa vitesse avec le moteur que l’on doit rendre.",
+      "vigilance": "Annoncer à qui le moteur appartient."
+    },
+    "entraide": {
+      "registre": "partage",
+      "intensite": 3,
+      "levier": "Alterner qui fait progresser et qui sécurise la traversée.",
+      "signe": "La recrue bloque la porte pour libérer la main qui la retenait.",
+      "vigilance": "Prévoir le cas où l’ordre des actions change."
+    },
+    "saisissement": {
+      "registre": "découverte",
+      "intensite": 5,
+      "levier": "Faire lire d’un coup une relation jusque-là masquée par le relief.",
+      "signe": "En reculant, les tranchées dessinent l’emblème de la ville disparue.",
+      "vigilance": "Garder une seconde occasion de voir l’ensemble."
+    },
+    "étrangeté amusée": {
+      "registre": "comédie",
+      "intensite": 3,
+      "levier": "Prendre au sérieux une coutume locale pendant une interaction familière.",
+      "signe": "La file du marché fait la queue derrière un poulet très décidé.",
+      "vigilance": "Laisser deviner la coutume avant de la sanctionner."
+    },
+    "plaisir de découvrir": {
+      "registre": "découverte",
+      "intensite": 2,
+      "levier": "Laisser vérifier une intuition spatiale avec son propre équipement.",
+      "signe": "La lanterne révèle que le fond du puits rejoint le ciel extérieur.",
+      "vigilance": "Autoriser le raccourci dès la première visite."
+    },
+    "émotion contemplative": {
+      "registre": "respiration",
+      "intensite": 1,
+      "levier": "Donner le contrôle d’un cadrage qui révèle le passage du temps.",
+      "signe": "Une ombre relie doucement les deux extrémités d’un pont disparu.",
+      "vigilance": "Offrir une commande pour avancer le temps."
+    },
+    "joie communicative": {
+      "registre": "partage",
+      "intensite": 4,
+      "levier": "Laisser une initiative sans enjeu se propager dans la foule.",
+      "signe": "Le saut du livreur devient le salut du quartier.",
+      "vigilance": "Montrer qui a repris le geste en premier."
+    },
+    "ravissement": {
+      "registre": "découverte",
+      "intensite": 3,
+      "levier": "Faire répondre un paysage entier à un geste minuscule.",
+      "signe": "Des méduses ouvrent leurs voiles dans le sillage d’une rame.",
+      "vigilance": "Limiter les éclats et prévoir un indice tactile ou sonore."
+    },
+    "comédie sociale": {
+      "registre": "comédie",
+      "intensite": 3,
+      "levier": "Inverser le rang des invités par une règle que tout le monde défend.",
+      "signe": "Le portier tire sa propre chaise pour présider le banquet.",
+      "vigilance": "Faire porter le coût de la plaisanterie au puissant."
+    },
+    "dignité": {
+      "registre": "engagement",
+      "intensite": 3,
+      "levier": "Rendre à un personnage la maîtrise du récit de sa défaite.",
+      "signe": "L’ancienne capitaine choisit qui portera son pavillon.",
+      "vigilance": "Respecter son droit de refuser la cérémonie."
+    },
+    "soulagement fragile": {
+      "registre": "respiration",
+      "intensite": 2,
+      "levier": "Secourir les personnes tout en laissant visibles les dégâts à réparer.",
+      "signe": "Le refuge tient debout et l’eau coule encore sur ses marches.",
+      "vigilance": "Éviter une seconde crise immédiate."
+    },
+    "rivalité respectueuse": {
+      "registre": "défi",
+      "intensite": 3,
+      "levier": "Faire reconnaître une manœuvre par l’adversaire qui en connaît le prix.",
+      "signe": "La championne rend le départ après une rupture de sangle.",
+      "vigilance": "Préparer sa réponse si elle gagne sans incident."
+    },
+    "respect du vivant": {
+      "registre": "engagement",
+      "intensite": 2,
+      "levier": "Rendre le chemin praticable en comprenant le besoin d’un animal.",
+      "signe": "La harde quitte le gué quand on lui rend l’accès à l’ombre.",
+      "vigilance": "Éviter de transformer sa confiance en possession."
+    },
+    "soulagement comique": {
+      "registre": "comédie",
+      "intensite": 2,
+      "levier": "Révéler l’origine ordinaire d’une menace une fois les personnages à l’abri.",
+      "signe": "Le rugissement vient d’une bouilloire coincée dans le porte-voix.",
+      "vigilance": "Laisser au danger précédent sa gravité."
+    },
+    "espoir": {
+      "registre": "engagement",
+      "intensite": 3,
+      "levier": "Offrir un premier résultat concret avant une reconstruction longue.",
+      "signe": "Une fenêtre s’éclaire dans le quartier évacué.",
+      "vigilance": "Maintenir cette trace même si la suite échoue."
+    },
+    "convivialité": {
+      "registre": "partage",
+      "intensite": 2,
+      "levier": "Laisser choisir comment prendre sa place dans une activité de groupe.",
+      "signe": "Les voisins font glisser le banc pour accueillir le dernier arrivé.",
+      "vigilance": "Respecter qui préfère regarder depuis le seuil."
+    }
+  },
+  "maitrise": {
+    "arrimage": 2,
+    "derive": 2,
+    "appui": 2
+  },
+  "faits": [
+    "alliance",
+    "arche",
+    "prisme",
+    "opaque"
+  ],
+  "lecons": {
+    "cour": {
+      "texte": "Amarrer un mât de fortune puis trouver l’équilibre sur la rampe de lancement.",
+      "gestes": [
+        "arrimage",
+        "appui"
+      ]
+    },
+    "lagune": {
+      "texte": "Remorquer la barque du moulin à sec en laissant la dérive absorber une rafale.",
+      "gestes": [
+        "arrimage",
+        "derive"
+      ]
+    },
+    "dune": {
+      "texte": "Sur la dune-école, croiser la pente de biais et lever la roue aval pour dégager la voile.",
+      "gestes": [
+        "derive",
+        "appui"
+      ]
+    },
+    "passeur": {
+      "texte": "Renoncer à sa manche de course pour sortir le passeur d’un banc de sel.",
+      "ajoute": [
+        "alliance"
+      ],
+      "optionnelle": true
+    },
+    "rupture": {
+      "texte": "Détourner le mât du passeur pour sa propre réserve. Il reprend sa parole.",
+      "retire": [
+        "alliance"
+      ],
+      "optionnelle": true
+    },
+    "maree": {
+      "texte": "Découvrir le mouvement de la saumure sous l’arche en passant à pied au reflux.",
+      "ajoute": [
+        "arche"
+      ],
+      "optionnelle": true
+    },
+    "prisme": {
+      "texte": "Récupérer le petit prisme du phare mobile sur la plage de l’atelier.",
+      "ajoute": [
+        "prisme"
+      ],
+      "optionnelle": true
+    }
+  },
+  "profils": {
+    "direct": [
+      "cour",
+      "lagune",
+      "dune"
+    ],
+    "allie": [
+      "cour",
+      "lagune",
+      "dune",
+      "passeur",
+      "maree"
+    ],
+    "explorateur": [
+      "cour",
+      "lagune",
+      "dune",
+      "maree",
+      "prisme"
+    ],
+    "complet": [
+      "cour",
+      "lagune",
+      "dune",
+      "passeur",
+      "maree",
+      "prisme"
+    ],
+    "brouille": [
+      "cour",
+      "lagune",
+      "dune",
+      "passeur",
+      "rupture",
+      "maree"
+    ]
+  },
+  "depart": "depart",
+  "scenes": {
+    "depart": {
+      "texte": "Le plateau penche. Une lentille de sel gemme repose sur la garniture en liège. Les voiles du convoi attendent au large.",
+      "actions": [
+        {
+          "id": "arrimer",
+          "texte": "Croiser le cordage dans les anneaux du plateau.",
+          "resultat": "La lentille reste droite quand la voile prend le vent.",
+          "vers": "plaine",
+          "gestes": [
+            "arrimage"
+          ]
+        }
+      ]
+    },
+    "plaine": {
+      "texte": "Une ligne de sel plus pâle marque l’endroit où la croûte ne supporte plus un char arrêté.",
+      "actions": [
+        {
+          "id": "deriver",
+          "texte": "Garder de la vitesse en orientant la dérive vers la crête.",
+          "resultat": "La roue trace un arc bien net jusqu’au virage du phare.",
+          "vers": "croisement",
+          "gestes": [
+            "derive"
+          ]
+        }
+      ]
+    },
+    "croisement": {
+      "texte": "La saumure remonte vers l’arche. Sur ta gauche, le palan du phare dépasse de la falaise. Une roue perd son appui.",
+      "actions": [
+        {
+          "id": "alleger",
+          "texte": "Prendre la crête en délestant la roue intérieure.",
+          "resultat": "Le char contourne la flaque et glisse sous la flèche.",
+          "vers": "palan",
+          "gestes": [
+            "appui"
+          ]
+        },
+        {
+          "id": "remorquer",
+          "texte": "Tendre la remorque au passeur et lui montrer le passage sous l’arche.",
+          "resultat": "Le passeur incline sa voile et le char disparaît dans la galerie.",
+          "vers": "galerie",
+          "si": [
+            "alliance",
+            "arche"
+          ],
+          "gestes": [
+            "arrimage"
+          ]
+        },
+        {
+          "id": "virer",
+          "texte": "Braquer sur le sol humide pour couper au plus court.",
+          "resultat": "Les embruns blanchissent la lentille. Le phare restera sombre sans un autre feu.",
+          "vers": "brouillard",
+          "revers": true,
+          "ajoute": [
+            "opaque"
+          ]
+        }
+      ]
+    },
+    "palan": {
+      "texte": "La flèche oscille au-dessus du char. Les deux boucles supérieures sont encore libres.",
+      "actions": [
+        {
+          "id": "hisser",
+          "texte": "Raccorder les boucles au palan et hisser la lentille par le côté sec.",
+          "resultat": "Rive tourne le foyer vers le large.",
+          "vers": "feu",
+          "gestes": [
+            "arrimage"
+          ]
+        },
+        {
+          "id": "refleter",
+          "texte": "Glisser le petit prisme devant la lentille pour éclairer la passe sous l’arche.",
+          "resultat": "Le prisme projette une seconde voie lumineuse jusqu’à la galerie.",
+          "vers": "double",
+          "si": [
+            "arche",
+            "prisme"
+          ],
+          "retire": [
+            "prisme"
+          ]
+        }
+      ]
+    },
+    "galerie": {
+      "texte": "La galerie débouche sous la réserve du phare. Le passeur garde la remorque bien tendue.",
+      "actions": [
+        {
+          "id": "galerie",
+          "texte": "Utiliser la voile du passeur comme contrepoids pour monter au foyer.",
+          "resultat": "Les roues décrochent du sol et le plateau rejoint la cabine.",
+          "vers": "port",
+          "gestes": [
+            "appui"
+          ]
+        },
+        {
+          "id": "baliser",
+          "texte": "Convaincre le passeur de garder le prisme sur sa voile et de mener la première traversée.",
+          "resultat": "L’éclat se déplace avec son bateau à l’intérieur même du chenal.",
+          "vers": "mobile",
+          "si": [
+            "alliance",
+            "prisme"
+          ],
+          "retire": [
+            "prisme"
+          ]
+        }
+      ]
+    },
+    "brouillard": {
+      "texte": "Les deux demi-miroirs de secours sont sous le siège. Le reflet de la tour perce la brume à chaque rafale.",
+      "actions": [
+        {
+          "id": "securiser",
+          "texte": "Détacher la lentille opaque et sangler les deux demi-miroirs au mât.",
+          "resultat": "Les reflets balancent devant les voiliers.",
+          "vers": "balancement",
+          "si": [
+            "opaque"
+          ],
+          "gestes": [
+            "arrimage"
+          ]
+        }
+      ]
+    },
+    "balancement": {
+      "texte": "Les équipages essaient de suivre le double reflet. Le char s’enfonce quand il ralentit.",
+      "actions": [
+        {
+          "id": "guider",
+          "texte": "Tracer une courbe régulière en dérive pour ramener le convoi.",
+          "resultat": "Les dernières voiles rejoignent la baie.",
+          "vers": "secours",
+          "gestes": [
+            "derive"
+          ]
+        }
+      ]
+    },
+    "feu": {
+      "fin": "crête",
+      "texte": "La crête s’allume sous le feu principal. Un jeune pilote repart de nuit en suivant tes traces."
+    },
+    "port": {
+      "fin": "galerie",
+      "texte": "Le convoi passe avant la renverse. Les passeurs se relaient pour ouvrir la galerie aux apprentis."
+    },
+    "double": {
+      "fin": "deux feux",
+      "texte": "Sur la falaise, deux routes brillent. Le grand convoi se partage entre la crête et la passe."
+    },
+    "mobile": {
+      "fin": "feu mobile",
+      "texte": "La voile du passeur devient un phare itinérant. Rive lui confie les nouveaux pilotes."
+    },
+    "secours": {
+      "fin": "miroirs",
+      "texte": "La lentille reste inutilisable. Le char guidera les traversées jusqu’à l’arrivée d’un bloc neuf."
+    }
+  }
+}

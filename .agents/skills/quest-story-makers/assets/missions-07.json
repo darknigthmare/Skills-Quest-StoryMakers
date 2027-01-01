@@ -1,0 +1,412 @@
+[
+  {
+    "id": "Q061",
+    "titre": "L’ombre de courtoisie",
+    "univers": "Les Jardins de l’aube",
+    "role": "Cartographe solaire",
+    "lieu": "Crête des longues feuilles",
+    "condition": "Ton aéronef passe devant l’unique rayon qui atteint le fond de la vallée. Des silhouettes de feuilles se mettent à suivre son ombre.",
+    "signal": "Un enfant déploie sur la falaise une ombre ailée identique à la tienne.",
+    "alternative": "Une série de petits miroirs s’incline à ton passage et ouvre un chemin de lumière jusqu’au village.",
+    "pnj": "Pell, hôte des jardins, cherche à comprendre si ton appareil est un visiteur ou une seconde nuit.",
+    "replique": "Chez nous, quand on entre dans un jardin, on enlève son ciel.",
+    "geste": "Modifier l’envergure de l’aile pour répondre aux signes projetés sur la falaise.",
+    "obstacle": "Ton ombre grandit à mesure que tu descends et risque d’occulter toute la réponse.",
+    "voies": [
+      {
+        "action": "Replier une aile et laisser le village compléter la silhouette avec ses propres voiles.",
+        "effet": "Une forme commune se découpe sur le relief. Les jardins t’indiquent une pierre d’atterrissage.",
+        "retour": "Les hôtes agrandissent leur jeu d’ombres pour y accueillir des voyageurs à plusieurs ailes."
+      },
+      {
+        "action": "Passer au-dessus des miroirs et leur rendre le rayon avec le ventre poli de l’appareil.",
+        "effet": "Une rangée de fleurs nocturnes se referme et découvre le sentier de la source.",
+        "retour": "Pell équipe la source de miroirs qui donnent désormais sa direction même en vol."
+      }
+    ],
+    "echec": {
+      "cause": "Une descente trop rapide étouffe le rayon.",
+      "reprise": "Atterrir sur la crête et continuer la conversation avec l’ombre de tes bras.",
+      "trace": "L’enfant choisit une main ouverte comme emblème de la crête."
+    },
+    "absence": "Le village éteint ses miroirs et entreprend de t’observer depuis le versant voisin.",
+    "emotion": "Curiosité",
+    "besoins": [
+      "Ombres dépendantes de la forme de l’aile",
+      "Miroirs et projection sur relief"
+    ],
+    "tests": [
+      "Descendre à pied avant tout survol.",
+      "Retrouver les signaux dans un mode à fort contraste."
+    ]
+  },
+  {
+    "id": "Q062",
+    "titre": "L’hôtel du lendemain",
+    "univers": "La Route des instants",
+    "role": "Inspectrice des chemins temporels",
+    "lieu": "Hôtel des Trois Marches",
+    "condition": "À la fin d’un saut, ta chambre est occupée par un voyageur qui garde le souvenir de ton prochain passage.",
+    "signal": "La moquette se creuse sous des pas à venir.",
+    "alternative": "Le registre mentionne une plainte à ton nom pour une nuit qui n’a pas encore commencé.",
+    "pnj": "Oss, veilleur des heures creuses, voudrait enfin dormir pendant une nuit qui va jusqu’au matin.",
+    "replique": "Vous m’avez laissé la clef demain. Elle ne rentre déjà plus dans la serrure.",
+    "geste": "Emprunter l’escalier en changeant d’heure à chaque palier pour rencontrer l’auteur de la plainte.",
+    "obstacle": "À la même heure, deux versions de la chambre ne peuvent avoir leur porte ouverte ensemble.",
+    "voies": [
+      {
+        "action": "Laisser ta porte ouverte dans le passé et atteindre la chambre voisine par le balcon du futur.",
+        "effet": "Tu rencontres l’autre voyageur avant qu’il porte plainte. Il te demande de partager la chambre.",
+        "retour": "La prochaine fois, Oss garde deux lits à ton nom et dort au dernier étage."
+      },
+      {
+        "action": "Faire passer la clef au veilleur par le monte-plats d’hier.",
+        "effet": "Oss libère le couloir à l’heure où les voyageurs s’y croisent et organise leurs départs décalés.",
+        "retour": "Un tableau des correspondances relie cet hôtel aux chemins les plus courts."
+      }
+    ],
+    "echec": {
+      "cause": "Deux serrures engagées à la fois te bloquent entre les étages.",
+      "reprise": "Monter dans la cabine de linge, qui passe par le seul jour absent du registre.",
+      "trace": "Les draps portent tous la date de ta sortie."
+    },
+    "absence": "Les voyageurs se relaient dans le couloir. Une salle de lecture improvisée occupe le palier.",
+    "emotion": "Étrangeté amusée",
+    "besoins": [
+      "Pièces coexistantes et portes liées",
+      "Continuité d’un objet entre époques"
+    ],
+    "tests": [
+      "Ouvrir en premier la porte du futur.",
+      "Essayer d’emporter deux exemplaires de la clef."
+    ]
+  },
+  {
+    "id": "Q063",
+    "titre": "La voix sous le pont",
+    "univers": "La Colonie des lichens",
+    "role": "Acousticienne de terrain",
+    "lieu": "Arche de basalte du sud",
+    "condition": "La première caravane passe sous l’arche. Un écho lui répond en imitant le roulement d’une roue qui n’existe plus depuis l’hiver.",
+    "signal": "Les attelages s’arrêtent pour laisser passer un convoi invisible.",
+    "alternative": "La sangle d’un tambour vibre contre ta hanche en répétant l’ancien cahot.",
+    "pnj": "Héline, dernière conductrice du convoi perdu, veut savoir qui joue encore le son de ses roues.",
+    "replique": "C’est ma vieille charrette. J’avais un clou de travers qui sonnait comme ça.",
+    "geste": "Faire rouler une roue libre le long des parois pour découvrir à quel endroit la roche transforme le son.",
+    "obstacle": "Les nappes de lichen se répondent entre elles même après l’arrêt de la roue.",
+    "voies": [
+      {
+        "action": "Répondre au vieux cahot en le complétant par celui de la roue neuve.",
+        "effet": "Le lichen reprend le nouveau motif et se déploie vers une cavité humide.",
+        "retour": "Les convois reconnaissent à son rythme la proximité de l’eau."
+      },
+      {
+        "action": "Immobiliser la roue et poser le tambour contre une nappe qui poursuit le dialogue.",
+        "effet": "Le tambour restitue la chute d’un lourd chargement et guide Héline sous l’ancien tablier.",
+        "retour": "Elle ouvre un atelier où les familles viennent retrouver les sons de leurs caravanes."
+      }
+    ],
+    "echec": {
+      "cause": "La caravane couvre la réponse en repartant.",
+      "reprise": "Accompagner l’ultime attelage et écouter les vibrations transmises par son essieu.",
+      "trace": "Un lichen voyageur colonise la roue de tête."
+    },
+    "absence": "Héline passe la nuit à écouter. Les conducteurs du matin trouvent un jardin de peaux tendues sous le pont.",
+    "emotion": "Nostalgie",
+    "besoins": [
+      "Échos directionnels doublés d’impulsions tactiles",
+      "Roue libre à vitesse variable"
+    ],
+    "tests": [
+      "Répondre avec une roue différente de celle d’Héline.",
+      "Achever l’échange sans piste sonore."
+    ]
+  },
+  {
+    "id": "Q064",
+    "titre": "Contre la face du ciel",
+    "univers": "La Dérive des pôles",
+    "role": "Explorateur de gravité",
+    "lieu": "Paroi inférieure du monde",
+    "condition": "Le carottage d’une mine traverse le dernier étage de roche. De l’autre côté du trou, quelqu’un a raccroché le seau à ta corde.",
+    "signal": "Un bouquet de plumes tombe vers le plafond de la galerie.",
+    "alternative": "Un dessin tracé dans la farine de pierre semble représenter ton casque vu d’en bas.",
+    "pnj": "Tiv, chercheuse de l’autre face, souhaite examiner la couche où les deux pesanteurs se rejoignent.",
+    "replique": "Lâche une plume. Si elle reste, c’est que tu es tout près de chez moi.",
+    "geste": "Marcher d’une paroi à l’autre dans la faille où le haut change de côté, puis immobiliser un objet entre les deux faces.",
+    "obstacle": "En sortant de la zone neutre, les cordes retombent chacune vers leur propre sol.",
+    "voies": [
+      {
+        "action": "Faire pivoter la cage de mine à cheval sur la frontière de gravité.",
+        "effet": "Tiv passe dans ta cabine tandis que la sienne descend vers ses collègues.",
+        "retour": "Le puits accueille un ascenseur à deux planchers que les deux peuples utilisent en sens contraire."
+      },
+      {
+        "action": "Relier les parois par une voile tendue dans la zone neutre.",
+        "effet": "Vous vous retrouvez au milieu du tissu, avec un horizon différent sous chaque pied.",
+        "retour": "Un marché de toiles flottantes se développe au fond de la faille."
+      }
+    ],
+    "echec": {
+      "cause": "La frontière se déplace et le seau disparaît de l’autre côté.",
+      "reprise": "Suivre la corde depuis le flanc rocheux puis refaire l’ascension sur la face de Tiv.",
+      "trace": "Une traînée de plumes signale le passage aux prochains visiteurs."
+    },
+    "absence": "Tiv remonte le seau et y installe une petite fenêtre d’observation.",
+    "emotion": "Émerveillement",
+    "besoins": [
+      "Changement continu de gravité locale",
+      "Cordes soumises à deux champs"
+    ],
+    "tests": [
+      "Traverser en restant accroché au seau.",
+      "Contrôler la lisibilité des deux horizons avec caméra stabilisée."
+    ]
+  },
+  {
+    "id": "Q065",
+    "titre": "Une île à la dérive",
+    "univers": "Les Cartes de sel",
+    "role": "Hydrographe de lagune",
+    "lieu": "Atoll de l’Œil brun",
+    "condition": "La nouvelle jetée apparaît chaque matin devant un autre village. Ses amarres sont toutes tirées vers le large.",
+    "signal": "Les maisons du rivage n’ont jamais le même reflet derrière les poteaux.",
+    "alternative": "Une famille de pêcheurs a laissé des lettres flottantes pour les gens qui passent avec la jetée.",
+    "pnj": "Deni, batelier de la jetée, cherche le chemin de retour d’une île qui a perdu sa boussole vivante.",
+    "replique": "Je rentrais chez moi en laissant la barre libre. Depuis hier, elle ne veut plus tourner.",
+    "geste": "Naviguer avec le ponton au lieu de le suivre et observer les courants que ses occupants choisissent d’éviter.",
+    "obstacle": "Le courant le plus rapide repousse les larves lumineuses qui guident l’atoll.",
+    "voies": [
+      {
+        "action": "Conduire un banc de larves dans le sillage de la jetée.",
+        "effet": "Les occupants reconnaissent le signal d’une anse nourricière et relâchent leurs amarres.",
+        "retour": "L’atoll retrouve sa migration et les villages échangent leurs denrées à son passage."
+      },
+      {
+        "action": "Emprunter à Deni sa barre libre et sentir comment le ponton réagit à la houle.",
+        "effet": "Un mouvement de dérive contrôlé fait toucher le fond à la jetée dans une baie habitée.",
+        "retour": "Les deux villages construisent une école au milieu du ponton échoué."
+      }
+    ],
+    "echec": {
+      "cause": "Le courant t’arrache au ponton.",
+      "reprise": "Remonter ses courants de retour depuis la côte avec le petit canot des pêcheurs.",
+      "trace": "Les lettres ramassées dans les remous deviennent les premières archives de la traversée."
+    },
+    "absence": "Deni suit les lettres jusqu’à la baie du nord, où il attend une saison plus favorable.",
+    "emotion": "Plaisir de découvrir",
+    "besoins": [
+      "Ponton habitable en mouvement",
+      "Réponse du gouvernail au courant"
+    ],
+    "tests": [
+      "Aborder le ponton depuis l’un ou l’autre village.",
+      "Laisser la barre libre sans parler à Deni."
+    ]
+  },
+  {
+    "id": "Q066",
+    "titre": "Un pas de géant",
+    "univers": "L’Époque des mousses",
+    "role": "Pisteuse de canopée",
+    "lieu": "Savane des Arches",
+    "condition": "Après la pluie, une file d’empreintes colossales se remplit d’eau chaude. Des embarcations minuscules apparaissent dans la plus fraîche.",
+    "signal": "Une voile haute d’un doigt semble te demander de t’écarter.",
+    "alternative": "Chaque fois que tu poses un pied, de petites vagues frappent les embarcations et des fanions se lèvent dans les herbes.",
+    "pnj": "Oji, passeur du peuple des flaques, souhaite faire franchir à sa flotte la crête d’une empreinte qui s’assèche.",
+    "replique": "Avec le petit doigt, s’il te plaît. Le pouce fait trop de vent.",
+    "geste": "Régler l’amplitude des vagues avec la pointe de tes doigts pour faire gagner le bord opposé à la flottille.",
+    "obstacle": "Les grandes vagues avancent les bateaux mais entraînent les plus petits sous les débris flottants.",
+    "voies": [
+      {
+        "action": "Faire voguer une feuille creuse garnie des embarcations les plus fragiles.",
+        "effet": "Oji prend le commandement de cette nouvelle barge et franchit la crête sur la vague.",
+        "retour": "De petites barges vertes suivent tes pas après la pluie."
+      },
+      {
+        "action": "Creuser un chenal avec l’extrémité d’une tige et le barrer d’un pétale mobile.",
+        "effet": "La flotte descend doucement jusqu’à la flaque voisine qui sert de port.",
+        "retour": "Les passeurs t’ouvrent leur réseau de canaux quand tu explores les lieux à leur échelle."
+      }
+    ],
+    "echec": {
+      "cause": "Une vague échoue plusieurs voiliers sur une racine.",
+      "reprise": "Approcher une goutte suspendue à un brin d’herbe et remettre les coques à flot.",
+      "trace": "Des jardins de rosée poussent désormais sur les racines hautes."
+    },
+    "absence": "Oji démonte les mâts et fait porter les bateaux par une caravane d’insectes.",
+    "emotion": "Tendresse",
+    "besoins": [
+      "Interaction fine à deux échelles",
+      "Flottabilité et vagues localisées"
+    ],
+    "tests": [
+      "Proposer une inclinaison assistée pour un geste imprécis.",
+      "Retrouver les bateaux si la pluie cesse avant ton arrivée."
+    ]
+  },
+  {
+    "id": "Q067",
+    "titre": "Le paysage intérieur",
+    "univers": "Les Archéologues du sommeil",
+    "role": "Restauratrice de fresques",
+    "lieu": "Coupe du désert de Nacre",
+    "condition": "Les vents ont dégagé le visage peint d’un animal inconnu. Son œil suit ta lampe sur la paroi.",
+    "signal": "La pupille se rétracte quand tu t’approches.",
+    "alternative": "Les grands herbivores du plateau se couchent du même côté que la silhouette peinte.",
+    "pnj": "Nahel, gardien des pigments, voudrait montrer au dernier animal de la fresque l’existence du troupeau actuel.",
+    "replique": "Son monde s’arrête au bord du cadre. Il passe ses journées à regarder la peinture sécher.",
+    "geste": "Projeter l’ombre d’un herbivore vivant sur la paroi et suivre à pied le déplacement de la créature peinte.",
+    "obstacle": "Le dessin traverse la roche derrière les parties effacées que tu ne peux pas éclairer.",
+    "voies": [
+      {
+        "action": "Mener le troupeau au bord de la corniche au soleil rasant.",
+        "effet": "Les silhouettes se rejoignent et l’animal peint se roule dans la poussière de ses semblables.",
+        "retour": "À chaque coucher de soleil, de jeunes bêtes viennent refaire la course avec lui."
+      },
+      {
+        "action": "Étendre un voile de pigment sur le sol entre la paroi et la vallée.",
+        "effet": "L’animal passe sur le tissu et guide Nahel vers un ancien abreuvoir enfoui.",
+        "retour": "Le sentier reprend la couleur de l’herbe à chaque arrivée d’un troupeau."
+      }
+    ],
+    "echec": {
+      "cause": "La lampe blanchit le dernier fragment d’image.",
+      "reprise": "Observer la contre-empreinte sur le dos du voile et retourner la projection depuis le camp.",
+      "trace": "L’animal marche désormais sur l’envers de la toile principale."
+    },
+    "absence": "Nahel referme la grotte jusqu’à la saison des migrations. Une corne peinte dépasse de la porte.",
+    "emotion": "Émotion contemplative",
+    "besoins": [
+      "Personnage limité aux surfaces teintées",
+      "Ombres de troupeau projetées"
+    ],
+    "tests": [
+      "Visiter la fresque avant l’arrivée du troupeau.",
+      "Essayer un reflet de lampe sans toucher aux pigments."
+    ]
+  },
+  {
+    "id": "Q068",
+    "titre": "Les portes du milieu",
+    "univers": "La Frontière des gares",
+    "role": "Mécanicienne d’aérotrain",
+    "lieu": "Embranchement du Mont Calme",
+    "condition": "Ton train et celui d’une civilisation inconnue apparaissent côte à côte sur deux voies dont aucune ne s’arrête.",
+    "signal": "Une voyageuse de l’autre rame presse un bol vide contre la vitre.",
+    "alternative": "Le conducteur signale un appel de freinage provenant d’un convoi absent de ses horaires.",
+    "pnj": "Di, cuisinière du train voisin, cherche à faire goûter son premier bouillon de montagne à une personne de l’extérieur.",
+    "replique": "Tu tiens bien ton bol ? Ici, même la soupe prend les virages.",
+    "geste": "Rapprocher les portes des deux wagons-restaurants et équilibrer la passerelle dans les courbes.",
+    "obstacle": "Les wagons identiques se balancent à contretemps. Un passager qui se déplace change l’assiette du pont.",
+    "voies": [
+      {
+        "action": "Régler le roulis en faisant danser les voyageurs d’une voiture sur le rythme de l’autre.",
+        "effet": "La passerelle se stabilise et Di traverse avec son bouillon sans en perdre une goutte.",
+        "retour": "Une soirée dansante commune apparaît sur les horaires du col."
+      },
+      {
+        "action": "Faire pivoter les plateaux de service pour échanger les bols sans quitter les wagons.",
+        "effet": "Les deux cuisines improvisent un repas dont chaque moitié vient d’un train différent.",
+        "retour": "Les prochains convois commandent un comptoir tournant à la frontière."
+      }
+    ],
+    "echec": {
+      "cause": "Les portes se décalent pendant l’échange.",
+      "reprise": "Gagner le fourgon de queue avec Di puis utiliser le dernier passage avant la bifurcation.",
+      "trace": "La queue du train sert de lieu de rencontre aux voyageurs de hasard."
+    },
+    "absence": "Di dessine une recette à la vapeur sur sa vitre. Le train repasse par ici tous les hivers.",
+    "emotion": "Joie communicative",
+    "besoins": [
+      "Rames parallèles avec roulis relatif",
+      "Objets manipulables entre deux voitures"
+    ],
+    "tests": [
+      "Inverser le sens du trajet.",
+      "Prendre place dans le wagon de Di avant qu’elle ne s’approche."
+    ]
+  },
+  {
+    "id": "Q069",
+    "titre": "Les visiteurs du silence",
+    "univers": "Les Cités de la gaine",
+    "role": "Interprète en scaphandre",
+    "lieu": "Exposoir extérieur du relais",
+    "condition": "Un appareil de verre s’immobilise face au relais. Son équipage reproduit tous tes mouvements avec un temps de retard.",
+    "signal": "Le bras d’une silhouette lointaine se lève seulement quand tu abaisses le tien.",
+    "alternative": "À chaque sortie, une nouvelle figurine de verre apparaît dans la boîte de retour des outils.",
+    "pnj": "Kes, apprenti interprète, s’inquiète de ce que les voyageurs croient avoir compris de nos gestes de réparation.",
+    "replique": "Hier ils ont essayé de me réparer le coude. Aujourd’hui ils ont construit un coude.",
+    "geste": "Amener un visiteur à prendre l’initiative en laissant une action aisée à compléter de son côté de la vitre.",
+    "obstacle": "Jusqu’à présent, chaque contact humain s’est terminé par la fermeture d’un sas devant lui.",
+    "voies": [
+      {
+        "action": "Lancer un anneau magnétique autour de la paroi et attendre qu’il revienne de l’autre côté.",
+        "effet": "Le visiteur ralentit l’anneau puis te le renvoie par un chemin différent.",
+        "retour": "Un terrain de jeu partagé occupe les deux faces de la verrière."
+      },
+      {
+        "action": "Présenter une figurine inachevée avec une articulation laissée libre.",
+        "effet": "Le visiteur y ajoute une aile de verre et te montre comment la plier.",
+        "retour": "Kes fabrique un petit planeur à partir de cette articulation étrangère."
+      }
+    ],
+    "echec": {
+      "cause": "Tu refermes le sas trop tôt et l’appareil amorce son départ.",
+      "reprise": "Suivre l’appareil dans une capsule et terminer le geste à travers son hublot arrière.",
+      "trace": "Les voyageurs ne répondent désormais qu’aux fenêtres mobiles du relais."
+    },
+    "absence": "Kes place les figurines dans le hall et reçoit la visite d’un second équipage intéressé par leur collection.",
+    "emotion": "Étonnement",
+    "besoins": [
+      "Imitation différée des gestes",
+      "Objets partagés de part et d’autre d’une paroi"
+    ],
+    "tests": [
+      "Laisser le visiteur agir sans relancer son mouvement.",
+      "Tester l’échange avec une commande unique accessible."
+    ]
+  },
+  {
+    "id": "Q070",
+    "titre": "Le nord est en bas",
+    "univers": "Les Compagnies de la brume",
+    "role": "Spéléologue de la flotte",
+    "lieu": "Fosse des Lanternes",
+    "condition": "La lumière qui guidait les navires au-dessus des récifs s’allume sous la quille du tien et s’enfonce vers une grotte.",
+    "signal": "Un faisceau balaie la voûte par le bas, chargé de paillettes de sel.",
+    "alternative": "Le vieux compas des pilotes pointe vers l’intérieur de la falaise quand tu passes au-dessus de l’entrée.",
+    "pnj": "Nim, éclaireur d’un peuple souterrain, cherche l’emplacement exact de la mer qu’il n’a connue que par son bruit.",
+    "replique": "Quand il pleut ici, on dit que la mer vient nous voir. Elle est grande comment, la pluie chez toi ?",
+    "geste": "Descendre dans la cheminée de lumière en dirigeant un petit ballon lesté vers les zones de calme.",
+    "obstacle": "Les courants d’air aspirent le ballon vers les grandes galeries dont le plafond porte des récifs inversés.",
+    "voies": [
+      {
+        "action": "Laisser tomber une voile du ballon dans la brise salée et suivre le courant jusqu’à la côte intérieure.",
+        "effet": "Nim découvre la mer au-dessous de sa maison, de l’autre côté d’un siphon géant.",
+        "retour": "Les éclaireurs installent des balises qui permettent aux navires d’entrer dans la falaise."
+      },
+      {
+        "action": "Accueillir Nim à bord et vider les poches de lest pour remonter avec lui jusqu’à la surface.",
+        "effet": "L’éclaireur voit sa lumière se refléter dans l’eau à perte de vue.",
+        "retour": "Lors de ta prochaine escale, un observatoire des pluies surplombe la passe."
+      }
+    ],
+    "echec": {
+      "cause": "Le ballon s’accroche aux récifs et sa nacelle s’incline.",
+      "reprise": "Passer sur le dos de l’enveloppe et marcher jusqu’à la terrasse de l’éclaireur.",
+      "trace": "Nim utilise le tissu de l’enveloppe comme un grand écran où se projettent les vagues."
+    },
+    "absence": "La lumière retrouve sa position au-dessus du récif. Un second faisceau part à la recherche d’un ciel intérieur.",
+    "emotion": "Ravissement",
+    "besoins": [
+      "Vol à ballast en cavité",
+      "Faisceau traversant eau et roche percée"
+    ],
+    "tests": [
+      "Chercher la côte intérieure sans suivre la lumière.",
+      "Revenir par la surface après avoir abandonné le ballon."
+    ]
+  }
+]

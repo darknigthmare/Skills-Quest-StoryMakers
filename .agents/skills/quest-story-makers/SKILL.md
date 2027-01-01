@@ -3,7 +3,7 @@ name: quest-story-makers
 description: Concevoir, écrire, auditer, réécrire et intégrer les quêtes, missions, campagnes, arcs de personnages, dialogues, enquêtes et événements procéduraux de jeux vidéo. Utiliser pour un scénario de jeu, une bible narrative, du quest design ou du game writing, des choix et conséquences, des missions FedEx, des objectifs répétitifs, des PNJ peu crédibles, une incohérence de lore, un récit environnemental ou une mission à rendre diégétique et jouable. Convient aux jeux linéaires, émergents, solo et coop. Ne pas déclencher pour une simple tâche technique sans portée narrative.
 ---
 
-# Skills-Quest&StoryMakers · V5
+# Skills-Quest&StoryMakers · V6
 
 ## Chercher d’abord ce qui donne envie de jouer
 
@@ -26,6 +26,14 @@ Pour filtrer les exemples, utiliser la table ou, dans une copie locale du skill,
 2. Séparer **établi**, **supposé**, **proposé** et **contradictoire**. Respecter les décisions explicites de l’auteur et la continuité choisie. Distinguer une croyance locale d’une loi du monde. Si le jeu et la bible divergent, nommer l’écart, préserver ce qui fonctionne et proposer la correction minimale. Sans sources, avancer avec les hypothèses réversibles les plus sobres. Ne jamais présenter un ajout comme canonique.
 3. Reconstituer la situation sans le joueur. Qui veut quoi, pour quelle raison aujourd’hui, que fait cette personne pendant ce temps, que coûte l’inaction ? Pourquoi le protagoniste s’en mêlerait-il et pourquoi un autre habitant ne s’en est-il pas déjà chargé ? Accepter aussi un détour libre, une rivalité, une obligation de métier ou une enquête sans donneur de quête.
 4. Consulter [la liaison avec les outils de production](references/liaisons.md) si le projet utilise Level Design Master, Fidelity Followers, NextGen Contextual Tech, GameFactory-3A ou img2threejs. Vérifier les accès, raccourcis et objectifs à partir du plan actuel. Garder ici la responsabilité du lien entre action, sens et conséquence. N’imposer aucun outil, moteur ou système supplémentaire pour une idée qui fonctionne déjà.
+
+## Concevoir et essayer une mission
+
+- **Ancrer la proposition.** Pour un projet existant, utiliser [le guide de terrain](references/studio.md) et, si une copie locale est disponible, `python scripts/ancrage.py CHEMIN_DU_JEU`. Lire les indices dans leurs fichiers. Le rapprochement avec une des huit orientations reste une hypothèse. Contrôler le rôle, les capacités et les interdits du jeu avant de la retenir.
+- **Écarter les corvées.** Pour chercher un geste transposable, consulter les [cent missions originales](references/studio.md) ou `python scripts/repertoire.py --famille Livraisons`. Demander ce que le joueur décide, anticipe, découvre ou maîtrise pendant le trajet. Faire disparaître les quotas et le comptage sans effet. Un dénombrement est pertinent quand il permet réellement de déduire une solution, de gérer une ressource ou de mettre un plan à l’épreuve. Si le besoin tient en une interaction, la laisser courte.
+- **Faire lire le monde.** Fournir deux signes de provenance distincte pour un objectif difficile à trouver, éprouver chaque signe seul et préserver les aides d’accessibilité. Vérifier le retour au lieu, la reprise après erreur et l’effet d’un départ sans intervention. Si le relief modifie les choix, faire l’[aller-retour avec Level Design Master](references/passerelle.md) sur le plan réel et fermer une liaison à la fois.
+- **Simuler selon le besoin.** Pour un mystère, éprouver les [preuves et contre-hypothèses](references/instruction.md) dans plusieurs ordres et après perte d’un indice. Pour une initiative libre ou un ordre à une équipe, suivre [la chaîne des réactions](references/initiatives.md) jusqu’au retour des personnages. Pour une campagne, contrôler [les émotions visées et les acquis](references/finale.md), y compris l’arrivée sans les détours facultatifs.
+- **Observer.** Si un essai du prototype est demandé, séparer tests automatisés et observations consenties. Le [lecteur hors ligne](references/studio.md) distingue les cent lectures à choix, les trois épisodes jouables et les analyses du corpus. Une maquette fonctionnelle ou un passage automatisé ne suffit pas à affirmer que le public y prend plaisir.
 
 ## Relire avant d’allonger une mission
 

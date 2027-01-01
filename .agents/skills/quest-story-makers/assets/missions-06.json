@@ -1,0 +1,412 @@
+[
+  {
+    "id": "Q051",
+    "titre": "La cloche des grèves",
+    "univers": "Basse-Lame",
+    "role": "Pilote de bachot",
+    "lieu": "Cale du Croissant",
+    "condition": "À marée basse, tu as déplacé la cloche du chenal pour libérer ton mouillage. Les marcheurs de vase ont suivi son tintement jusqu’au chantier.",
+    "signal": "Les coques sèches se soulèvent à chaque coup de cloche.",
+    "alternative": "Sur les toits, on hisse les apprentis dans des paniers à voile.",
+    "pnj": "Sila, charpentière, veut faire descendre ses apprentis avant la renverse.",
+    "replique": "Mon petit frère est là-haut. Lui, il croit encore qu’on répète la fête du port.",
+    "geste": "Garder les marcheurs dans le sillage de la cloche tout en ménageant un passage jusqu’aux échafaudages.",
+    "obstacle": "Dans l’eau profonde les bêtes perdent le son. Elles courent vers la dernière coque qu’elles ont entendue.",
+    "voies": [
+      {
+        "action": "Remorquer la cloche le long des bancs émergés.",
+        "effet": "Les marcheurs te suivent vers la langue de sel et les apprentis gagnent la digue.",
+        "retour": "Sila a monté sur ton ponton un battant amovible que tu peux décrocher avant de repartir."
+      },
+      {
+        "action": "Coucher un mât entre le toit et la grue du large.",
+        "effet": "Les apprentis passent au-dessus du troupeau. La cale est piétinée.",
+        "retour": "On répare désormais les bachots à flot. Le vieux mât sert de pont depuis le quai."
+      }
+    ],
+    "echec": {
+      "cause": "La renverse coupe la sortie terrestre.",
+      "reprise": "Approcher les paniers par-dessous et embarquer les retardataires depuis le filet.",
+      "trace": "Les apprentis ont gardé les cordes de ces paniers pour s’assurer au travail."
+    },
+    "absence": "Sila lance une chaloupe de chantier. Les apprentis partent à la dérive au-delà de la digue.",
+    "emotion": "Responsabilité",
+    "besoins": [
+      "Propagation du son selon la profondeur",
+      "Passerelle mobile et paniers occupés"
+    ],
+    "tests": [
+      "Déplacer la cloche hors de vue de Sila et vérifier qu’elle ignore le responsable.",
+      "Revenir après la marée et chercher la chaloupe en mer."
+    ]
+  },
+  {
+    "id": "Q052",
+    "titre": "Le poids des absents",
+    "univers": "Orbite d’Étain",
+    "role": "Arrimeuse orbitale",
+    "lieu": "Carrousel de repos en rotation",
+    "condition": "Une section du carrousel s’est détachée. Le dortoir encore habité décrit un cercle de plus en plus large.",
+    "signal": "Une baie illuminée passe devant le hublot à chaque tour, toujours un peu plus bas.",
+    "alternative": "Les hamacs du sas se tendent tous du même côté.",
+    "pnj": "Milo, maître de quart, retient la bague d’accostage depuis l’intérieur.",
+    "replique": "Je peux tenir jusqu’au prochain passage. Pour celui d’après, faudra demander à mon épaule.",
+    "geste": "Synchroniser la rotation d’une nacelle avec la porte du dortoir pour que les dormeurs puissent sauter.",
+    "obstacle": "Chaque transfert de corps modifie le déséquilibre et décale le prochain passage.",
+    "voies": [
+      {
+        "action": "Déplacer le stock de glace sur la couronne opposée.",
+        "effet": "La porte se stabilise et les dormeurs passent de plain-pied.",
+        "retour": "Le mess occupe la chambre froide vidée pour la manœuvre."
+      },
+      {
+        "action": "Décrocher la nacelle et voler en formation avec le dortoir.",
+        "effet": "Tu récupères l’équipe en vol, mais la nacelle repart sans carburant de freinage.",
+        "retour": "Milo attend dans un remorqueur à la prochaine sortie pour te rendre la pareille."
+      }
+    ],
+    "echec": {
+      "cause": "Les deux anneaux se heurtent et se verrouillent de travers.",
+      "reprise": "Faire ramper les dormeurs par les hamacs reliés à la baie de service.",
+      "trace": "Les deux modules soudés forment un passage permanent entre les ponts."
+    },
+    "absence": "Milo éjecte le dortoir, désormais visible depuis les autres stations comme une étoile intermittente.",
+    "emotion": "Vertige",
+    "besoins": [
+      "Centre de masse mobile",
+      "Fenêtres d’accostage lisibles"
+    ],
+    "tests": [
+      "Essayer avec une nacelle déjà pleine.",
+      "Vérifier le dernier saut après avoir déplacé toute la glace."
+    ]
+  },
+  {
+    "id": "Q053",
+    "titre": "Le dernier tour de piste",
+    "univers": "Les Nuits de Suie",
+    "role": "Machiniste de fête foraine",
+    "lieu": "Grande roue de Saint-Varech",
+    "condition": "Le front de suie coupe le courant pendant la parade. Des familles sont restées en haut de la roue.",
+    "signal": "La nacelle d’honneur découpe des appels lumineux dans la fumée.",
+    "alternative": "Les enfants déjà au sol crient à leur père de laisser tomber sa veste.",
+    "pnj": "Oda, funambule, connaît les gestes des personnes qui paniquent.",
+    "replique": "Tu vois la manche rouge ? C’est lui qu’il faut faire rire.",
+    "geste": "Faire descendre les nacelles par gravité en changeant le côté le plus chargé de la roue.",
+    "obstacle": "Des passagers tentent de changer de place et inversent brutalement le mouvement.",
+    "voies": [
+      {
+        "action": "Envoyer Oda sur la poutre et reproduire son numéro au sol.",
+        "effet": "Les familles suivent sa chorégraphie, ce qui rééquilibre la roue par paliers.",
+        "retour": "Au prochain carnaval les spectateurs apprennent les gestes avant de monter."
+      },
+      {
+        "action": "Accrocher la roulotte du directeur à la chaîne de parade et la conduire en cercle.",
+        "effet": "La roue repart au rythme des chevaux, qui arrachent le chapiteau dans le virage.",
+        "retour": "Les artistes jouent le reste de la saison à ciel ouvert."
+      }
+    ],
+    "echec": {
+      "cause": "Une nacelle se bloque au-dessus de la piste.",
+      "reprise": "Monter le décor gonflable du dragon jusqu’à sa porte et guider le groupe sur son dos.",
+      "trace": "Les écailles de toile gardent les empreintes des chaussures noircies."
+    },
+    "absence": "Oda immobilise la roue. À l’aube le vent emporte les suies et la troupe doit descendre les gens un par un.",
+    "emotion": "Courage joyeux",
+    "besoins": [
+      "Roue à contrepoids",
+      "Public réactif aux gestes"
+    ],
+    "tests": [
+      "Évacuer la nacelle rouge en premier.",
+      "Débuter avec la roulotte déjà vendue et conserver le numéro d’Oda."
+    ]
+  },
+  {
+    "id": "Q054",
+    "titre": "Le goût du cuivre",
+    "univers": "L’Archipel des orages",
+    "role": "Convoyeuse de nuages",
+    "lieu": "Péniche-citerne du Vingt-Sept",
+    "condition": "La poche d’air pur capturée dans les hauteurs se déchire au moment où les pêcheurs sortent du brouillard acide.",
+    "signal": "La proue du bateau disparaît dans une buée verte tandis que les oiseaux se serrent sous la poche.",
+    "alternative": "Le pavillon du port sanitaire commande de remonter au-dessus des mâts.",
+    "pnj": "Daro, pilote d’une barque lestée, refuse de quitter les plongeuses encore amarrées sous sa coque.",
+    "replique": "Le fond nous retient. Si je monte seul, qu’est-ce que je dis à leur mère ?",
+    "geste": "Piloter le panache d’air respirable au-dessus des embarcations pendant qu’elles rejoignent les hauteurs du phare.",
+    "obstacle": "Le vent de travers pousse l’air plus vite que les barques.",
+    "voies": [
+      {
+        "action": "Déployer la grand-voile à l’envers pour rabattre le panache vers la barque de Daro.",
+        "effet": "Les plongeuses refont surface sous une bulle claire.",
+        "retour": "Elles balisent un chenal sous le brouillard pour tes prochaines traversées."
+      },
+      {
+        "action": "Accoster toutes les barques à la citerne et faire monter la flottille en bloc.",
+        "effet": "Le convoi survole la nappe, débarrassé de ses filets trop lourds.",
+        "retour": "Le port organise une sortie commune pour retrouver les filets engloutis."
+      }
+    ],
+    "echec": {
+      "cause": "La poche se vide avant le phare.",
+      "reprise": "Se glisser dans le sillage d’un grand souffleur et accompagner sa remontée.",
+      "trace": "Daro peint une baleine sur la proue en mémoire de ce passage."
+    },
+    "absence": "Les pêcheurs abandonnent leurs barques et se réfugient dans les hauts du phare. Le marché se tient sur l’escalier.",
+    "emotion": "Solidarité",
+    "besoins": [
+      "Panache déformable par le vent",
+      "Convoi vertical à amarres"
+    ],
+    "tests": [
+      "Aborder le phare par le côté abrité.",
+      "Déchirer la poche avant l’arrivée de Daro et vérifier le sillage de secours."
+    ]
+  },
+  {
+    "id": "Q055",
+    "titre": "La rame des endormis",
+    "univers": "Le Métro blanc",
+    "role": "Conducteur de nuit",
+    "lieu": "Viaduc des Crieurs",
+    "condition": "Tu as recueilli des voyageurs en torpeur dans une rame sans motrice. Des chasseurs sensibles aux vibrations se massent sur le viaduc.",
+    "signal": "Un tunnel entier de petits yeux se tourne au passage d’une pièce sur le plancher.",
+    "alternative": "La poussière du toit tombe au rythme des pas qui se rapprochent.",
+    "pnj": "Juno, receveuse, a promis aux familles de garder les voyageurs endormis pendant la traversée.",
+    "replique": "Fais ce que tu veux de la rame. Mais si l’un se réveille, ils se mettent tous à chanter.",
+    "geste": "Laisser rouler la rame dans la pente et choisir les moments où le fracas de la mer couvre les freins.",
+    "obstacle": "Une rame trop rapide réveille les voyageurs dans les virages.",
+    "voies": [
+      {
+        "action": "Freiner à chaque lame qui éclate contre la pile du pont.",
+        "effet": "Les chasseurs ratent la rame noyée dans le bruit des embruns.",
+        "retour": "Les guetteurs de mer intègrent leurs signaux au service de nuit."
+      },
+      {
+        "action": "Lancer le wagon de bagages sur la bretelle métallique.",
+        "effet": "Le vacarme emporte les chasseurs vers la gare des marchandises.",
+        "retour": "Les propriétaires des bagages organisent une expédition à laquelle Juno te convie."
+      }
+    ],
+    "echec": {
+      "cause": "Un voyageur se redresse et le chant se propage.",
+      "reprise": "Diriger le chœur vers les haut-parleurs de la gare suivante et traverser le viaduc derrière les chasseurs.",
+      "trace": "Un vieux refrain sert désormais de signal d’arrivée aux conducteurs."
+    },
+    "absence": "Juno attend l’aube pour dételer les voitures et fait rebrousser chemin aux familles restées à quai.",
+    "emotion": "Tension silencieuse",
+    "besoins": [
+      "Vagues et impacts synchronisés",
+      "Propagation des vibrations entre voies"
+    ],
+    "tests": [
+      "Essayer sans son avec la poussière et les vagues pour seuls repères.",
+      "Abandonner les bagages avant la pente."
+    ]
+  },
+  {
+    "id": "Q056",
+    "titre": "Le lac à rebours",
+    "univers": "La Province verticale",
+    "role": "Guide des caravanes à patins",
+    "lieu": "Bassin de Théline",
+    "condition": "À chaque éclipse, l’eau gelée remonte vers les nuages. Cette fois le soleil s’est effacé pendant la traversée.",
+    "signal": "Des poissons figés montent lentement à hauteur du visage.",
+    "alternative": "Les rênes pendent vers le ciel tandis que les bêtes s’accrochent au gravier.",
+    "pnj": "Urs, éleveur de chiens de trait, cherche une surface assez vaste pour ramener tout l’attelage.",
+    "replique": "Ne siffle pas. Ils te suivraient jusque dans le ciel.",
+    "geste": "Patiner d’une plaque à l’autre pour ramener le traîneau sur la rive sans qu’il bascule entre deux hauteurs.",
+    "obstacle": "Les grandes plaques montent plus vite sous le vent et les chiens se fient à tes traces.",
+    "voies": [
+      {
+        "action": "Faire déraper le traîneau sur une plaque qui rejoint le vieux pont suspendu.",
+        "effet": "La caravane entre dans la ville par les jardins d’altitude.",
+        "retour": "Des serres ouvrent leurs portes aux voyageurs pendant la prochaine éclipse."
+      },
+      {
+        "action": "Défaire les traits et guider les chiens vers le lit découvert du lac.",
+        "effet": "L’attelage sort par les anciennes galeries de pêche pendant que le traîneau s’envole.",
+        "retour": "Des chasseurs de nuages retrouvent ton chargement dans leurs filets."
+      }
+    ],
+    "echec": {
+      "cause": "Le patin avant traverse une plaque trop mince.",
+      "reprise": "Retourner le traîneau et descendre dans sa coque le long du chenal incliné.",
+      "trace": "Les chiens refusent dorénavant le premier patin posé sur la glace."
+    },
+    "absence": "Urs recueille ses chiens sur une île flottante. Des aboiements parviennent du sommet des pins.",
+    "emotion": "Émerveillement inquiet",
+    "besoins": [
+      "Plaques verticales mobiles",
+      "Chiens attentifs aux trajectoires"
+    ],
+    "tests": [
+      "Essayer de suivre les chiens plutôt que de les commander.",
+      "Partir sans chargement et recalculer la réponse du traîneau."
+    ]
+  },
+  {
+    "id": "Q057",
+    "titre": "Ouvrez les fenêtres",
+    "univers": "La Ville couchée",
+    "role": "Messagère à aile souple",
+    "lieu": "Façades de Méridienne",
+    "condition": "La tour municipale s’incline au-dessus des toits après le passage d’un géant. Des habitants se retrouvent derrière des fenêtres qui donnent maintenant sur le vide.",
+    "signal": "Des rideaux sortent des étages comme autant de manches à air.",
+    "alternative": "La radio de la poste diffuse les consignes contradictoires de deux voisins séparés par un couloir vertical.",
+    "pnj": "Ina, concierge, veut sortir le dernier locataire sans laisser son fauteuil dans les décombres.",
+    "replique": "Il pourrait passer dans mes bras. Pour le reste de sa vie, il lui faudra ses roues.",
+    "geste": "Frôler la façade en vol pour accrocher les poignées d’un panier au harnais de l’aile.",
+    "obstacle": "L’ouverture des fenêtres détourne la colonne d’air qui te porte.",
+    "voies": [
+      {
+        "action": "Faire ouvrir les fenêtres dans le sens de ta descente pour alimenter l’aile chargée.",
+        "effet": "Le panier rejoint en douceur la terrasse basse avec le fauteuil replié.",
+        "retour": "Le locataire aménage un accès roulant à la terrasse des messagers."
+      },
+      {
+        "action": "Enrouler la voile autour de la corniche et la tendre jusqu’au toit voisin.",
+        "effet": "Les habitants descendent en glissant sur la toile. Ina récupère le fauteuil en dernier.",
+        "retour": "La toile tendue devient le premier passage entre les deux immeubles."
+      }
+    ],
+    "echec": {
+      "cause": "Le vent plaque le panier contre la façade.",
+      "reprise": "Entrer par la fenêtre voisine et déplacer l’attache depuis le couloir renversé.",
+      "trace": "La famille perce une porte entre les appartements pour garder cette sortie."
+    },
+    "absence": "Ina ouvre une issue dans la cage de l’ascenseur. Les habitants attendent une grue à l’étage inférieur.",
+    "emotion": "Délicatesse",
+    "besoins": [
+      "Volumes de vent liés aux fenêtres",
+      "Panier pendulaire et accès intérieur"
+    ],
+    "tests": [
+      "Fermer les fenêtres déjà ouvertes depuis l’intérieur.",
+      "Vérifier la présence du fauteuil à l’arrivée sur les deux voies."
+    ]
+  },
+  {
+    "id": "Q058",
+    "titre": "Ce que le fleuve prend",
+    "univers": "Les Étangs rouges",
+    "role": "Plongeur de récupération",
+    "lieu": "Comptoir englouti de Bélone",
+    "condition": "Tu viens d’arracher un coffre du lit du fleuve. La vase s’ouvre et aspire le ponton de ton équipe.",
+    "signal": "Les anneaux du cordage disparaissent un par un sous les planches.",
+    "alternative": "Le mécanicien de rive jette ses outils à l’eau et montre les remous derrière ta bouée.",
+    "pnj": "Mara, mécanicienne du ponton, transportait aussi les semences de la prochaine saison.",
+    "replique": "Le coffre se rachète. Les graines, on les a eues de la grand-mère de tout le monde.",
+    "geste": "Choisir ce que tu portes pendant la remontée et te servir de la traction du gouffre pour changer d’axe.",
+    "obstacle": "Chaque objet encombrant occupe une main et le courant retourne le plongeur qui tente de tout garder.",
+    "voies": [
+      {
+        "action": "Réengager le coffre dans la cavité pour ralentir l’aspiration.",
+        "effet": "Mara amène le ponton entier derrière le brise-lames.",
+        "retour": "Les semences transforment la rive en jardin où les plongeurs se reposent."
+      },
+      {
+        "action": "Lâcher le câble du ponton et suspendre les sacs de graines à la bouée du coffre.",
+        "effet": "Les pêcheurs récupèrent les deux chargements tandis que le ponton se disloque.",
+        "retour": "Le chenal se couvre d’épaves exploitables et la guilde retient une part de tes futures ventes."
+      }
+    ],
+    "echec": {
+      "cause": "Le coffre bascule et coupe la corde du retour.",
+      "reprise": "Suivre les bulles de la pompe jusqu’au caisson de rechange et remonter dans sa cloche.",
+      "trace": "Mara inscrit ton nom à la craie à côté du levier de secours."
+    },
+    "absence": "La guilde ferme le chenal. L’eau pousse les premières graines jusque dans les jardins des pêcheurs d’aval.",
+    "emotion": "Convoitise",
+    "besoins": [
+      "Emplacements de port occupables",
+      "Champ de courant dépendant du coffre"
+    ],
+    "tests": [
+      "Entrer les mains vides dans la cavité après avoir jeté le coffre.",
+      "Revenir par la rive aval et suivre les graines."
+    ]
+  },
+  {
+    "id": "Q059",
+    "titre": "La marche du four",
+    "univers": "Les Terres de verre",
+    "role": "Gardien de four ambulant",
+    "lieu": "Passe des vitraux",
+    "condition": "La ville sur pattes s’immobilise en pleine cristallisation du désert. Le four est le seul véhicule dont les sabots restent chauds.",
+    "signal": "Sous les fenêtres, le sable devient transparent et emprisonne les roues des charrettes.",
+    "alternative": "Le garçon de fournée dessine dans la buée une route vers les dunes encore mates.",
+    "pnj": "Senn, souffleuse de verre, veut évacuer les habitants et son apprenti qui refuse de quitter le quartier des fourneaux.",
+    "replique": "Il croit qu’un maître reste devant son feu. J’aurais dû lui dire où sont passés les autres.",
+    "geste": "Conduire le four à travers les ruelles en laissant derrière toi un étroit sillon de sable meuble pour les habitants.",
+    "obstacle": "À chaque halte, le chemin se referme par l’arrière.",
+    "voies": [
+      {
+        "action": "Renverser les moules vides dans le sillon pour former des marches isolantes.",
+        "effet": "Les habitants franchissent la passe sans courir et l’apprenti ramène les derniers moules.",
+        "retour": "Des artisans vendent des chaussures allégées conçues à partir de ces marches."
+      },
+      {
+        "action": "Ouvrir la chambre de recuisson et embarquer les retardataires par la trappe froide.",
+        "effet": "Le four refroidit, s’immobilise à la sortie du défilé et devient un refuge.",
+        "retour": "Senn enseigne le verre à froid dans la chambre au printemps suivant."
+      }
+    ],
+    "echec": {
+      "cause": "Le sillon se referme entre les familles.",
+      "reprise": "Faire pivoter le four sur ses pattes avant pour dessiner un second chemin en épingle.",
+      "trace": "Une grande spirale visible depuis la ville marque l’ancien détour."
+    },
+    "absence": "Senn allume les fours du quartier. Les survivants passent la nuit dans un îlot de sable chaud.",
+    "emotion": "Entraide",
+    "besoins": [
+      "Terrain à solidification différée",
+      "Véhicule articulé capable de pivoter"
+    ],
+    "tests": [
+      "Faire demi-tour avant le premier arrêt.",
+      "Vérifier la traversée des marcheurs les plus lents en fin de groupe."
+    ]
+  },
+  {
+    "id": "Q060",
+    "titre": "Une montagne dans la cale",
+    "univers": "Les Abysses nomades",
+    "role": "Pilote de bathyscaphe minier",
+    "lieu": "Bassin des Géodes",
+    "condition": "La falaise que tu découpais se met à respirer. Un fragment portant le poste des mineurs part avec elle vers la fosse.",
+    "signal": "Les fenêtres du poste clignotent à chaque inspiration du relief.",
+    "alternative": "Le plan de profondeur dessine un poumon immense sous la station.",
+    "pnj": "Elva, surveillante de taille, est encore reliée à la paroi par le bras de forage.",
+    "replique": "J’ai coupé la foreuse. Ce bruit-là, c’est son cœur.",
+    "geste": "Glisser le bathyscaphe sous la lèvre de roche au moment où elle se soulève pour rejoindre le poste.",
+    "obstacle": "Au repos, les couches de roche se rejoignent et bloquent tout mouvement horizontal.",
+    "voies": [
+      {
+        "action": "Coupler le poste au bathyscaphe et le reprendre par l’ancien rail d’extraction.",
+        "effet": "Les mineurs remontent dans leur poste intact et la paroi redescend librement.",
+        "retour": "Elva transforme la station en observatoire des migrations."
+      },
+      {
+        "action": "Transmettre une vibration par le bras de forage pour inviter la créature à se retourner.",
+        "effet": "Les mineurs quittent le poste par le toit à hauteur du quai.",
+        "retour": "La créature revient écouter les marteaux et dessine un passage dans les récifs."
+      }
+    ],
+    "echec": {
+      "cause": "La roche se referme sur le bathyscaphe.",
+      "reprise": "Sortir par le sas des outils et atteindre le poste à travers la veine qui palpite.",
+      "trace": "Le poste conserve une verrière ouverte sur ton appareil enchâssé dans la paroi."
+    },
+    "absence": "Elva largue le bras entier. Le poste réapparaît des semaines plus tard sous une autre chaîne de montagnes.",
+    "emotion": "Saisissement",
+    "besoins": [
+      "Relief mobile au rythme respiratoire",
+      "Raccords entre sas et rails"
+    ],
+    "tests": [
+      "Essayer de pacifier la créature avant de quitter le quai.",
+      "Vérifier la reprise depuis le sas des outils."
+    ]
+  }
+]

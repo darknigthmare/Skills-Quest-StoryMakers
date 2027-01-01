@@ -1,0 +1,412 @@
+[
+  {
+    "id": "Q031",
+    "titre": "Les pattes de pluie",
+    "univers": "Pampa des antennes",
+    "role": "Pisteuse de troupeaux",
+    "lieu": "Plaine de basalte aux orages secs",
+    "condition": "Le dernier convoi de bêtes de somme n’arrive pas au relais.",
+    "signal": "Des empreintes humides palpitent sur la pierre pourtant sèche.",
+    "alternative": "Le vieux mâle de l’écurie se tourne face au vent et relève ses quatre oreilles.",
+    "pnj": "Luna, conductrice du convoi, a lâché ses bêtes plutôt que de les faire marcher dans les éclairs.",
+    "replique": "Si tu retrouves celle qui boîte, suis-la. C’est la seule qui choisit ses chemins.",
+    "geste": "Galoper d’une coulée de lave à l’autre en devançant la pluie pour lire la direction des traces tant qu’elles brillent.",
+    "obstacle": "Les sabots mouillés effacent leurs propres marques en repassant dans le sens opposé.",
+    "voies": [
+      {
+        "action": "Libérer le vieux mâle et le suivre sous le vent en donnant du mou à la longe.",
+        "effet": "Il rejoint la boiteuse qui a mis le troupeau à l’abri dans une fosse chaude.",
+        "retour": "Le convoi passe à la nuit tombée, conduit par la bête autrefois réformée."
+      },
+      {
+        "action": "Prendre de vitesse le prochain front orageux et rabattre le troupeau vers les antennes désaffectées.",
+        "effet": "Les bêtes rentrent au relais mais leur chemin traverse un ancien terrain de pâture contesté.",
+        "retour": "Les bergers négocient un droit de passage à la première pluie."
+      }
+    ],
+    "echec": {
+      "cause": "Un coup de tonnerre disperse les montures.",
+      "reprise": "Approcher les petits à pied et laisser leur appel rassembler les adultes.",
+      "trace": "La boiteuse garde ses distances quand elle entend le galop du joueur."
+    },
+    "absence": "Les bêtes rejoignent une harde libre et Luna replace les charges sur un traîneau à vent.",
+    "emotion": "Liberté",
+    "besoins": [
+      "Traces à évaporation localisée",
+      "Panique et regroupement du troupeau"
+    ],
+    "tests": [
+      "Revenir après évaporation totale.",
+      "Ouvrir la piste avec une monture différente."
+    ]
+  },
+  {
+    "id": "Q032",
+    "titre": "Le coureur à l’envers",
+    "univers": "Pentes de velours",
+    "role": "Messagère à patins",
+    "lieu": "Ville en terrasses après la fermeture des marchés",
+    "condition": "Un cascadeur masqué vole les recettes des paris de rue.",
+    "signal": "Des rayures en demi-lune remontent les escaliers qui semblent avoir été descendus.",
+    "alternative": "Un marchand peint le portrait d’un voleur passé devant lui le dos au vide.",
+    "pnj": "Côme, jeune patineur accusé à cause de sa posture, veut courir la prochaine finale.",
+    "replique": "Je sais descendre en arrière. Regarde les traces. Lui, il monte.",
+    "geste": "Lire la charge sur chaque carre et reproduire en marche arrière les sauts qui mènent aux câbles des maraîchers.",
+    "obstacle": "Le voleur accroche son dos au câble en montant puis abandonne ses patins avant le toit.",
+    "voies": [
+      {
+        "action": "Remonter le câble suivant avec un panier vide et sauter dans sa cache au dernier virage.",
+        "effet": "Le fugitif a gardé les mises séparées et peut restituer chaque enveloppe.",
+        "retour": "La course rouvre, mais les spectateurs parient désormais sur le prochain larcin."
+      },
+      {
+        "action": "Couper par les auvents en glisse et inviter le voleur à un duel de descente à découvert.",
+        "effet": "Il ôte son masque au départ et la foule reconnaît le collecteur des paris.",
+        "retour": "Côme fait du tracé inverse une épreuve officielle."
+      }
+    ],
+    "echec": {
+      "cause": "Rater la prise du câble et s’écraser dans le marché.",
+      "reprise": "Sauter dans la livraison de paniers qui redescend avec les patins du voleur.",
+      "trace": "Au prochain passage les vendeurs ont installé un filet au-dessus des fruits."
+    },
+    "absence": "Côme est suspendu. Un autre vol commis pendant sa détention finit par le blanchir.",
+    "emotion": "Exaltation",
+    "besoins": [
+      "Usure des roues selon l’appui",
+      "Câbles en boucle et réception sur toile"
+    ],
+    "tests": [
+      "Intercepter le fugitif sans suivre les traces.",
+      "Rater le premier câble puis prendre le suivant."
+    ]
+  },
+  {
+    "id": "Q033",
+    "titre": "Un récif dans les nuages",
+    "univers": "L’archipel vertical",
+    "role": "Navigateur de ballon",
+    "lieu": "Couloir d’altitude des baleines coralliennes",
+    "condition": "Une baleine porte sur le dos la balise d’un aéronef disparu.",
+    "signal": "Des morceaux de corail chaud tombent sur la pontée en remontant le vent.",
+    "alternative": "Le canot radio reçoit le rire d’une enfant au milieu d’un long souffle.",
+    "pnj": "Faro, fils du commandant disparu, veut savoir si quelqu’un a survécu au naufrage.",
+    "replique": "Ne vise pas la lumière. C’est son œil. Le feu du canot clignote deux fois.",
+    "geste": "Laisser refroidir le ballon dans le sillage de l’animal pour s’aligner sur son souffle sans toucher ses nageoires.",
+    "obstacle": "La baleine plonge dans le brouillard dès qu’une flamme apparaît près de son œil.",
+    "voies": [
+      {
+        "action": "Gonfler une voile noire entre le brûleur et la baleine pour accompagner sa montée.",
+        "effet": "Le canot se dégage dans une baie du récif dorsal et les survivants lancent une échelle.",
+        "retour": "Le prochain voyage passe par une zone de repos balisée par les rescapés."
+      },
+      {
+        "action": "Descendre au creux du nuage et faire glisser des radeaux de mousse dans son prochain souffle.",
+        "effet": "Le courant dépose les rescapés sur la mousse mais emporte le journal du commandant.",
+        "retour": "Faro organise une veille pour repêcher les effets ramenés par les vents."
+      }
+    ],
+    "echec": {
+      "cause": "L’animal sonde au moment du contact.",
+      "reprise": "Rentrer la nacelle et rejoindre le panache de bulles de rosée qui révèle sa remontée.",
+      "trace": "La voile trouée limite la hauteur des vols suivants avant réparation."
+    },
+    "absence": "Les rescapés fondent un camp sur le dos de la baleine et reviennent avec la migration.",
+    "emotion": "Émerveillement",
+    "besoins": [
+      "Courants verticaux liés à la respiration",
+      "Détection de lumière et ancrages mobiles"
+    ],
+    "tests": [
+      "Mettre le brûleur en veille avant le contact.",
+      "Reprendre après une plongée hors de vue."
+    ]
+  },
+  {
+    "id": "Q034",
+    "titre": "La chair des rails",
+    "univers": "Périphérie dormante",
+    "role": "Éclaireur de tunnel",
+    "lieu": "Réseau souterrain d’une ville évacuée",
+    "condition": "Des réfugiés traversent un dépôt où des bêtes aveugles ont élu domicile.",
+    "signal": "Une clef posée sur le rail tressaute avant le passage du dernier train.",
+    "alternative": "La doyenne d’un camp pose ses sandales à la sortie du quai et rejoint les enfants pieds nus.",
+    "pnj": "Selo, ancien conducteur, cherche la créature qui suit son train de ravitaillement.",
+    "replique": "À l’arrêt, je l’entends respirer. Quand je repars, elle est déjà devant.",
+    "geste": "Comparer les vibrations du ballast et des conduites d’eau en changeant de galerie pour prendre la bête à revers.",
+    "obstacle": "Le prédateur devance les secousses par les galeries d’entretien et mémorise le bruit de la draisine.",
+    "voies": [
+      {
+        "action": "Lancer un wagon vide sur une voie de garage puis isoler le rail derrière la bête.",
+        "effet": "Les réfugiés passent en silence tandis que le prédateur attend sur une voie morte.",
+        "retour": "Un nid de petits occupe plus tard le wagon vide."
+      },
+      {
+        "action": "Couper la transmission par les rails et attirer la bête vers une résurgence peuplée de poissons.",
+        "effet": "Elle abandonne le train quand la conduite vibre sous les coups de nageoire.",
+        "retour": "Les pêcheurs du camp doivent poser leurs nasses à distance du bassin."
+      }
+    ],
+    "echec": {
+      "cause": "Le prédateur reconnaît la draisine et bondit sur la passerelle.",
+      "reprise": "S’accrocher au panier de visite sous le tablier et laisser passer la rame.",
+      "trace": "Les griffures sur la passerelle signalent la zone de chasse aux prochains voyageurs."
+    },
+    "absence": "Le train roule au pas à chaque traversée du dépôt et les réfugiés campent à l’entrée du tunnel.",
+    "emotion": "Tension",
+    "besoins": [
+      "Propagation des vibrations entre supports",
+      "Prédateur qui apprend un leurre sonore"
+    ],
+    "tests": [
+      "Éprouver le trajet sans utiliser la draisine.",
+      "Réutiliser le même leurre après sa découverte."
+    ]
+  },
+  {
+    "id": "Q035",
+    "titre": "Celui qui prend ma place",
+    "univers": "Jardins d’après",
+    "role": "Gardienne de souvenirs",
+    "lieu": "Quartier pavillonnaire envahi par les glycines",
+    "condition": "Un double du joueur se présente chez les personnes qu’il vient de secourir.",
+    "signal": "Une voisine remercie le joueur pour une seconde visite dont il ne se souvient pas.",
+    "alternative": "Un portillon reproduit le geste d’ouverture du joueur avant même qu’il touche la poignée.",
+    "pnj": "Nora, enfant réfugiée dans une serre, suit ce double pour revoir son ancienne maison.",
+    "replique": "Il marche comme toi jusqu’à la grille. Ensuite il marche comme mon père.",
+    "geste": "Modifier sa propre manière d’entrer dans les maisons et reconnaître le dernier geste imité à chaque bifurcation.",
+    "obstacle": "Chaque témoin prête au double un souvenir différent, qui transforme la suite de son trajet.",
+    "voies": [
+      {
+        "action": "Laisser Nora choisir la démarche et suivre la trace d’un homme portant un enfant endormi.",
+        "effet": "Le double trouve l’entrée basse de la serre où le père avait laissé son dernier message.",
+        "retour": "Nora ouvre la serre à tous ceux qui cherchent une voix familière."
+      },
+      {
+        "action": "Attirer le double devant une vitre sans témoin et marcher en cercle autour de lui.",
+        "effet": "Privé de nouveau modèle, il répète sa première tournée et retrouve la maison d’origine.",
+        "retour": "Les anciens viennent y poser un objet pour que le double raconte leur journée."
+      }
+    ],
+    "echec": {
+      "cause": "Le double prend la démarche d’un fuyard et disparaît dans les fleurs.",
+      "reprise": "Se laisser reconnaître par le chien qui a suivi l’odeur du premier visiteur.",
+      "trace": "Le chien attend chaque soir deux personnes à la même grille."
+    },
+    "absence": "Le double perd les traits du joueur et adopte pour la saison ceux du dernier jardinier du quartier.",
+    "emotion": "Nostalgie",
+    "besoins": [
+      "Rejeu des gestes des visiteurs",
+      "Mémoire des témoins par habitation"
+    ],
+    "tests": [
+      "Commencer après une seule visite antérieure.",
+      "Retrouver le double alors que la vitre a déjà été brisée."
+    ]
+  },
+  {
+    "id": "Q036",
+    "titre": "L’envers de l’armure",
+    "univers": "Tournoi des astres",
+    "role": "Poursuivante de la cour",
+    "lieu": "Arène démontable et faubourgs de toile",
+    "condition": "La championne disparaît au beau milieu de son tour d’honneur.",
+    "signal": "Un destrier sans selle revient avec les grelots de la championne attachés à la crinière.",
+    "alternative": "Des spectateurs acclament la même armure aux deux bouts de la rue.",
+    "pnj": "Isel, écuyère prête à perdre sa place, veut retrouver sa maîtresse avant la cérémonie de mariage.",
+    "replique": "Elle sait bien marcher sous vingt kilos d’acier. C’est quand elle danse qu’on la reconnaît.",
+    "geste": "Suivre le rythme des pas dans la foule des figurants puis mener une ronde pour que la championne se trahisse.",
+    "obstacle": "Les figurants se passent les pièces d’armure à chaque changement de partenaire.",
+    "voies": [
+      {
+        "action": "Faire entrer son cheval dans la ronde et observer qui laisse de la place à son côté blessé.",
+        "effet": "La championne glisse son ruban à l’écuyère et demande un sauf-conduit.",
+        "retour": "Isel porte ce ruban lorsqu’elle prend à son tour la lice."
+      },
+      {
+        "action": "Entrer dans le cercle avec le casque de la disparue et lui offrir de l’échanger contre une danse.",
+        "effet": "Elle avoue sa fuite et invite la cour à entendre elle-même ses raisons.",
+        "retour": "La prochaine cérémonie est remplacée par une épreuve ouverte aux deux familles."
+      }
+    ],
+    "echec": {
+      "cause": "Désigner une doublure devant les gardes.",
+      "reprise": "Aller délivrer la figurante de son armure au vestiaire et emprunter sa sortie sous les gradins.",
+      "trace": "Les figurants sifflent le joueur au salut suivant."
+    },
+    "absence": "La championne s’en va avec la troupe de danse et son cheval cherche un nouveau cavalier.",
+    "emotion": "Malice",
+    "besoins": [
+      "Transmission d’accessoires entre danseurs",
+      "Rythmes des pas et silhouette du cheval"
+    ],
+    "tests": [
+      "Confondre deux figurantes puis reprendre la piste.",
+      "Faire entrer le cheval sans avoir parlé à Isel."
+    ]
+  },
+  {
+    "id": "Q037",
+    "titre": "Les crocs du phare",
+    "univers": "Route des brisants",
+    "role": "Plongeur de nuit",
+    "lieu": "Champs de laminaires au pied d’une tour tournante",
+    "condition": "Les plongeurs du village renoncent au passage sous le phare.",
+    "signal": "Un câble de scaphandre revient sectionné à chaque tour de lumière.",
+    "alternative": "Les congres quittent leurs anfractuosités dès que l’ombre de la tour passe sur le sable.",
+    "pnj": "Zia, dernière gardienne, défend son phare contre ceux qui veulent l’éteindre pour toujours.",
+    "replique": "La nuit de la panne, ils ont tous plongé. C’est en rallumant que j’ai perdu mon frère.",
+    "geste": "Nager par bonds dans la pénombre et faire passer un leurre à la limite du faisceau pour découvrir ce qui le frappe.",
+    "obstacle": "Le reflet du leurre disparaît derrière les algues et l’animal attaque depuis la zone que la lumière vient de quitter.",
+    "voies": [
+      {
+        "action": "Masquer le secteur du récif avec les volets de cuivre et y suivre le prédateur à la nage.",
+        "effet": "Le poisson regagne son abri, une épave dont les arêtes coupent les câbles tendus.",
+        "retour": "Zia peint la silhouette de l’épave sur les cartes des plongeurs."
+      },
+      {
+        "action": "Amener une lampe sous l’eau et attirer le poisson hors du dédale d’algues en balayant le sable.",
+        "effet": "Les plongeurs contournent l’épave rendue visible par la fuite du banc.",
+        "retour": "Le phare signale maintenant une route de plongée décalée de sa route navale."
+      }
+    ],
+    "echec": {
+      "cause": "Le poisson emporte le leurre et tend le tuyau.",
+      "reprise": "Décrocher la ceinture lestée et remonter au palier sous la plate-forme de service.",
+      "trace": "Les plongeurs retrouvent le lest près de la lame de métal qui a piégé l’équipe précédente."
+    },
+    "absence": "La tour reste allumée. Le village construit un ponton beaucoup plus loin.",
+    "emotion": "Appréhension",
+    "besoins": [
+      "Occlusion mobile du faisceau",
+      "Poisson réactif aux reflets et câble tendu"
+    ],
+    "tests": [
+      "Explorer l’épave une fois le secteur masqué.",
+      "Faire une tentative sans équiper le leurre."
+    ]
+  },
+  {
+    "id": "Q038",
+    "titre": "Les pas du colosse",
+    "univers": "Prairie des dormeurs",
+    "role": "Porteuse de graines",
+    "lieu": "Plateau agricole sur le dos d’un géant endormi",
+    "condition": "La montagne vivante commence à rouler sur le flanc.",
+    "signal": "De minuscules puits s’ouvrent en ligne sous les sillons trempés.",
+    "alternative": "Des hérons courent d’un champ à l’autre sans jamais regarder le ciel.",
+    "pnj": "Od, semeur aveugle, veut éloigner du cœur du géant la larve qui le réveille.",
+    "replique": "Ce n’est pas le sol qui tremble. Pose le coude. Quelque chose y creuse.",
+    "geste": "Planter la bêche dans la terre et surfer sur le sillon mobile pour devancer la larve avant le prochain mouvement du géant.",
+    "obstacle": "En se retournant, le colosse inverse la pente et inonde les passages proches du cœur.",
+    "voies": [
+      {
+        "action": "Détourner l’irrigation dans un canal sec et laisser la larve remonter l’humidité vers les épaules.",
+        "effet": "Elle perce la peau loin des cultures et déploie une paire d’ailes diaphanes.",
+        "retour": "Son ancienne galerie ventile les caves de la récolte."
+      },
+      {
+        "action": "Ouvrir les réserves de compost et diriger les hérons sur la trace qui en sort.",
+        "effet": "Les oiseaux emportent la larve et sauvent le cœur, mais les réserves se répandent.",
+        "retour": "Les herbes folles dessinent sur le dos du géant la piste de la dernière course."
+      }
+    ],
+    "echec": {
+      "cause": "La larve entre dans la grotte d’une ancienne racine.",
+      "reprise": "Prendre de vitesse sa sortie en glissant sur le flanc mouillé du colosse.",
+      "trace": "Une longue cicatrice dévie le canal paysan au printemps."
+    },
+    "absence": "Le géant se lève et les familles déplacent leurs potagers dans des paniers suspendus.",
+    "emotion": "Émerveillement",
+    "besoins": [
+      "Terrain dont l’inclinaison varie",
+      "Sillons et larve attirée par l’eau"
+    ],
+    "tests": [
+      "Tester la poursuite pendant une bascule complète.",
+      "Trouver l’ancienne racine avant l’éveil."
+    ]
+  },
+  {
+    "id": "Q039",
+    "titre": "La femme au manteau d’été",
+    "univers": "Les plis du midi",
+    "role": "Coursier entre les heures",
+    "lieu": "Quartier de bureaux pris dans trois saisons",
+    "condition": "Un témoin du lendemain vient de franchir la frontière des saisons.",
+    "signal": "Des empreintes de sable brûlant crissent sur le verglas de la gare.",
+    "alternative": "Un distributeur recrache dans la rue la photo d’une inconnue en tenue de plage.",
+    "pnj": "Nabil, photographe de rue, veut retrouver la femme avant qu’elle ne rencontre son propre passé.",
+    "replique": "Sa photo de demain sèche encore dans mon bac. Elle m’a payé hier.",
+    "geste": "Changer de saison en pleine poursuite pour repérer les effets décalés du passage de la fugitive.",
+    "obstacle": "Le même vestibule est ouvert en été, inondé en automne, fermé par une grille en hiver.",
+    "voies": [
+      {
+        "action": "Geler son sillage d’automne et le longer jusqu’au toit à l’heure d’été.",
+        "effet": "La femme attend une seconde version d’elle-même et accepte de lui laisser une lettre.",
+        "retour": "La lettre revient plusieurs années plus tard avec une seconde écriture sous la sienne."
+      },
+      {
+        "action": "Fermer le tourniquet dans le passé et accueillir la fugitive avant qu’elle ne commence à courir.",
+        "effet": "Elle renonce à la rencontre et rend au photographe la pellicule des jours à venir.",
+        "retour": "La boutique ne montre plus que des scènes du jour même."
+      }
+    ],
+    "echec": {
+      "cause": "Franchir la mauvaise saison et arriver derrière la seconde femme.",
+      "reprise": "Reconnaître le premier tirage grâce au sel laissé par le sable sur son revers.",
+      "trace": "Une raie blanche traverse les clichés de cette journée."
+    },
+    "absence": "Les deux femmes se croisent. L’une garde les souvenirs de l’autre et quitte la gare en manteau d’hiver.",
+    "emotion": "Vertige",
+    "besoins": [
+      "Trois états saisonniers synchronisés",
+      "Empreintes transférées entre périodes"
+    ],
+    "tests": [
+      "Tester la résolution depuis l’hiver avant le départ de la course.",
+      "Distinguer les deux personnes sans recourir à la couleur."
+    ]
+  },
+  {
+    "id": "Q040",
+    "titre": "Le roi des poubelles",
+    "univers": "Parc du lendemain",
+    "role": "Veilleuse de parc nocturne",
+    "lieu": "Jardins suspendus d’une mégapole",
+    "condition": "Les cuisines de rue signalent un vol de casseroles après la fermeture.",
+    "signal": "Les couvercles descendent en file indienne une rampe de livraison.",
+    "alternative": "Le monte-charge réclame une surcharge alors que le panier semble vide.",
+    "pnj": "Vio, cantinière aux fourneaux froids, veut sauver le premier petit déjeuner des ouvriers de nuit.",
+    "replique": "Si tu le vois, préviens-le qu’il m’a pris ma grande marmite avec le dîner dedans.",
+    "geste": "Rouler dans un chariot de plonge derrière le cortège de casseroles et repérer le petit animal qui commande les virages.",
+    "obstacle": "À chaque tintement brutal, la bande de crabes des jardins change de carapace et se disperse.",
+    "voies": [
+      {
+        "action": "Faire rouler le couvercle du chef vers les bacs à fleurs en suivant le rythme de ses pinces.",
+        "effet": "Il abandonne la marmite pour un cache-pot à sa taille et la bande l’imite.",
+        "retour": "Un défilé de pots traverse le marché aux fleurs à l’aube."
+      },
+      {
+        "action": "Embarquer les crabes dans le monte-charge et les conduire au dépôt de vaisselle cabossée.",
+        "effet": "Les casseroles propres reviennent par le panier de service et la cantine ouvre à temps.",
+        "retour": "Vio réserve une écuelle au roi sous chaque nouvel étal."
+      }
+    ],
+    "echec": {
+      "cause": "Le chariot percute la rampe et les crabes changent de coquille.",
+      "reprise": "Étaler la nappe cirée en glissoire et suivre le seul couvercle qui remonte la pente.",
+      "trace": "La grande nappe garde une découpe en forme de pince."
+    },
+    "absence": "Les ouvriers mangent froid et regardent passer leur soupe au milieu des hortensias.",
+    "emotion": "Amusement",
+    "besoins": [
+      "Crabes capables d’échanger leurs abris",
+      "Couvercles roulants sensibles aux chocs"
+    ],
+    "tests": [
+      "Intercepter le cortège avant le premier échange.",
+      "Provoquer volontairement le fracas à l’arrivée."
+    ]
+  }
+]

@@ -1,0 +1,306 @@
+{
+  "id": "Q021",
+  "version": "fanal-1",
+  "titre": "Le virage des fantômes",
+  "question": "Qui a tourné le fanal au sixième top du rallye ?",
+  "regle": "À la sixième minute, le plomb mécanique est tombé. Le levier ne peut pivoter qu’à la main. Seuls les trois arbitres présents dans le secteur possèdent une clef, fixée à leur bracelet scellé. Les temps de piste sont des minima, chronos déjà synchronisés.",
+  "depart": "fanal",
+  "debut": 8,
+  "briefing": 13,
+  "ordre": "Mina appelle au micro. « Les premiers sont en carrière. Trouve-moi qui a tourné la flèche. »",
+  "lieux": {
+    "fanal": "Lacet du fanal",
+    "garage": "Garage des motoneiges",
+    "lac": "Poste du lac",
+    "tribune": "Tribune du départ",
+    "abri": "Refuge des bénévoles"
+  },
+  "pistes": [
+    [
+      "fanal",
+      "garage",
+      4
+    ],
+    [
+      "fanal",
+      "lac",
+      4
+    ],
+    [
+      "fanal",
+      "tribune",
+      2
+    ],
+    [
+      "fanal",
+      "abri",
+      2
+    ],
+    [
+      "garage",
+      "tribune",
+      3
+    ],
+    [
+      "lac",
+      "tribune",
+      3
+    ],
+    [
+      "garage",
+      "abri",
+      3
+    ]
+  ],
+  "scene": {
+    "minute": 6,
+    "lieu": "fanal"
+  },
+  "auteur": "Lise",
+  "suspects": {
+    "Ivo": {
+      "mobile": "Le pilote de son équipe connaît la carrière par cœur.",
+      "trajet": [
+        [
+          0,
+          "tribune"
+        ],
+        [
+          3,
+          "garage"
+        ],
+        [
+          5,
+          "garage"
+        ],
+        [
+          7,
+          "garage"
+        ]
+      ],
+      "conteste": "Ivo refuse de serrer la main du jury. « Faites tourner la bobine du treuil au garage. »"
+    },
+    "Nadja": {
+      "mobile": "Une course sur le lac épuiserait les réserves de carburant de son poste.",
+      "trajet": [
+        [
+          0,
+          "tribune"
+        ],
+        [
+          5,
+          "lac"
+        ],
+        [
+          7,
+          "lac"
+        ]
+      ],
+      "conteste": "Nadja laisse une photo sur la table. « Le projecteur du lac a une sacrée portée. Moi, beaucoup moins. »"
+    },
+    "Lise": {
+      "mobile": "Elle a demandé de fermer la piste au lever du jour.",
+      "trajet": [
+        [
+          0,
+          "tribune"
+        ],
+        [
+          4,
+          "abri"
+        ],
+        [
+          6,
+          "fanal"
+        ],
+        [
+          8,
+          "tribune"
+        ]
+      ],
+      "conteste": "Lise serre le brassard contre elle. « Tu peux l’établir ou tu essaies de me faire parler ? »"
+    }
+  },
+  "chronologie": [
+    {
+      "minute": 0,
+      "fait": "Départ du chronomètre. Les trois arbitres quittent la tribune."
+    },
+    {
+      "minute": 4,
+      "fait": "À l’abri, Lise emprunte la parka rouge d’Ivo pour couvrir sa propre veste trouée."
+    },
+    {
+      "minute": 6,
+      "fait": "Lise tourne le fanal après avoir entendu le lac craquer."
+    },
+    {
+      "minute": 7,
+      "fait": "Les premiers équipages s’engagent dans la carrière."
+    },
+    {
+      "minute": 7,
+      "fait": "Le bénévole de l’abri antidate un billet pour couvrir le départ de Lise."
+    },
+    {
+      "minute": 8,
+      "fait": "Lise rejoint la tribune. Mina reçoit les premiers appels."
+    }
+  ],
+  "indices": {
+    "givre": {
+      "lieu": "fanal",
+      "source": "Plaque photo du commissaire",
+      "geste": "Rétroéclairer le négatif encore collé à la glace.",
+      "texte": "Sur le négatif du cinquième top, Ivo se tient contre la porte verte du garage. Une tache d’eau gagne le visage.",
+      "cout": 1,
+      "type": "constat",
+      "presence": [
+        "Ivo",
+        5,
+        "garage"
+      ],
+      "avant": 12,
+      "perte": "L’eau de fonte envahit le négatif avant que tu puisses l’extraire."
+    },
+    "miroir": {
+      "lieu": "fanal",
+      "source": "Miroir du téléobjectif",
+      "geste": "Faire pivoter la bobine sous le miroir d’agrandissement.",
+      "texte": "Au septième top, Nadja remplace la lampe du poste du lac. Son reflet traverse la lentille à découvert.",
+      "cout": 1,
+      "type": "constat",
+      "presence": [
+        "Nadja",
+        7,
+        "lac"
+      ]
+    },
+    "treuil": {
+      "lieu": "garage",
+      "source": "Film de démonstration du treuil",
+      "geste": "Rejouer au ralenti le dérapage de la motoneige.",
+      "texte": "Ivo saute du treuil devant le garage au septième top. Le chronomètre du rallye passe dans le même plan.",
+      "cout": 1,
+      "type": "constat",
+      "presence": [
+        "Ivo",
+        7,
+        "garage"
+      ]
+    },
+    "plongee": {
+      "lieu": "lac",
+      "source": "Caisson du plongeur",
+      "geste": "Remonter le caisson de plongée et faire défiler ses images.",
+      "texte": "Au cinquième top, Nadja aide le plongeur à enfiler ses gants sur le ponton du poste du lac.",
+      "cout": 1,
+      "type": "constat",
+      "presence": [
+        "Nadja",
+        5,
+        "lac"
+      ]
+    },
+    "parka": {
+      "lieu": "fanal",
+      "source": "Parole du jeune fanion",
+      "geste": "Demander au jeune fanion ce qui a bougé dans le halo.",
+      "texte": "« J’ai vu la parka rouge devant le levier quand le plomb a sauté. C’était Ivo. »",
+      "cout": 1,
+      "type": "declaration",
+      "temoin": "jeune fanion",
+      "verite": "erreur",
+      "presence": [
+        "Ivo",
+        6,
+        "fanal"
+      ]
+    },
+    "billet": {
+      "lieu": "tribune",
+      "source": "Feuille de service",
+      "geste": "Lire le billet manuscrit épinglé sous la radio.",
+      "texte": "Sur le billet timbré du garage, le bénévole a inscrit Lise au garage au cinquième top.",
+      "cout": 1,
+      "type": "declaration",
+      "temoin": "bénévole",
+      "verite": "falsification",
+      "presence": [
+        "Lise",
+        5,
+        "garage"
+      ]
+    },
+    "cuivre": {
+      "lieu": "abri",
+      "source": "Relief du tampon",
+      "geste": "Présenter le billet à la lumière du poêle.",
+      "texte": "La marque en relief montre une dent cassée. Seule la presse de l’abri présente ce défaut. Le billet qui prétend provenir du garage a été fabriqué ici.",
+      "cout": 1,
+      "type": "constat",
+      "exige": "billet",
+      "refute": "billet"
+    },
+    "reflet": {
+      "lieu": "abri",
+      "source": "Miroir de sécurité",
+      "geste": "Faire défiler les clichés de la sortie de l’abri.",
+      "texte": "Au quatrième top, Lise quitte l’abri en enfilant la parka rouge d’Ivo.",
+      "cout": 1,
+      "type": "constat",
+      "presence": [
+        "Lise",
+        4,
+        "abri"
+      ],
+      "refute": "parka"
+    },
+    "vente": {
+      "lieu": "garage",
+      "source": "Déclaration du mécanicien",
+      "geste": "Faire asseoir le mécanicien loin des micros.",
+      "texte": "« Le pilote d’Ivo a essayé le raccourci de la carrière hier soir. J’ai monté moi-même les crampons. »",
+      "cout": 1,
+      "type": "declaration",
+      "temoin": "mécanicien",
+      "verite": "sincere"
+    },
+    "fissure": {
+      "lieu": "lac",
+      "source": "Épaisseur de la glace",
+      "geste": "Éclairer la glace en rasant le ponton.",
+      "texte": "Une fissure vive rejoint le tracé du rallye. Des éclats de pneu sont pris entre les plaques.",
+      "cout": 1,
+      "type": "constat",
+      "epilogue": "Les pilotes montrent le morceau de gomme coincé entre les plaques. La direction renonce à contester le danger."
+    },
+    "cire": {
+      "lieu": "abri",
+      "type": "constat",
+      "source": "Pellicule du visiophone des secours",
+      "geste": "Revoir le dernier appel d’essai sur le visiophone des secours.",
+      "texte": "Au troisième top, Ivo se présente au combiné fixé dans le garage. Le retour montre ses gants sur la manivelle.",
+      "cout": 1,
+      "presence": [
+        "Ivo",
+        3,
+        "garage"
+      ]
+    }
+  },
+  "conclusion": "Lise rejoint le jury. « J’ai entendu le lac s’ouvrir sous le premier train de pneus. On m’a dit de laisser passer les autres. »",
+  "sorties": {
+    "publier": {
+      "action": "Faire entendre les preuves à la foule.",
+      "effet": "Le départ s’interrompt enfin. Les arbitres cèdent le micro aux pilotes.",
+      "retour": "Au rallye suivant, les pilotes peuvent suspendre le départ par un signal commun."
+    },
+    "secourir": {
+      "action": "Guider les derniers véhicules par la crête et conserver le dossier.",
+      "effet": "Lise descend aider les premiers équipages dans la carrière pendant que tu ouvres la crête.",
+      "retour": "Au printemps, les pilotes te conduisent à la brèche que le dégel a mise à nu."
+    }
+  },
+  "sequelles": "Au banquet, la place de chaque personne accusée sans preuve reste vide."
+}

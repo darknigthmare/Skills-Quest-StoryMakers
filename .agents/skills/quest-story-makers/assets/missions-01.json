@@ -1,0 +1,412 @@
+[
+  {
+    "id": "Q001",
+    "titre": "Le jour de nuit",
+    "univers": "Les Détroits de verre",
+    "role": "Gardienne du feu",
+    "lieu": "Lanterne de l’île Haute",
+    "condition": "La nuit polaire tombe avant le départ du dernier planeur.",
+    "signal": "Un coup sur deux, le phare éclaire les ailes couvertes de givre.",
+    "alternative": "Des coups de clé à molette montent de la cale où le treuil a gelé.",
+    "pnj": "Orme veut faire décoller sa fille pour qu’elle cartographie la passe.",
+    "replique": "Si tu lui fais un bout de jour, elle se charge du reste.",
+    "geste": "Pivoter les miroirs à la main et suivre le reflet avant de libérer la chaleur accumulée.",
+    "obstacle": "Un seul récepteur pourra chauffer avant la nuit. Le reflet qui frappe le mur en fait éclater la glace.",
+    "voies": [
+      {
+        "action": "Dégeler le planeur sur la terrasse.",
+        "effet": "La pilote décolle et survole les hauts-fonds.",
+        "retour": "Ses croquis rendent visibles les récifs du détroit dès l’entrée."
+      },
+      {
+        "action": "Réchauffer le treuil du chantier naval.",
+        "effet": "Les ouvriers se hissent hors de la cale.",
+        "retour": "Leur remorqueur ouvre un passage dans la digue de la dernière baie."
+      }
+    ],
+    "echec": {
+      "cause": "Une décharge frappe la pierre.",
+      "reprise": "Éventer la lentille, puis corriger le dernier reflet.",
+      "trace": "Une étoile de givre reste gravée dans le mur."
+    },
+    "absence": "Orme redescend à la corde et passe la nuit à distribuer les couvertures du planeur.",
+    "emotion": "Responsabilité",
+    "besoins": [
+      "Trajet du rayon et étages du phare",
+      "Refroidissement persistant"
+    ],
+    "tests": [
+      "Tenter le tir à contre-sens et vérifier la reprise.",
+      "Quitter après le choix et retrouver son effet dans la baie."
+    ]
+  },
+  {
+    "id": "Q002",
+    "titre": "Le ventre de la baie",
+    "univers": "Les Détroits de verre",
+    "role": "Pilote du submersible",
+    "lieu": "Lagune des hauts-fonds",
+    "condition": "La sirène du port se tait sous le brouillard.",
+    "signal": "La brume s’arrache un instant sur le toit du refuge et sur la balise de mer.",
+    "alternative": "Saël frappe la coque depuis l’embarcadère, puis le large répond par deux notes de cuivre.",
+    "pnj": "Saël, pilote du refuge, refuse de partir avant de savoir où cacher son bateau.",
+    "replique": "Je peux t’apprendre à filer sans un remous. Il va falloir venir me chercher.",
+    "geste": "Se glisser entre les récifs en alternant écoute de proximité et impulsions de sonar.",
+    "obstacle": "Le patrouilleur repère la troisième émission avant un déplacement.",
+    "voies": [
+      {
+        "action": "Remonter au refuge sous les pontons.",
+        "effet": "Saël embarque et étouffe le bruit du moteur.",
+        "retour": "Dans le détroit, les appels du sonar ne déclenchent plus la poursuite."
+      },
+      {
+        "action": "Atteindre la balise de mer et récupérer son optique.",
+        "effet": "Le brouillard se déchire autour du périscope.",
+        "retour": "La portée de vue de proximité augmente dans la dernière baie."
+      }
+    ],
+    "echec": {
+      "cause": "La patrouille localise le submersible.",
+      "reprise": "Repartir dans le sillage d’une barge et avancer entre les émissions.",
+      "trace": "La coque garde une marque de projecteur."
+    },
+    "absence": "Saël prend le premier bac de la nuit avec les familles du refuge.",
+    "emotion": "Suspense",
+    "besoins": [
+      "Visibilité partielle par case",
+      "Repérage selon la fréquence des impulsions"
+    ],
+    "tests": [
+      "Émettre trois fois sur place puis avancer.",
+      "Relier chaque destination à son avantage propre."
+    ]
+  },
+  {
+    "id": "Q003",
+    "titre": "Les deux aurores",
+    "univers": "Les Détroits de verre",
+    "role": "Capitaine du convoi",
+    "lieu": "Passe du Grand Verre",
+    "condition": "Le convoi atteint la dernière baie et demande un cap.",
+    "signal": "Le sémaphore du port clignote derrière une ligne de brisants.",
+    "alternative": "La cloche du cap résonne sur la fréquence de la flottille.",
+    "pnj": "Iria cherche une terre pour les épuisés, son second réclame la mer libre.",
+    "replique": "J’ai deux cartes. Sur l’une on arrive, sur l’autre on disparaît.",
+    "geste": "Franchir la passe en exploitant les secours obtenus puis orienter le dernier feu depuis la tour.",
+    "obstacle": "Le blocus coupe la route directe. Une fois la voie éclairée, tous les bateaux s’y engagent.",
+    "voies": [
+      {
+        "action": "Allumer le chenal du port libre.",
+        "effet": "Les familles débarquent sous les fenêtres des habitants.",
+        "retour": "La halle devient un quartier habité et Iria y ouvre son école de navigation."
+      },
+      {
+        "action": "Allumer la balise du cap.",
+        "effet": "Les navires passent au large du blocus.",
+        "retour": "La flottille transforme ses ponts en village et revient au printemps sous un nouveau pavillon."
+      }
+    ],
+    "echec": {
+      "cause": "Le feu se brise sur un mur.",
+      "reprise": "Ventiler la chambre et viser avec la lumière restante.",
+      "trace": "Le pavillon du convoi porte la brûlure en étoile."
+    },
+    "absence": "Les capitaines se séparent et les deux ports raconteront chacun avoir perdu l’autre.",
+    "emotion": "Délivrance",
+    "besoins": [
+      "Lecture des deux sauvetages précédents",
+      "Navigation et optique enchaînées"
+    ],
+    "tests": [
+      "Finir sans aide puis avec les quatre combinaisons.",
+      "Confirmer que le dernier miroir seul ne suffit pas à franchir la passe."
+    ]
+  },
+  {
+    "id": "Q004",
+    "titre": "Le pays qui penche",
+    "univers": "La ville aux haubans",
+    "role": "Acrobate des marchés",
+    "lieu": "Bazars de la grande suspension",
+    "condition": "Le contrepoids du palais tombe pendant la fête des eaux.",
+    "signal": "Les fruits dévalent vers les fenêtres tandis que les étals glissent sur leurs rails.",
+    "alternative": "Le son des cloches descend d’une octave à chaque câble qui se tend.",
+    "pnj": "Deme, architecte disgraciée, doit convaincre les marchands de lâcher leurs boutiques pour sauver la ville.",
+    "replique": "Ma maison est la première du rang. Coupe la mienne.",
+    "geste": "Faire glisser les maisons sur la charpente pour remettre la place d’aplomb sans balayer la foule.",
+    "obstacle": "Les habitants qui franchissent la place déplacent eux aussi son centre de gravité.",
+    "voies": [
+      {
+        "action": "Laisser filer le palais vide et remonter les archives.",
+        "effet": "Le quartier repose sur le toit du palais suspendu.",
+        "retour": "Les contrats rescapés rendent leurs échoppes aux locataires expulsés."
+      },
+      {
+        "action": "Faire rouler les citernes en travers du pont.",
+        "effet": "Les fontaines servent de lest pour ralentir la chute.",
+        "retour": "L’eau revient dans les étages hauts et les marchands tiennent audience au lavoir."
+      }
+    ],
+    "echec": {
+      "cause": "La place dépasse la verticale.",
+      "reprise": "Descendre en rappel jusqu’au marché accroché sous le pont et retendre le câble de secours.",
+      "trace": "Les enseignes sont repeintes dans les deux sens."
+    },
+    "absence": "Deme scie sa propre charpente et perd tout le rang des maisons à loyers.",
+    "emotion": "Vertige",
+    "besoins": [
+      "Plateau incliné et masses du décor",
+      "Foule lisible avant le transfert"
+    ],
+    "tests": [
+      "Déplacer les citernes avant que la foule traverse.",
+      "Vérifier la lisibilité des prises une fois le plateau inversé."
+    ]
+  },
+  {
+    "id": "Q005",
+    "titre": "Ceux du dimanche",
+    "univers": "La ligue des terminus",
+    "role": "Gardienne de but",
+    "lieu": "Stade de la gare maritime",
+    "condition": "Le dernier train pour l’intérieur doit quitter le quai au coup de sifflet final.",
+    "signal": "Les supporters rangent leurs banderoles et montrent les retardataires sur le pont.",
+    "alternative": "Le haut-parleur de la gare couvre les chants à chaque arrêt du ballon.",
+    "pnj": "Jules, capitaine adverse, veut gagner son premier titre mais son petit frère court encore sur la passerelle.",
+    "replique": "Je vais tirer pour de vrai. Toi, gagne-nous du temps.",
+    "geste": "Relancer le ballon sur les verrières inclinées pour prolonger le jeu pendant que les familles gagnent les quais.",
+    "obstacle": "Le panache de la locomotive masque la cage à chaque changement de voie.",
+    "voies": [
+      {
+        "action": "Faire rebondir les relances entre les deux ailiers.",
+        "effet": "Les voyageurs montent au terme du plus long échange de la saison.",
+        "retour": "L’équipe adverse vient s’entraîner le dimanche sous la verrière."
+      },
+      {
+        "action": "Monter à l’attaque en laissant le but vide.",
+        "effet": "Le but en or libère la foule qui retient les portières pour les derniers arrivants.",
+        "retour": "Jules accroche les gants de la gardienne au-dessus de la sortie du quai."
+      }
+    ],
+    "echec": {
+      "cause": "Un tir passe dans la vapeur et le match s’arrête.",
+      "reprise": "Traverser les tribunes par les rampes et emporter les bagages sur le chariot de l’intendant.",
+      "trace": "Le train part sans la coupe, exposée dans la gare fermée."
+    },
+    "absence": "Le personnel retient les enfants à la consigne jusqu’au retour du bateau.",
+    "emotion": "Complicité",
+    "besoins": [
+      "Rebonds orientés sur verrières",
+      "Voyageurs visibles depuis le terrain"
+    ],
+    "tests": [
+      "Marquer avant la première vapeur.",
+      "Perdre le match puis réussir le départ par les tribunes."
+    ]
+  },
+  {
+    "id": "Q006",
+    "titre": "L’audience des pierres",
+    "univers": "Orbite d’ardoise",
+    "role": "Interprète en apesanteur",
+    "lieu": "Tribunal suspendu au-dessus de la mine",
+    "condition": "Le sol renvoie chaque frappe de forage avec un temps d’avance.",
+    "signal": "Des cristaux se soulèvent avant même que les marteaux retombent.",
+    "alternative": "Une pulsation remonte dans les accoudoirs des juges à chaque question.",
+    "pnj": "Yal veut convaincre le tribunal que sa lune est habitée avant la reprise de la concession.",
+    "replique": "Ne leur traduis rien. Fais-les asseoir sur la réponse.",
+    "geste": "Réorienter la pesanteur du prétoire pour que ses bancs frappent la roche et laissent à la lune le temps de répondre.",
+    "obstacle": "Le juge coupe toute répétition exacte, qu’il prend pour un simple écho.",
+    "voies": [
+      {
+        "action": "Poser une question irrégulière en lâchant les bancs à différentes hauteurs.",
+        "effet": "La lune complète une pause que personne dans la salle ne pouvait prévoir.",
+        "retour": "Les séances futures réservent un silence à la voix du sous-sol."
+      },
+      {
+        "action": "Suspendre les marteaux et faire vibrer les sièges vides.",
+        "effet": "Le plan de la salle se dessine dans les cristaux, avec une place supplémentaire.",
+        "retour": "On construit une chambre d’ambassade autour de la faille."
+      }
+    ],
+    "echec": {
+      "cause": "La salle se remplit de poussière et les juges lèvent la séance.",
+      "reprise": "Conduire le greffier dans le puits pour recueillir une réponse par contact.",
+      "trace": "Le jugement reste consultable au fond de la mine."
+    },
+    "absence": "Yal occupe le puits et l’audience reprend en son absence.",
+    "emotion": "Émerveillement",
+    "besoins": [
+      "Gravité orientable et délais audibles",
+      "Réponse lisible par le mouvement des sièges"
+    ],
+    "tests": [
+      "Tester une suite régulière puis la rompre.",
+      "Couper le son et obtenir la réponse par les cristaux."
+    ]
+  },
+  {
+    "id": "Q007",
+    "titre": "Une minute de retard",
+    "univers": "Le réseau des absents",
+    "role": "Conductrice de tramway",
+    "lieu": "Boucle du viaduc des pins",
+    "condition": "Un tram disparu il y a trente ans demande la voie derrière la rame du soir.",
+    "signal": "Les vitres reflètent une gare qui n’existe plus.",
+    "alternative": "La vieille poinçonneuse répond à l’appel d’un contrôleur mort depuis longtemps.",
+    "pnj": "Nelo, aiguilleur retraité, a juré de finir le service où sa sœur a disparu.",
+    "replique": "Si elle te demande quel jour on est, laisse-moi lui dire.",
+    "geste": "Passer de la ligne neuve à la ligne disparue en roulant pour reconstruire une voie devant la rame fantôme.",
+    "obstacle": "Une section basculée se referme dès que le dernier bogie la quitte.",
+    "voies": [
+      {
+        "action": "Accrocher la rame ancienne et la tirer au dépôt actuel.",
+        "effet": "Les voyageurs descendent devant leurs enfants devenus adultes.",
+        "retour": "Nelo et sa sœur assurent ensemble le premier départ de la ligne retrouvée."
+      },
+      {
+        "action": "Faire passer l’aiguillage du terminus dans le passé.",
+        "effet": "La rame termine sa tournée trente ans plus tôt.",
+        "retour": "Au retour, la photo de famille de l’aiguilleur inclut tous les disparus."
+      }
+    ],
+    "echec": {
+      "cause": "L’attelage rompt entre les époques.",
+      "reprise": "Repartir à reculons au son de la poinçonneuse et pousser la rame depuis l’ancienne boucle.",
+      "trace": "Un wagon de chaque époque reste assemblé à l’autre."
+    },
+    "absence": "Nelo repart seul dans le dernier wagon pour retrouver sa sœur.",
+    "emotion": "Nostalgie",
+    "besoins": [
+      "Deux états du réseau ferré",
+      "Persistance à l’échelle du wagon"
+    ],
+    "tests": [
+      "Changer de ligne avec un seul essieu engagé.",
+      "Revenir voir la photo après les deux arrivées."
+    ]
+  },
+  {
+    "id": "Q008",
+    "titre": "La chambre à marée",
+    "univers": "L’archipel des veilleurs",
+    "role": "Plongeuse hospitalière",
+    "lieu": "Hôpital sous la baie",
+    "condition": "Les pompes cessent de tourner pendant la remontée de la maternité flottante.",
+    "signal": "Des bulles dessinent un plafond provisoire dans le couloir submergé.",
+    "alternative": "La veilleuse de l’infirmière suit le monte-charge de l’autre côté du verre.",
+    "pnj": "Loë ne quittera pas la chambre de son patient tant qu’il pourra encore entendre sa voix.",
+    "replique": "Il a peur du noir. Garde ma lampe en face de la sienne.",
+    "geste": "Déplacer une poche d’air sous les voûtes pour soulever la chambre tout en gardant les deux lampes en vue.",
+    "obstacle": "Une cloche d’air trop large s’échappe par les fenêtres brisées de la cage.",
+    "voies": [
+      {
+        "action": "Orienter la poussée vers le jardin intérieur.",
+        "effet": "La chambre rejoint le bassin du toit avec son équipage.",
+        "retour": "Le jardin accueille la première salle de repos à ciel ouvert."
+      },
+      {
+        "action": "Déverrouiller la cloche d’observation et l’amarrer au monte-charge.",
+        "effet": "Les deux cabines émergent côte à côte dans la rade.",
+        "retour": "Les pêcheurs convertissent les cabines en dispensaire itinérant."
+      }
+    ],
+    "echec": {
+      "cause": "La poche éclate au passage d’une poutre.",
+      "reprise": "Suivre la lampe jusque sous l’auvent et utiliser le soufflet des portes étanches.",
+      "trace": "Une banquette de la salle d’attente flotte encore au milieu de la baie."
+    },
+    "absence": "Loë arrime la chambre dans une grotte sèche et attend la marée basse.",
+    "emotion": "Tendresse",
+    "besoins": [
+      "Poussée localisée et parois inclinées",
+      "Visibilité mutuelle des lampes"
+    ],
+    "tests": [
+      "Vider la cloche avant le coude.",
+      "Finir en empruntant la voie du jardin sans perdre la lampe."
+    ]
+  },
+  {
+    "id": "Q009",
+    "titre": "La piste d’encre",
+    "univers": "Presse libre",
+    "role": "Courrière à roulettes",
+    "lieu": "Rotatives du quartier blanc",
+    "condition": "La dernière édition efface de la carte le quartier où travaille la rédaction.",
+    "signal": "Les rues s’arrêtent au bord des marges blanches.",
+    "alternative": "Un grondement accélère sous les roues juste avant le prochain passage sous presse.",
+    "pnj": "Ada voudrait réimprimer l’adresse de ses voisins sans livrer la cache de ceux qu’elle héberge.",
+    "replique": "Laisse un blanc à ma porte. Je saurai rentrer.",
+    "geste": "Tracer une rue continue avec ses roues encrées sur des rouleaux qui tournent en sens opposés.",
+    "obstacle": "Le trajet imprimé devient une vraie voie ouverte à tous, poursuivants compris.",
+    "voies": [
+      {
+        "action": "Écrire un raccourci en encre invisible sous le marché.",
+        "effet": "Les voisins retrouvent le chemin à la lumière des fours.",
+        "retour": "Un réseau de rues secrètes s’ouvre chaque matin à la cuisson du pain."
+      },
+      {
+        "action": "Faire de la rue principale le titre du journal.",
+        "effet": "Le quartier revient en pleine page et la foule ralentit les poursuivants.",
+        "retour": "Les vendeurs de journaux tiennent désormais le premier carrefour."
+      }
+    ],
+    "echec": {
+      "cause": "Les rouleaux impriment un cul-de-sac.",
+      "reprise": "Revenir par la marge humide pour transférer le tracé sur le verso.",
+      "trace": "Une ruelle à l’envers apparaît sur les cartes des livreurs."
+    },
+    "absence": "Ada distribue les journaux vierges comme laissez-passer temporaires.",
+    "emotion": "Exaltation",
+    "besoins": [
+      "Traînée d’encre et surface tournante",
+      "Conversion d’un tracé en voie praticable"
+    ],
+    "tests": [
+      "Fermer la boucle avant la sortie des rouleaux.",
+      "Vérifier si les poursuivants peuvent lire le raccourci caché."
+    ]
+  },
+  {
+    "id": "Q010",
+    "titre": "La cinquième saison",
+    "univers": "Les plaines vitrifiées",
+    "role": "Bergère d’orage",
+    "lieu": "Faille des deux étés",
+    "condition": "Le premier orage sec atteint les bois électriques du troupeau en migration.",
+    "signal": "Chaque éclair laisse une bande de verre entre les sabots des bêtes.",
+    "alternative": "Le tintement d’un pont naissant monte du ravin sous les pas de la meneuse.",
+    "pnj": "Oun veut sauver la dernière migration libre avant que la compagnie ne clôture la plaine.",
+    "replique": "Eux ont appris à marcher sur l’orage. Nous, on suit.",
+    "geste": "Guider le troupeau par son flanc pour joindre les arcs de verre au-dessus du gouffre.",
+    "obstacle": "Les adultes attirent la foudre tandis que les jeunes évitent le verre encore chaud.",
+    "voies": [
+      {
+        "action": "Écarter les deux meneuses et tresser une double passerelle.",
+        "effet": "Le troupeau passe à couvert de ses aînés.",
+        "retour": "Les deux rives se partagent la garde d’un pont large comme une place."
+      },
+      {
+        "action": "Laisser la vieille meneuse suivre le vent jusque sous la cascade.",
+        "effet": "Un tunnel de verre se fige dans les embruns.",
+        "retour": "Les bêtes retrouvent seules ce passage à la saison suivante."
+      }
+    ],
+    "echec": {
+      "cause": "Un éclair frappe le même arc deux fois et le brise.",
+      "reprise": "Rassembler les petits sur un éperon et reprendre la traversée à l’ombre des adultes.",
+      "trace": "Le pont conserve une bifurcation qui chante sous le vent."
+    },
+    "absence": "Oun accompagne les jeunes au fond du ravin pour y passer l’hiver.",
+    "emotion": "Élan",
+    "besoins": [
+      "Comportements distincts des groupes d’âge",
+      "Verre brûlant puis praticable"
+    ],
+    "tests": [
+      "Faire demi-tour avant le premier arc.",
+      "Laisser la meneuse trouver la voie des embruns sans la forcer."
+    ]
+  }
+]

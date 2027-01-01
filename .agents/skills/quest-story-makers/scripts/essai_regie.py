@@ -16,13 +16,13 @@ def plan(d):
     def voir(selecteur):
         return dict(op="visible",cible=selecteur)
     for sonde in d["sondes"]:
-        etapes=[]
+        etapes=[clic("#rappel")]
         if sonde["entree"]=="iles":
             etapes.append(clic('#atelier5 .titre5 button:last-child'))
         for geste in sonde["gestes"]:
             etapes.append(clic("#geste-"+geste))
         cible='#atelier5[data-etape="'+sonde["scene"]+'"]'
-        etapes.extend([voir(cible),dict(op="recharger",type="reprise"),voir(cible)])
+        etapes.extend([voir(cible),dict(op="recharger",type="reprise"),clic("#rappel"),voir(cible)])
         if sonde["gestes"]:
             etapes.extend([clic('#atelier5 .titre5 button:first-child'),voir("#geste-"+sonde["gestes"][-1])])
         tests[sonde["nom"]]=etapes
@@ -48,6 +48,7 @@ def supplement(b,jeu):
             raise ValueError("Débordement sur écran étroit")
     try:
         p.goto(jeu.resolve().as_uri())
+        p.locator("#rappel").tap()
         verifier("#geste-main")
         for geste in ("main","saut","remonter","soulever","taire","soin"):
             p.locator("#geste-"+geste).tap()

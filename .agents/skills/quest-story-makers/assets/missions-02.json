@@ -1,0 +1,412 @@
+[
+  {
+    "id": "Q011",
+    "titre": "Le toit de midi",
+    "univers": "Les faubourgs de Chaux",
+    "role": "Couvreuse acrobate",
+    "lieu": "Passage des teinturiers",
+    "condition": "Revenir au quartier le jour du marché, quand le soleil franchit le clocher.",
+    "signal": "Une tache de lumière court sur les murs et les badauds lui ouvrent un chemin.",
+    "alternative": "Sur un balcon, un enfant a dessiné au charbon le profil d’un cheval sans tête.",
+    "pnj": "Soma, projectionniste, cherche à rendre son cheval au vieux théâtre d’ombres démoli.",
+    "replique": "Mon père faisait galoper toute la rue sans jamais sortir de sa chaise.",
+    "geste": "Déplacer les volets au fil de sa course pour faire rejoindre la tête projetée et le corps du cheval.",
+    "obstacle": "Le linge sèche en travers du faisceau et la procession avance au rythme des tambours.",
+    "voies": [
+      {
+        "action": "Faire claquer les draps en cadence depuis les toits.",
+        "effet": "Le cheval galope sur les façades en suivant le cortège.",
+        "retour": "Un nouveau vitrail en forme de crinière décore la rue."
+      },
+      {
+        "action": "Emprunter le miroir du barbier et viser le sol.",
+        "effet": "Les enfants chevauchent la silhouette qui traverse les pavés.",
+        "retour": "Le barbier conserve l’angle du miroir et accueille le cheval à midi."
+      }
+    ],
+    "echec": {
+      "cause": "L’ombre du clocher recouvre la rue.",
+      "reprise": "Tracer le cheval à la craie à partir des fragments visibles dans la cour.",
+      "trace": "Les commerçants repassent le trait après chaque pluie."
+    },
+    "absence": "Soma donne une représentation miniature dans sa boîte à outils.",
+    "emotion": "émerveillement",
+    "besoins": [
+      "Projection en fonction de l’orientation des volets",
+      "Silhouettes lisibles avec contraste renforcé"
+    ],
+    "tests": [
+      "Vérifier que le miroir posé à l’avance donne le bon angle.",
+      "Quitter le marché avant midi puis revenir au passage du soleil."
+    ]
+  },
+  {
+    "id": "Q012",
+    "titre": "Un oursin au derby",
+    "univers": "Ligue des piscines municipales",
+    "role": "Remplaçant d’une équipe de plongeon",
+    "lieu": "Ancienne fosse à vagues",
+    "condition": "Un entraînement libre est en cours avant la finale départementale.",
+    "signal": "Le tableau des scores s’emballe sous les plongeons d’une petite boule noire.",
+    "alternative": "Le maître-nageur siffle depuis le local technique, une télécommande vide à la main.",
+    "pnj": "Joël, constructeur de la mascotte mécanique, voudrait qu’elle marque un seul point réglementaire.",
+    "replique": "Elle sait déjà faire le salto. Il lui manque l’idée de s’arrêter.",
+    "geste": "Bondir sur la planche en décalant la poussée pour modifier la trajectoire de l’oursin.",
+    "obstacle": "À chaque rebond la coque roule un peu plus près du bord.",
+    "voies": [
+      {
+        "action": "Plonger en duo et le rattraper sous les pieds.",
+        "effet": "La mascotte termine dans l’eau à la verticale et le jury valide le duo.",
+        "retour": "Le club propose une épreuve de plongeon synchronisé avec obstacle."
+      },
+      {
+        "action": "Mettre la planche en résonance avec les vagues.",
+        "effet": "L’oursin franchit seul le cerceau et déclenche une ovation.",
+        "retour": "Joël équipe la piscine d’une rampe que les visiteurs peuvent emprunter."
+      }
+    ],
+    "echec": {
+      "cause": "L’oursin tombe dans la rigole de débordement.",
+      "reprise": "Le rejoindre par le conduit transparent et finir la course dans le petit bassin.",
+      "trace": "Une coupe en plastique revient à la mascotte dans la catégorie des moins de vingt centimètres."
+    },
+    "absence": "Le personnel finit par l’attraper dans une épuisette et l’adopte comme distributeur de boissons.",
+    "emotion": "humour",
+    "besoins": [
+      "Tremplin élastique et nage",
+      "Signaux visuels des vagues en plus du sifflet"
+    ],
+    "tests": [
+      "Tester une impulsion très tardive près du bord.",
+      "Réessayer après vidange du grand bassin sans faire apparaître d’eau."
+    ]
+  },
+  {
+    "id": "Q013",
+    "titre": "Les lucioles de basalte",
+    "univers": "La côte sans nuit",
+    "role": "Naturaliste itinérante",
+    "lieu": "Chaussée des colonnes noires",
+    "condition": "La lave refroidit après la première éruption de la saison.",
+    "signal": "Des points verts disparaissent à chaque passage de l’ombre des oiseaux.",
+    "alternative": "Une céramique de l’auberge montre un filet rempli de lumière au pied des colonnes.",
+    "pnj": "Yani, peintre sur argile, n’a jamais vu la ponte qu’il reproduit de mémoire familiale.",
+    "replique": "J’ai hérité de chaque couleur. Il me manque la façon dont elles bougent.",
+    "geste": "Faire glisser une voile entre le soleil bas et la roche pour étendre une zone de pénombre où les insectes sortent.",
+    "obstacle": "Le vent déforme l’ombre dès qu’on déploie toute la toile.",
+    "voies": [
+      {
+        "action": "Avancer à reculons contre le vent jusqu’à l’abri du peintre.",
+        "effet": "La première nuée vient se poser sur son tablier.",
+        "retour": "Yani peint la trajectoire en spirale autour du four de l’auberge."
+      },
+      {
+        "action": "Tendre la toile au-dessus de la faille humide.",
+        "effet": "Les insectes descendent pondre au fond de la fente.",
+        "retour": "À la saison suivante les larves éclairent une cavité accessible à pied."
+      }
+    ],
+    "echec": {
+      "cause": "Une rafale déchire la voile.",
+      "reprise": "Suivre l’ombre d’un grand oiseau côtier et projeter l’essaim sur le sable en contrebas.",
+      "trace": "Le peintre grave l’aile du volatile au revers de chaque bol."
+    },
+    "absence": "Yani conserve son motif familial et laisse une assiette non peinte près de la fenêtre.",
+    "emotion": "contemplation",
+    "besoins": [
+      "Champ d’ombre dynamique",
+      "Essaim simulé en fonction du vent et de l’humidité"
+    ],
+    "tests": [
+      "Masquer la faille avec une monture imposante avant d’obtenir la toile.",
+      "Contrôler le retour à la bonne saison sans nouvelle éruption."
+    ]
+  },
+  {
+    "id": "Q014",
+    "titre": "Les champions du dimanche",
+    "univers": "Quartiers sur rails",
+    "role": "Conductrice de tram de banlieue",
+    "lieu": "Dépôt des anciennes voitures",
+    "condition": "Entrer au dépôt un dimanche de repos pendant la fête des retraités.",
+    "signal": "Des étincelles dessinent un cercle sous un wagon sans cabine.",
+    "alternative": "À la buvette, une conductrice fait glisser un dessous de verre entre deux tasses en reproduisant le virage.",
+    "pnj": "André, ancien receveur, veut reprendre son record de freinage sur rails détrempés.",
+    "replique": "Ici, on ne gagne rien à arriver le premier. Il faut s’arrêter au bord de ma chaussure.",
+    "geste": "Lancer une draisine sur la boucle et freiner au plus près de la botte en cuir posée sur le quai.",
+    "obstacle": "La pluie change l’adhérence et les freins chauffent dès qu’on les serre.",
+    "voies": [
+      {
+        "action": "Utiliser les rails secs de l’atelier avant de couper au dernier aiguillage.",
+        "effet": "La draisine rejoint la botte sur son inertie.",
+        "retour": "Les apprentis ouvrent une manche technique dans l’atelier."
+      },
+      {
+        "action": "Faire mousser le sable sous les roues sur la grande courbe.",
+        "effet": "Le freinage dessine une virgule blanche qui amuse les anciens.",
+        "retour": "André utilise la trace pour enseigner la boucle aux recrues."
+      }
+    ],
+    "echec": {
+      "cause": "La draisine emporte la botte.",
+      "reprise": "Passer le manche à André et jouer le passager chargé de garder debout un verre de sirop.",
+      "trace": "Le club accroche la botte cabossée au plafond de la buvette."
+    },
+    "absence": "André reprend la piste avec sa petite-fille et affiche leur meilleur arrêt.",
+    "emotion": "rivalité",
+    "besoins": [
+      "Simulation du freinage et de la chauffe",
+      "Signal tactile du patinage et repères au sol"
+    ],
+    "tests": [
+      "Accepter un arrêt réussi sans passer par l’atelier.",
+      "Faire déborder le sirop et vérifier que le tour reste jouable."
+    ]
+  },
+  {
+    "id": "Q015",
+    "titre": "La chambre au-dessus des nuages",
+    "univers": "Pension des grands vents",
+    "role": "Réparateur d’ascenseurs",
+    "lieu": "Dernier étage d’un hôtel dirigeable",
+    "condition": "La cabine de service est accessible entre deux escales.",
+    "signal": "Au passage du treizième étage, de la neige brille brièvement entre les portes.",
+    "alternative": "Une carte postale vendue à la réception montre une terrasse absente du plan actuel.",
+    "pnj": "Madame Luce, ancienne cliente, cherche le belvédère où elle a rencontré sa femme.",
+    "replique": "On avait commandé deux chocolats. Le temps de souffler dessus, on était fiancées.",
+    "geste": "Immobiliser la cabine au niveau d’un palier mobile en compensant le roulis du dirigeable.",
+    "obstacle": "Le contrepoids passe devant l’accès à chaque changement de cap.",
+    "voies": [
+      {
+        "action": "Commander une large courbe depuis la passerelle.",
+        "effet": "La cabine et le palier oscillent ensemble, le fauteuil de Luce peut franchir le seuil.",
+        "retour": "Le belvédère rouvre aux voyageurs qui réservent le grand virage."
+      },
+      {
+        "action": "Bloquer la cabine à hauteur du vieux monte-plats.",
+        "effet": "Une table et deux tasses montent jusqu’à la fenêtre du belvédère, juste en face de Luce.",
+        "retour": "La pension propose désormais un goûter avec vue dans l’ascenseur."
+      }
+    ],
+    "echec": {
+      "cause": "Le palier redescend avant l’ouverture des portes.",
+      "reprise": "Retenir la cabine au vitrage de la salle des machines pour contempler le reflet de la terrasse.",
+      "trace": "Luce écrit une nouvelle carte postale que vend la réception."
+    },
+    "absence": "Luce demande au pilote les coordonnées du lieu et promet de revenir avec sa femme.",
+    "emotion": "nostalgie",
+    "besoins": [
+      "Deux plateformes mobiles et seuil accessible",
+      "Reflet simplifié de la terrasse"
+    ],
+    "tests": [
+      "Vérifier que le fauteuil franchit le seuil sans téléportation.",
+      "Changer de cap pendant la préparation et retrouver une position sûre."
+    ]
+  },
+  {
+    "id": "Q016",
+    "titre": "Le public sous la glace",
+    "univers": "Lac des sept hivers",
+    "role": "Patineuse de spectacle",
+    "lieu": "Anneau de glace d’une station polaire",
+    "condition": "La station éteint ses projecteurs pour observer une aurore.",
+    "signal": "Sous chaque virage serré, un poisson lumineux remonte vers la lame.",
+    "alternative": "La surface vibre en réponse au grincement des patins d’un enfant près de la rive.",
+    "pnj": "Ene, soigneuse de la réserve, veut guider le banc hors d’une poche d’eau qui gèle.",
+    "replique": "Ils sentent les virages. Regarde derrière ton talon.",
+    "geste": "Dessiner de grandes courbes dont le sillage vibratoire mène les poissons vers un chenal profond.",
+    "obstacle": "Des virages trop courts divisent le banc entre deux sillages.",
+    "voies": [
+      {
+        "action": "Fermer les courbes en une spirale qui s’élargit vers le large.",
+        "effet": "Les poissons convergent sous les pieds puis plongent ensemble.",
+        "retour": "Depuis l’observatoire on revoit le banc suivre les patineurs du soir."
+      },
+      {
+        "action": "Inviter l’enfant à patiner sur l’autre rive en sens inverse.",
+        "effet": "Les deux sillages resserrent le banc dans le chenal.",
+        "retour": "Un rendez-vous de patinage à deux devient le rituel de fin de saison."
+      }
+    ],
+    "echec": {
+      "cause": "Une fracture barre l’anneau.",
+      "reprise": "Faire vibrer la rambarde qui longe le chenal et entraîner le banc depuis le ponton.",
+      "trace": "Une ligne de fanions matérialise la fracture le lendemain."
+    },
+    "absence": "Ene brise la poche à la barre depuis une barque et le spectacle reste suspendu.",
+    "emotion": "émerveillement",
+    "besoins": [
+      "Sillage et déplacement du banc",
+      "Patinage libre avant et après fracture"
+    ],
+    "tests": [
+      "Séparer le banc puis réunir les deux groupes sans reboucler la quête.",
+      "Déclencher la fracture en solo et terminer depuis le ponton."
+    ]
+  },
+  {
+    "id": "Q017",
+    "titre": "L’étage qui tousse",
+    "univers": "Bureaux du grand air",
+    "role": "Inspecteur des conduits",
+    "lieu": "Tour de bureaux climatisée",
+    "condition": "La soufflerie centrale démarre pour la pause déjeuner.",
+    "signal": "Des papiers s’envolent en cascade d’étage en étage dans l’atrium.",
+    "alternative": "Un employé mange en tenant sa salade sous un presse-papier.",
+    "pnj": "Naïma, archiviste, veut récupérer un brouillon de bande dessinée emporté par le courant.",
+    "replique": "Si vous voyez passer un dragon en cravate, c’est le directeur général.",
+    "geste": "Monter à bord d’un siège à roulettes et traverser les passerelles en ouvrant les cloisons au bon moment.",
+    "obstacle": "Le courant emporte le dessin vers la broyeuse du courrier au moindre reflux.",
+    "voies": [
+      {
+        "action": "Replier les cloisons en entonnoir vers le bureau de Naïma.",
+        "effet": "Le dessin atterrit au milieu d’une réunion de direction.",
+        "retour": "La caricature devient la couverture du journal interne."
+      },
+      {
+        "action": "Descendre par la rampe et prendre la feuille de vitesse.",
+        "effet": "La feuille se plaque sur le dossier du siège.",
+        "retour": "Naïma ajoute une course de chaises au chapitre suivant."
+      }
+    ],
+    "echec": {
+      "cause": "Le papier passe dans la broyeuse.",
+      "reprise": "Faire pivoter les bandes devant le rétroprojecteur et reconstruire une image volontairement déformée.",
+      "trace": "Un collage de dragons sans cravate apparaît dans l’ascenseur."
+    },
+    "absence": "Le service d’entretien récupère le papier dans un filtre et en tapisse son casier.",
+    "emotion": "absurdité",
+    "besoins": [
+      "Siège à inertie et cloisons modulaires",
+      "Trajectoire lisible du papier et butée aux rambardes"
+    ],
+    "tests": [
+      "Couper la ventilation avant la course et permettre une récupération à pied.",
+      "Arriver près de la broyeuse après le passage de la feuille."
+    ]
+  },
+  {
+    "id": "Q018",
+    "titre": "La marée du sommeil",
+    "univers": "L’archipel des veilleuses",
+    "role": "Médecin des songes",
+    "lieu": "Phare bâti dans un crâne de baleine fossile",
+    "condition": "Le gardien s’endort en plein jour et le faisceau tourne à l’envers.",
+    "signal": "À chaque passage du rayon, ta silhouette reste une seconde de trop sur le mur.",
+    "alternative": "Un coquillage posé sur l’escalier répète ta prochaine respiration.",
+    "pnj": "Aïcha, sœur du gardien, craint de réveiller la chose qui respire à sa place.",
+    "replique": "J’ai posé ma main sur son dos. La maison entière s’est retournée.",
+    "geste": "Marcher dans sa propre ombre retardée pour atteindre un escalier qui n’existe que dans le rêve.",
+    "obstacle": "Le gardien change de position et inverse l’ordre des marches à chaque soupir.",
+    "voies": [
+      {
+        "action": "Fermer les volets du rêve en suivant le rythme de la respiration.",
+        "effet": "La chambre replonge dans l’obscurité et le gardien émerge du sommeil.",
+        "retour": "La nuit suivante la maison respire encore, doucement et toute seule."
+      },
+      {
+        "action": "Laisser l’ombre monter à sa place et guider le gardien vers la plage rêvée.",
+        "effet": "Le dormeur quitte son lit en souriant et s’éveille au bord de l’eau.",
+        "retour": "Une silhouette continue de faire la ronde derrière les vitres du phare."
+      }
+    ],
+    "echec": {
+      "cause": "Le rayon rattrape le joueur dans l’escalier.",
+      "reprise": "Écouter Aïcha depuis l’intérieur du coquillage pour retrouver la sortie par le son ou ses pulsations.",
+      "trace": "La voix du gardien murmure désormais depuis les coquilles de la côte."
+    },
+    "absence": "Aïcha éteint le phare et organise une chaîne de veilleuses sur la plage.",
+    "emotion": "inquiétude",
+    "besoins": [
+      "Double décalé dans le temps",
+      "Escalier réversible et pulsation visible"
+    ],
+    "tests": [
+      "Vérifier la lecture des marches sans son.",
+      "Sortir du rêve au milieu d’une inversion et retrouver une collision valide."
+    ]
+  },
+  {
+    "id": "Q019",
+    "titre": "Un banc pour le ciel",
+    "univers": "Cours d’école en apesanteur",
+    "role": "Monitrice d’orientation",
+    "lieu": "Préau d’une école orbitale",
+    "condition": "Passer devant l’école pendant la coupure de gravité hebdomadaire.",
+    "signal": "Des bottes d’enfant dérivent sous le plafond, lacets noués ensemble.",
+    "alternative": "Le tableau d’affichage de la classe montre une photo de groupe où personne ne regarde dans la même direction.",
+    "pnj": "Sami, délégué de classe, veut une photo avec la planète entre les épaules des élèves.",
+    "replique": "Encore un tour et on aura tous la tête en bas. Même la maîtresse.",
+    "geste": "Prendre appui sur les murs pour orienter le banc flottant et cadrer la baie vitrée.",
+    "obstacle": "À chaque poussée d’un retardataire, le groupe pivote autour de son centre de masse.",
+    "voies": [
+      {
+        "action": "Passer les lacets dans les poignées de part et d’autre du banc.",
+        "effet": "Le groupe se stabilise au moment où le continent traverse le cadre.",
+        "retour": "La photo de classe figure dans le hall avec les chaussures au premier plan."
+      },
+      {
+        "action": "Laisser tourner le banc et lancer l’appareil au même rythme.",
+        "effet": "La classe semble immobile devant le disque en rotation.",
+        "retour": "Sami transforme la séquence en carte animée pour les familles."
+      }
+    ],
+    "echec": {
+      "cause": "La gravité revient avant la prise de vue.",
+      "reprise": "Déclencher le retardateur pendant la descente amortie sur les tapis.",
+      "trace": "Le cliché raté devient l’affiche de la fête sportive."
+    },
+    "absence": "La classe se photographie en plusieurs groupes depuis le sol.",
+    "emotion": "joie",
+    "besoins": [
+      "Rotation libre des objets et appuis",
+      "Capture de la composition réellement obtenue"
+    ],
+    "tests": [
+      "Accepter une photo prise avant la stabilisation si tous sont visibles.",
+      "Jouer avec la caméra fixe de confort et orienter seulement l’appareil."
+    ]
+  },
+  {
+    "id": "Q020",
+    "titre": "Le prince des fossés",
+    "univers": "Les routes de Fane",
+    "role": "Jardinière de remparts",
+    "lieu": "Fossé sec du palais",
+    "condition": "Le grand tournoi a commencé et le pont-levis reste dressé.",
+    "signal": "Un vieux bouc fait voler les écus des chevaliers qui essaient de traverser le fossé.",
+    "alternative": "Une guirlande de choux broutés mène aux marches de la tribune royale.",
+    "pnj": "Géraud, ancien champion, aimerait franchir le pont sans avouer qu’il redoute son propre bouc.",
+    "replique": "J’ai connu des sièges moins longs. La dernière fois il m’a pris mon pantalon.",
+    "geste": "Attirer les charges du bouc en déplaçant un bouclier poli le long des parois inclinées.",
+    "obstacle": "La bête vise son reflet et s’arrête si le bouclier passe dans l’ombre.",
+    "voies": [
+      {
+        "action": "Laisser le bouc pousser un écu monté sur une brouette vers son enclos.",
+        "effet": "L’animal entre de son plein gré et la procession peut défiler.",
+        "retour": "Le bouc reçoit sa propre brouette de parade."
+      },
+      {
+        "action": "Pivoter l’écu au dernier instant devant le levier de la herse.",
+        "effet": "La charge abat le levier et ouvre le chemin de service.",
+        "retour": "Les écuyers organisent une épreuve de précision dans le fossé."
+      }
+    ],
+    "echec": {
+      "cause": "Le bouc emporte le bouclier sous la tribune.",
+      "reprise": "Suivre le cliquetis de l’écu et négocier sa restitution avec la vendeuse de choux.",
+      "trace": "Géraud porte une feuille de chou gravée sur sa nouvelle armure."
+    },
+    "absence": "Le tournoi s’ouvre par une entrée des chevaliers à pied depuis les cuisines.",
+    "emotion": "humour",
+    "besoins": [
+      "Charge attirée par le reflet",
+      "Brouette et herse manipulables"
+    ],
+    "tests": [
+      "Tester la traversée du fossé avec son propre miroir.",
+      "Vérifier que la herse déjà ouverte donne immédiatement accès au palais."
+    ]
+  }
+]

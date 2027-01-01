@@ -1,0 +1,412 @@
+[
+  {
+    "id": "Q021",
+    "titre": "Le virage des fantômes",
+    "univers": "Les Nuits du givre",
+    "role": "Commissaire de course",
+    "lieu": "Lacet du fanal, entre la carrière et le lac",
+    "condition": "La tête du rallye vient de franchir le col sous la neige.",
+    "signal": "Les phares des premiers équipages serpentent au fond de la carrière interdite.",
+    "alternative": "Sur les ondes, deux copilotes jurent chacun avoir suivi la flèche verte.",
+    "pnj": "Mina, responsable du départ, veut relancer la course avant le dégel.",
+    "replique": "J’ai crié au premier qu’il se trompait. Au cinquième, j’ai rangé mon drapeau.",
+    "geste": "Rejouer les déplacements des trois arbitres et éprouver leurs alibis au guidon d’une moto à chenille.",
+    "obstacle": "La neige efface les traces. Une silhouette reconnaissable ne prouve pas qui portait le manteau.",
+    "voies": [
+      {
+        "action": "Faire entendre au public les preuves recueillies et le mobile de la déviation.",
+        "effet": "L’arbitre explique la fracture de glace que la direction a refusé de voir.",
+        "retour": "Au rallye suivant, les pilotes peuvent suspendre le départ par un signal commun."
+      },
+      {
+        "action": "Guider les derniers véhicules par la crête et garder le dossier pour la commission.",
+        "effet": "Les retardataires échappent au lac et l’auteur rejoint le secours en carrière.",
+        "retour": "Au printemps, les pilotes emmènent le joueur sur la brèche enfin visible."
+      }
+    ],
+    "echec": {
+      "cause": "Accuser sur la foi du manteau aperçu sous le fanal.",
+      "reprise": "Suivre la contestation de l’accusé jusqu’au second poste d’enregistrement.",
+      "trace": "Sa place au banquet reste libre, même après sa réhabilitation."
+    },
+    "absence": "La direction ferme la carrière et attribue l’écart à une faute collective.",
+    "emotion": "Doute",
+    "besoins": [
+      "Carte pondérée des pistes praticables",
+      "Témoignages confrontables et doubles d’archives"
+    ],
+    "tests": [
+      "Retrouver deux faisceaux de preuves après le dégel.",
+      "Arriver avant le briefing et prouver le détournement sans ordre de mission."
+    ]
+  },
+  {
+    "id": "Q022",
+    "titre": "L’ombre du remorqueur",
+    "univers": "Dérive sidérale",
+    "role": "Scaphandrière d’assurance",
+    "lieu": "Cale libre d’un anneau industriel",
+    "condition": "Un équipage réclame une indemnité pour un abordage.",
+    "signal": "Une grappe de boulons tourne encore autour d’un anneau d’amarrage intact.",
+    "alternative": "Un docker joue au palet avec un éclat d’antifouling de la mauvaise couleur.",
+    "pnj": "Yane, mécanicienne suspendue depuis le choc, veut retrouver son droit de vol.",
+    "replique": "La peinture est neuve. Mon épaule, un peu moins.",
+    "geste": "Dériver dans la cale et superposer les deux profils de coques au moyen des bras de manutention.",
+    "obstacle": "Le remorqueur a changé d’assiette après l’impact. L’épave tourne et menace de briser le bras.",
+    "voies": [
+      {
+        "action": "Immobiliser la poupe sur un verrou de service et refaire glisser les coques l’une contre l’autre.",
+        "effet": "La marque continue jusque sous un conteneur déplacé avant la déclaration.",
+        "retour": "La compagnie installe un contrôle indépendant sur les élingues."
+      },
+      {
+        "action": "Suivre le cône de débris jusqu’à la barge de nuit et entendre le grutier.",
+        "effet": "Il avoue avoir déplacé un lot vivant pour refroidir sa soute.",
+        "retour": "Une couveuse mobile dessert désormais les bateaux en attente."
+      }
+    ],
+    "echec": {
+      "cause": "Le bras casse au contact de l’épave.",
+      "reprise": "S’abriter dans le bloc moteur et y récupérer le dernier enregistrement inertiel.",
+      "trace": "Le bras manquant oblige les cargos lourds à accoster plus loin."
+    },
+    "absence": "L’assureur paie puis vend l’épave à la découpe avec le chargement.",
+    "emotion": "Curiosité",
+    "besoins": [
+      "Simulation de rotation et d’inertie",
+      "Traces de contact lisibles en relief"
+    ],
+    "tests": [
+      "Reconstituer l’angle depuis la poupe comme depuis la barge.",
+      "Couper la rotation avant la demande d’indemnité."
+    ]
+  },
+  {
+    "id": "Q023",
+    "titre": "Le marais a parlé",
+    "univers": "République des roseaux",
+    "role": "Interprète d’un tribunal fluvial",
+    "lieu": "Village de maisons flottantes",
+    "condition": "Un pêcheur est jugé pour avoir répondu à l’appel d’un passeur interdit.",
+    "signal": "Du banc des témoins, un juron revient avec une intonation différente.",
+    "alternative": "Un enfant se fait répondre depuis une barque vide en sifflant dans son coude.",
+    "pnj": "Acha, la sœur du prévenu, doit reprendre le bac de nuit si son frère reste enfermé.",
+    "replique": "Quand il ment, il finit toujours par tousser. Le témoin l’a entendu tousser ?",
+    "geste": "Déplacer la barque et tendre une membrane sur les évents des pilotis pour faire varier la résonance.",
+    "obstacle": "La marée tourne. Le témoin a entendu les mots depuis une maison qui a depuis pivoté.",
+    "voies": [
+      {
+        "action": "Redonner à la maison son amarrage du matin et faire parler le juge depuis sa fenêtre.",
+        "effet": "La phrase revient de la rive opposée, prononcée par sa propre voix.",
+        "retour": "Une balise de marée accompagne désormais les audiences."
+      },
+      {
+        "action": "Accompagner le pêcheur sur le trajet interdit pour retrouver la véritable voix.",
+        "effet": "Une sage-femme cherchait de l’aide pour une naissance à bord du passeur.",
+        "retour": "Elle tient ses consultations près du bac et salue le frère libéré."
+      }
+    ],
+    "echec": {
+      "cause": "La haute marée recouvre les évents.",
+      "reprise": "Reproduire le trajet du son en dirigeant des flotteurs entre les piliers creux.",
+      "trace": "Le juge rouvre l’affaire à la prochaine basse mer."
+    },
+    "absence": "Le frère perd sa licence. Acha reprend le bac sans connaître les bancs de vase.",
+    "emotion": "Étonnement",
+    "besoins": [
+      "Maisons pivotantes au mouillage",
+      "Résonance spatialisée doublée d’ondes visibles"
+    ],
+    "tests": [
+      "Résoudre sans son en observant les membranes.",
+      "Ancrer la maison avant d’interroger le témoin."
+    ]
+  },
+  {
+    "id": "Q024",
+    "titre": "La part du feu",
+    "univers": "Jours de cendre",
+    "role": "Ancienne sapeuse",
+    "lieu": "Toits jointifs d’une ville d’après-guerre",
+    "condition": "Après une nuit d’incendie, les voisins veulent expulser les habitants d’un atelier.",
+    "signal": "La suie forme un éventail à rebours du vent sur les carreaux.",
+    "alternative": "Un chat sort par la fenêtre d’une maison dont toutes les issues ont été murées.",
+    "pnj": "Niels, le maçon, a ouvert un passage clandestin pour ravitailler le quartier.",
+    "replique": "Je l’ai rebouché deux fois. Chaque matin, je retrouvais les briques encore tièdes.",
+    "geste": "Faire circuler de la fumée froide dans les conduits et la suivre au-dessus des toits à l’aide d’une passerelle de couvreur.",
+    "obstacle": "Le feu a percé une cheminée mitoyenne et le tirage inverse le sens de propagation dès qu’une porte s’ouvre.",
+    "voies": [
+      {
+        "action": "Relever les trappes du grenier et remonter le courant jusqu’au four municipal.",
+        "effet": "Le soufflet brûlé du four explique la pluie d’étincelles.",
+        "retour": "L’atelier héberge un nouveau four partagé pendant les réparations."
+      },
+      {
+        "action": "Guider les voisins sous les maisons par le passage de ravitaillement.",
+        "effet": "La trace de feu continue bien au-delà de l’atelier mais le détour secret est découvert.",
+        "retour": "Une sentinelle tient le passage et reconnaît les familles que le joueur a défendues."
+      }
+    ],
+    "echec": {
+      "cause": "Le plancher cède pendant l’essai.",
+      "reprise": "Déployer la passerelle sur la cave et laisser les secours examiner les poutres.",
+      "trace": "La cave sert de point de rencontre aux sinistrés."
+    },
+    "absence": "La rue condamne l’atelier. L’étincelle suivante tombe dans un bâtiment vide.",
+    "emotion": "Indignation",
+    "besoins": [
+      "Conduits avec tirage réversible",
+      "Poutres brûlées et planches manipulables"
+    ],
+    "tests": [
+      "Condamner le passage avant d’en faire l’essai.",
+      "Tester l’enquête avec le four déjà éteint."
+    ]
+  },
+  {
+    "id": "Q025",
+    "titre": "L’homme des gradins",
+    "univers": "Ligue des faubourgs",
+    "role": "Gardienne remplaçante",
+    "lieu": "Stade de quartier à tribunes mobiles",
+    "condition": "Un penalty litigieux a coûté la finale au club.",
+    "signal": "Une ombre passe deux fois sur la ligne de but pendant le ralenti de la buvette.",
+    "alternative": "La supportrice au premier rang porte un bleu rond sur le bras, à hauteur des filets.",
+    "pnj": "Malo, l’entraîneur adverse, refuse une victoire qui coûterait son poste à sa fille arbitre.",
+    "replique": "Je sais ce qu’elle a vu. Mets-toi à sa place avant d’aller lui raconter le reste.",
+    "geste": "Reproduire la frappe et déplacer le regard entre le but, la tribune et le point de vue de l’arbitre.",
+    "obstacle": "Un panneau souple renvoie un second ballon d’échauffement au même instant que le tir.",
+    "voies": [
+      {
+        "action": "Retendre le filet derrière le panneau et rejouer le tir depuis le banc.",
+        "effet": "La trajectoire parasite disparaît. Les équipes acceptent de rejouer le penalty.",
+        "retour": "Le public revient en nombre pour une seule frappe."
+      },
+      {
+        "action": "Montrer à la commission la séquence depuis les gradins abîmés.",
+        "effet": "L’arbitre est mise hors de cause, mais la réparation ferme la tribune avant la revanche.",
+        "retour": "Les supporters regardent le match depuis les balcons voisins."
+      }
+    ],
+    "echec": {
+      "cause": "Le tir de démonstration manque le panneau.",
+      "reprise": "Prendre place dans les buts et laisser le tireur adverse refaire son geste.",
+      "trace": "Le tireur vient défier le joueur au prochain entraînement."
+    },
+    "absence": "Les deux clubs reconnaissent le score. La jeune arbitre n’est plus désignée pour le derby.",
+    "emotion": "Rivalité",
+    "besoins": [
+      "Relecture de trajectoires de balle",
+      "Rebond sur toile et panneaux flexibles"
+    ],
+    "tests": [
+      "Régler la démonstration depuis la cage.",
+      "Sauter la buvette et conclure avec la seule reconstitution."
+    ]
+  },
+  {
+    "id": "Q026",
+    "titre": "Les gants de l’apothicaire",
+    "univers": "Floraisons de cuivre",
+    "role": "Herboriste itinérant",
+    "lieu": "Palais-jardin sous verrière",
+    "condition": "Le conseil a perdu l’usage de la parole pendant un banquet.",
+    "signal": "Les abeilles abandonnent leurs ruches dès qu’entre le maître d’hôtel.",
+    "alternative": "Un perroquet de la galerie articule clairement la commande qu’aucun domestique n’ose répéter.",
+    "pnj": "Eda, apprentie aux mains tachées, a préparé un remède sans autorisation pour soulager son maître.",
+    "replique": "Ça marche sur la toux. Sur les discours aussi, apparemment.",
+    "geste": "Utiliser les abeilles pour suivre la circulation du pollen entre la cuisine, la verrière et les cols amidonnés des invités.",
+    "obstacle": "Le pollen voyage sur les tissus et persiste dans les plis après lavage.",
+    "voies": [
+      {
+        "action": "Inverser le tirage des soufflets pour attirer l’essaim vers le linge propre.",
+        "effet": "Le nectar soporifique se concentre sur le col du vieil apothicaire, première victime du remède.",
+        "retour": "Eda donne ses démonstrations derrière une moustiquaire brodée."
+      },
+      {
+        "action": "Suivre le perroquet à l’heure de son goûter et reproduire le service avec de l’eau claire.",
+        "effet": "Le plateau se couvre de poussière dès qu’il frôle les tenues suspendues.",
+        "retour": "Le conseil garde le service en salle mais adopte le tablier du jardinier."
+      }
+    ],
+    "echec": {
+      "cause": "Les abeilles essaiment par une lucarne ouverte.",
+      "reprise": "Rejoindre le toit sur la nacelle de lavage et approcher la reine avec une étoffe témoin.",
+      "trace": "Une ruche s’établit dans les moulures du palais."
+    },
+    "absence": "Le conseil retrouve la voix. Le cuisinier est renvoyé avant le dîner suivant.",
+    "emotion": "Amusement",
+    "besoins": [
+      "Essaim sensible aux flux d’air",
+      "Costumes porteurs de pollen visible"
+    ],
+    "tests": [
+      "Atteindre le linge sans consulter l’apprentie.",
+      "Éprouver le signal avec une perception réduite des couleurs."
+    ]
+  },
+  {
+    "id": "Q027",
+    "titre": "Nul ne dort au large",
+    "univers": "Cabotage noir",
+    "role": "Radiotélégraphiste",
+    "lieu": "Cabine d’un paquebot immobilisé au large",
+    "condition": "Un navire que l’on croyait perdu demande l’autorisation d’entrer.",
+    "signal": "La voix du capitaine marque une pause chaque fois que la génératrice de bord démarre.",
+    "alternative": "Un veilleur voit dans le brouillard sa propre lampe renvoyer le signal de détresse.",
+    "pnj": "Solenn, fille du disparu, défend son droit d’aller à sa rencontre.",
+    "replique": "Quand il a peur, il m’appelle par le nom de maman. Là, il a dit Solenn.",
+    "geste": "Faire tourner l’antenne à cadre pendant que le navire pivote et isoler la voix sous les parasites de la génératrice.",
+    "obstacle": "Les pylônes du quai renvoient le signal venu d’une embarcation cachée dans le sillage.",
+    "voies": [
+      {
+        "action": "Couper brièvement la génératrice et demander à la voix de compléter une phrase familiale.",
+        "effet": "Un montage sonore tourne à vide et laisse entendre la pompe d’une barque en train de couler.",
+        "retour": "Le survivant secouru rembourse son passage en entretenant l’émetteur."
+      },
+      {
+        "action": "Laisser Solenn tenir la radio et descendre dans le sillage en annexe.",
+        "effet": "Un naufragé joue le message enregistré pour se faire accepter à bord.",
+        "retour": "Solenn assure désormais une veille pour les embarcations sans papiers."
+      }
+    ],
+    "echec": {
+      "cause": "Une rafale déchire l’antenne.",
+      "reprise": "Utiliser le projecteur et le battement des vagues pour retrouver la barque.",
+      "trace": "Les gardes du port ont suivi le faisceau eux aussi."
+    },
+    "absence": "Le paquebot appareille. Les garde-côtes repêchent un poste à galène enroulé dans une veste.",
+    "emotion": "Mélancolie",
+    "besoins": [
+      "Radiogoniométrie avec témoin visuel",
+      "Brouillard local et source mobile"
+    ],
+    "tests": [
+      "Trouver le naufragé avant l’appel.",
+      "Conclure en gardant la génératrice sous tension."
+    ]
+  },
+  {
+    "id": "Q028",
+    "titre": "Le pot au feu",
+    "univers": "Bourg des automates",
+    "role": "Aide de cuisine mécanique",
+    "lieu": "Restaurant sur rails",
+    "condition": "La soupe du wagon de queue remporte un concours auquel personne ne l’a inscrite.",
+    "signal": "Un juge décrit une soupe froide alors que les bols sortent brûlants du fourneau.",
+    "alternative": "Une louche revient à chaque passage avec un motif de givre sur le manche.",
+    "pnj": "Basile, plongeur automate, aimerait faire connaître une recette mal classée dans sa mémoire.",
+    "replique": "Je peux recommencer. Je ne garantis que les taches.",
+    "geste": "Changer l’aiguillage du passe-plat en marche pour voir où le chariot prend du retard.",
+    "obstacle": "Un aimant de freinage ouvre le tiroir du glacier et permute les plateaux à chaque virage serré.",
+    "voies": [
+      {
+        "action": "Se glisser sous le passe-plat avec un bol en terre et observer le virage depuis le tiroir.",
+        "effet": "Le bouillon prend en gelée sur la glace avant de passer au jury.",
+        "retour": "Le glacier et Basile proposent un dessert salé aux voyageurs du soir."
+      },
+      {
+        "action": "Confier le service à Basile et prendre les commandes du train pour négocier la courbe au ralenti.",
+        "effet": "Les bols chauds arrivent enfin. Le juge réclame pourtant la recette de l’accident.",
+        "retour": "Un concours de cuisine en mouvement s’installe sur la boucle d’essai."
+      }
+    ],
+    "echec": {
+      "cause": "Les plateaux basculent dans le couloir.",
+      "reprise": "Faire patiner le chariot sur la flaque et récupérer le dernier bol sous la banquette.",
+      "trace": "Le personnel de salle porte maintenant des bottes de marin."
+    },
+    "absence": "Le prix revient au wagon. Personne n’arrive à reproduire le plat récompensé.",
+    "emotion": "Comédie",
+    "besoins": [
+      "Chariot soumis aux virages",
+      "Tiroirs et états de température"
+    ],
+    "tests": [
+      "Rejouer en roulant dans l’autre sens.",
+      "Renverser les bols avant le premier passage des juges."
+    ]
+  },
+  {
+    "id": "Q029",
+    "titre": "Les voyageurs d’hier",
+    "univers": "Ligne des heures",
+    "role": "Conductrice d’un tram temporel",
+    "lieu": "Terminus où deux époques partagent une même voie",
+    "condition": "Une passagère revient réclamer la valise qu’elle n’a pas encore perdue.",
+    "signal": "La valise oubliée projette l’ombre d’une inconnue sur la vitre.",
+    "alternative": "Un poinçon imprime sur le billet la date d’inauguration du terminus en ruine.",
+    "pnj": "Leyla, architecte de la gare, veut empêcher son propre départ à la veille d’un effondrement.",
+    "replique": "J’ai bien mon billet. C’est la photo de moi qui manque sur la carte de départ.",
+    "geste": "Aiguiller le tram à l’époque qui précède le chantier et comparer les silhouettes au moment précis du croisement.",
+    "obstacle": "La lumière traverse les deux rames, les objets restent dans leur époque.",
+    "voies": [
+      {
+        "action": "Projeter l’ombre du bagage sur le plan de quai encore intact.",
+        "effet": "Le dessin fait apparaître une ancienne issue sous la valise, devenue une bouche de ventilation.",
+        "retour": "La passagère revient chercher sa photo dans un terminus désormais habité."
+      },
+      {
+        "action": "Attendre dans la rame du passé et montrer au conducteur le billet impossible à poinçonner.",
+        "effet": "Il suspend le départ et découvre la fissure pendant l’inspection de la voie.",
+        "retour": "La ligne fermée est devenue une promenade où l’architecte reconnaît le joueur."
+      }
+    ],
+    "echec": {
+      "cause": "Le tram quitte la période utile.",
+      "reprise": "Emprunter la voie de retournement, où l’horloge et la rame avancent en sens opposés.",
+      "trace": "Le prochain voyage débute dans un tram couvert de lierre."
+    },
+    "absence": "La photo finit au guichet des objets trouvés. La gare reste fermée aux voyageurs.",
+    "emotion": "Vertige",
+    "besoins": [
+      "Éclairage commun à deux états de niveau",
+      "Aiguillage temporel et persistance séparée"
+    ],
+    "tests": [
+      "Tenter le transfert physique de la valise.",
+      "Conclure depuis la voie de retournement après avoir manqué le départ."
+    ]
+  },
+  {
+    "id": "Q030",
+    "titre": "Ce que le sable rend",
+    "univers": "Archipel intérieur",
+    "role": "Cartographe des vents",
+    "lieu": "Fond asséché d’une mer de sel",
+    "condition": "Deux familles ont dressé leurs tentes sur ce que chacune appelle son village natal.",
+    "signal": "À l’aube, la dune projette sur la plaine l’ombre d’un clocher couché.",
+    "alternative": "Les jouets de deux enfants emboîtés par hasard forment le même bateau miniature.",
+    "pnj": "Tev, gardien d’une carte brodée, a promis de ramener les cendres de ses parents devant leur porte.",
+    "replique": "J’ai cousu le chemin sous leurs yeux. La dernière fois il y avait une mer au milieu.",
+    "geste": "Piloter une voile terrestre avec le soleil dans le dos pour rapprocher les reliefs du dessin brodé.",
+    "obstacle": "Le village était bâti sur deux pontons qui se séparaient à la saison sèche.",
+    "voies": [
+      {
+        "action": "Attacher la voile aux ancres découvertes pour dégager le pivot central.",
+        "effet": "Deux pontons miniatures gravés sur le pivot désignent une porte commune.",
+        "retour": "Une place partagée s’étend entre les deux campements à la saison des vents."
+      },
+      {
+        "action": "Retrouver le berceau de chaque ponton en jouant des échos du clocher.",
+        "effet": "Les familles récupèrent chacune leur seuil à un bout différent de la plaine.",
+        "retour": "Deux signaux de cloche se répondent maintenant au coucher du soleil."
+      }
+    ],
+    "echec": {
+      "cause": "La voile chavire sur une croûte friable.",
+      "reprise": "Passer sous la couche de sel et remonter la chaîne du mouillage à pied.",
+      "trace": "L’abri creusé dans la croûte sert aux voyageurs surpris par la tempête."
+    },
+    "absence": "Les familles déposent leurs urnes à des kilomètres l’une de l’autre. Le vent rapproche les deux cortèges.",
+    "emotion": "Apaisement",
+    "besoins": [
+      "Relief et ombres à heure variable",
+      "Résonance des ancres doublée de vibrations"
+    ],
+    "tests": [
+      "Donner accès aux seuils sans obtenir la carte.",
+      "Revenir après l’ensevelissement du pivot."
+    ]
+  }
+]

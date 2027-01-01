@@ -1,0 +1,412 @@
+[
+  {
+    "id": "Q081",
+    "titre": "Le second guidon",
+    "univers": "Le circuit des anciennes salines",
+    "role": "Pilote de side-car",
+    "lieu": "Virage relevé du séchoir",
+    "condition": "Ta partenaire revient de convalescence et l’organisateur ouvre la piste aux essais libres.",
+    "signal": "La suspension s’enfonce du côté vide du panier à chaque fois que tu passes devant les stands.",
+    "alternative": "Une paire de gants repose sur le muret, cousue pour qu’on puisse y glisser une poignée.",
+    "pnj": "Isa, ancienne passagère acrobate, voudrait reprendre les virages sans que tu ralentisses pour elle.",
+    "replique": "Si tu freines encore avant que je me penche, je vais finir par descendre et te pousser.",
+    "geste": "Garder les gaz dans le virage pendant qu’Isa déplace son poids dans le panier.",
+    "obstacle": "Elle a perdu son ancien rythme et annonce son appui du coude plutôt que par la voix.",
+    "voies": [
+      {
+        "action": "Lui laisser le choix de l’entrée de courbe et suivre le mouvement du panier.",
+        "effet": "La roue intérieure frôle le sol et vous passez dans un long dérapage.",
+        "retour": "À la prochaine course Isa propose de viser la corde plus tôt."
+      },
+      {
+        "action": "Échanger les places dans les stands et prendre soi-même le panier.",
+        "effet": "Isa choisit un détour sur la surface rugueuse qui stabilise la machine.",
+        "retour": "Les deux postes restent interchangeables aux essais suivants."
+      }
+    ],
+    "echec": {
+      "cause": "Le panier se lève et la machine s’enlise dans le sel.",
+      "reprise": "Utiliser le balancement appris pour la dégager ensemble.",
+      "trace": "Isa colle le numéro de la dépanneuse sous le guidon avec un petit cœur."
+    },
+    "absence": "Elle fait ses premiers tours avec le mécanicien du stand voisin.",
+    "emotion": "confiance",
+    "besoins": [
+      "Transfert de masse lisible",
+      "Permutation des commandes et reprise hors piste"
+    ],
+    "tests": [
+      "Prendre le virage au ralenti et laisser Isa proposer un autre essai.",
+      "Tester le signal du coude sans retour haptique."
+    ]
+  },
+  {
+    "id": "Q082",
+    "titre": "Une vieille adresse",
+    "univers": "Les barques de ciment",
+    "role": "Facteur du quartier englouti",
+    "lieu": "Cour intérieure d’un immeuble noyé",
+    "condition": "Une baisse du niveau de l’eau découvre l’étage où ton frère et toi avez grandi.",
+    "signal": "Ton frère place machinalement le pied sur une marche disparue sous la vase.",
+    "alternative": "La sonnette de l’appartement tinte à chaque vague qui touche le portail.",
+    "pnj": "Jonas, ton frère, vient chercher la marque au crayon qui prouve qu’il a été le plus grand un été.",
+    "replique": "Attends. T’as toujours tes chaussures, là.",
+    "geste": "Faire entrer la barque de biais dans la cage d’escalier pour vous tenir tous les deux contre le chambranle.",
+    "obstacle": "Le ressac ramène l’embarcation vers la cour à chaque passage d’un bac.",
+    "voies": [
+      {
+        "action": "Amarrer la barque à la rampe et mesurer Jonas pieds nus.",
+        "effet": "Une vieille mesure apparaît sous le vernis cloqué, nettement au-dessus de la tienne.",
+        "retour": "Jonas reporte le trait dans l’embrasure de votre nouvel atelier."
+      },
+      {
+        "action": "Dégonder la porte et l’utiliser comme table flottante dans la cour.",
+        "effet": "Les inscriptions du revers révèlent les tailles de tous les enfants de l’immeuble.",
+        "retour": "Les anciens voisins viennent ajouter celles de leurs enfants sur la table du quai."
+      }
+    ],
+    "echec": {
+      "cause": "La porte glisse sous la barque.",
+      "reprise": "Plonger et prendre un frottis du bois avant la remontée des eaux.",
+      "trace": "Le papier gondolé tient dans la sacoche de ton frère."
+    },
+    "absence": "Jonas revient seul avec une brassée de roseaux et marque sa taille sur le plus haut.",
+    "emotion": "nostalgie",
+    "besoins": [
+      "Barque en espace étroit et vagues de passage",
+      "Inscription persistante selon la surface sauvée"
+    ],
+    "tests": [
+      "Utiliser un autre bateau déjà amarré dans la cour.",
+      "Revenir après la crue et vérifier l’emplacement de la marque."
+    ]
+  },
+  {
+    "id": "Q083",
+    "titre": "À qui le beau rôle",
+    "univers": "Les duels du matin",
+    "role": "Escrimeuse de tournée",
+    "lieu": "Scène circulaire d’une foire",
+    "condition": "Ton partenaire a reçu sa première invitation en solo et répète avant l’ouverture.",
+    "signal": "À chaque échange il te laisse la même ouverture, même quand son salut est terminé.",
+    "alternative": "Sur les billets de la représentation, son nom recouvre le tien à l’encre fraîche.",
+    "pnj": "Ren, partenaire de scène, ne veut pas gagner un duel que tu lui aurais offert.",
+    "replique": "La dernière touche, promets-moi au moins de la défendre.",
+    "geste": "Lire son changement de garde puis opposer la parade qu’il maîtrise le moins bien.",
+    "obstacle": "Le cercle rétrécit à mesure que le public se presse contre les cordes.",
+    "voies": [
+      {
+        "action": "Rompre l’échange d’un pas et l’obliger à inventer une nouvelle attaque.",
+        "effet": "Ren découvre une feinte à la limite du cercle et demande une revanche.",
+        "retour": "Il réutilise la feinte lors d’un vrai affrontement à tes côtés."
+      },
+      {
+        "action": "Le presser au centre et jouer le duel jusqu’à la touche décisive.",
+        "effet": "Le crieur proclame le nom de la personne qui a effectivement touché.",
+        "retour": "Ren fait imprimer les deux résultats, répétition et première, sur les billets suivants."
+      }
+    ],
+    "echec": {
+      "cause": "Une corde cède et le public envahit le cercle.",
+      "reprise": "Poursuivre la démonstration dos à dos en guidant les enfants avec des épées de paille.",
+      "trace": "La foire ouvre une école commune le dimanche."
+    },
+    "absence": "Ren part jouer en solo et t’envoie la première critique avec ses annotations.",
+    "emotion": "rivalité",
+    "besoins": [
+      "Parades à fenêtre variable et résultat du duel",
+      "Foule mobile avec issue dégagée"
+    ],
+    "tests": [
+      "Reconnaître une victoire de Ren comme une fin valable.",
+      "Tester la sortie volontaire du cercle sans défaite imposée."
+    ]
+  },
+  {
+    "id": "Q084",
+    "titre": "Le fil de cuivre",
+    "univers": "Frontière des orages",
+    "role": "Opératrice de télégraphe",
+    "lieu": "Deux baraquements séparés par un ravin",
+    "condition": "Une tempête coupe la voix radio pendant votre quart de nuit.",
+    "signal": "La poignée du lit reproduit les petites secousses d’une vieille plaisanterie de caserne.",
+    "alternative": "Dans la fenêtre d’en face, une lampe s’allume au même rythme que le câble de retenue vibre.",
+    "pnj": "Mila, ta binôme du poste voisin, redoute le premier orage depuis la chute du pont.",
+    "replique": "Tu te souviens de ce qu’on tapait sous les tables quand le chef entrait ?",
+    "geste": "Faire vibrer la rambarde reliée au vieux câble et espacer ses réponses entre les coups de tonnerre.",
+    "obstacle": "Le vent déforme les impulsions courtes et Mila risque de confondre une blague avec le signal de relève.",
+    "voies": [
+      {
+        "action": "Renvoyer le rythme du vieux salut en exagérant le dernier coup.",
+        "effet": "Les éclats de sa lampe dessinent un grand rire sur la pluie.",
+        "retour": "Mila emploie ce salut pour signaler un poste sûr pendant les patrouilles."
+      },
+      {
+        "action": "Tendre la ligne et utiliser une vibration continue comme repère jusqu’à l’accalmie.",
+        "effet": "Mila suit la ligne pour rejoindre l’abri de son côté du ravin.",
+        "retour": "Les deux stations installent un appui vibrant dans leur dortoir."
+      }
+    ],
+    "echec": {
+      "cause": "La ligne se décroche au milieu de l’échange.",
+      "reprise": "Placer une couverture devant la lanterne et reprendre le dialogue en ombres chinoises.",
+      "trace": "Au matin Mila arrive avec une marionnette pour compléter le spectacle."
+    },
+    "absence": "Mila suit la procédure d’isolement et attend la relève dans la pièce basse.",
+    "emotion": "réconfort",
+    "besoins": [
+      "Câble et lumière couplés",
+      "Équivalence visuelle et tactile des impulsions"
+    ],
+    "tests": [
+      "Proposer l’ombre si le câble est déjà rompu.",
+      "Laisser passer l’orage sans attribuer le salut au joueur."
+    ]
+  },
+  {
+    "id": "Q085",
+    "titre": "Un nom pour le vent",
+    "univers": "Caravane des plaines hautes",
+    "role": "Guide de migration",
+    "lieu": "Goulet des roseaux rouges",
+    "condition": "La vieille monture accepte enfin de marcher sans longe avec sa jeune remplaçante.",
+    "signal": "La vieille bête s’arrête devant une prairie vide et tourne l’oreille vers l’amont.",
+    "alternative": "Les roseaux se couchent par bandes successives sur le versant où la jeune monture refuse d’avancer.",
+    "pnj": "Téa, apprentie guide, veut prouver que sa monture peut ouvrir le chemin toute seule.",
+    "replique": "Elle n’a pas peur du vent. Elle attend que l’autre lui dise comment ça s’appelle.",
+    "geste": "Relâcher les rênes pour sentir la trajectoire choisie par chaque bête face aux rafales.",
+    "obstacle": "Le goulet est trop étroit pour avancer côte à côte et l’écho brouille les appels.",
+    "voies": [
+      {
+        "action": "Laisser la vieille passer en premier puis faire imiter sa posture par la jeune.",
+        "effet": "La jeune traverse seule la dernière rafale, tête basse, les oreilles repliées.",
+        "retour": "Elle guide le convoi suivant et s’arrête pour attendre les bêtes tardives."
+      },
+      {
+        "action": "Prendre de la hauteur avec Téa et laisser les deux montures chercher leur piste.",
+        "effet": "La jeune découvre une saignée dans les roseaux à l’abri du vent.",
+        "retour": "La piste porte le nom choisi par Téa sur les cartes de la caravane."
+      }
+    ],
+    "echec": {
+      "cause": "La jeune fait demi-tour et rejoint les chariots.",
+      "reprise": "Réduire la prise au vent de son bât et marcher à son épaule sur le chemin bas.",
+      "trace": "Elle vient chercher ta main avant chaque passage difficile."
+    },
+    "absence": "Téa campe au pied du goulet et traverse avec les autres guides à l’aube.",
+    "emotion": "fierté",
+    "besoins": [
+      "Montures autonomes avec imitation",
+      "Végétation réactive aux rafales"
+    ],
+    "tests": [
+      "Retirer le bât en amont et préserver l’avantage acquis.",
+      "Essayer le goulet avec la jeune en tête dès le départ."
+    ]
+  },
+  {
+    "id": "Q086",
+    "titre": "L’heure des petites réparations",
+    "univers": "Le chantier des lunes mortes",
+    "role": "Soudeuse en apesanteur",
+    "lieu": "Extérieur d’une cabine de remorquage",
+    "condition": "Le bras de ton compagnon mécanique a été remplacé après un sauvetage et la station passe dans l’ombre.",
+    "signal": "Son nouveau bras ouvre et ferme la main devant un boulon manquant.",
+    "alternative": "Le dessin d’un insecte gravé sur la coque s’arrête à l’endroit de la soudure.",
+    "pnj": "Pli, remorqueur autonome, veut terminer le dessin commencé avec son ancienne main.",
+    "replique": "On m’a rendu mes doigts. J’avais pourtant demandé mon écriture.",
+    "geste": "Accrocher son poignet au tien pour tracer une ligne à deux dans la poussière métallique.",
+    "obstacle": "Les propulseurs de correction effacent la poussière quand les deux bras poussent ensemble.",
+    "voies": [
+      {
+        "action": "Arrêter la correction de ta combinaison et laisser Pli assurer l’appui.",
+        "effet": "La ligne tremble puis retrouve les boucles de son ancien dessin.",
+        "retour": "Pli signe ses réparations futures d’un minuscule insecte."
+      },
+      {
+        "action": "Utiliser les écarts du nouveau bras pour ajouter des ailes démesurées.",
+        "effet": "Pli abandonne le modèle et invente une autre espèce.",
+        "retour": "Des silhouettes ailées commencent à apparaître sur les remorqueurs du port."
+      }
+    ],
+    "echec": {
+      "cause": "Un jet de correction disperse le dessin.",
+      "reprise": "Suivre la poussière brillante dans le faisceau de la lampe et en fixer l’ombre sur une plaque.",
+      "trace": "Pli range la plaque sous sa couchette de charge."
+    },
+    "absence": "Pli attend la prochaine éclipse en esquissant des formes sur la buée des hublots.",
+    "emotion": "tendresse",
+    "besoins": [
+      "Contraintes entre deux outils en apesanteur",
+      "Trace persistante approximée sur la coque"
+    ],
+    "tests": [
+      "Désactiver les jets avant de rejoindre Pli et éviter la fausse panne.",
+      "Contrôler la lisibilité du dessin avec les effets de particules réduits."
+    ]
+  },
+  {
+    "id": "Q087",
+    "titre": "Le rire en bouteille",
+    "univers": "Les foires de l’arrière-monde",
+    "role": "Saltimbanque des routes",
+    "lieu": "Atelier de verrerie hanté",
+    "condition": "Une amie disparue a laissé son dernier tour de scène dans un flacon. Le verrier ouvre le four.",
+    "signal": "Le flacon se couvre de buée quand tu imites la révérence de ton amie.",
+    "alternative": "Le soufflet du four émet un petit hoquet que les anciens du cirque reconnaissent aussitôt.",
+    "pnj": "Aro, verrier de la troupe, souhaite entendre rire sa sœur sans l’enfermer pour toujours.",
+    "replique": "Elle riait avant la chute. Elle se gâchait toutes ses blagues.",
+    "geste": "Rejouer le tour inachevé en faisant danser la lumière du four sur la bouteille.",
+    "obstacle": "Le verre libère un souvenir à chaque dilatation et ne peut supporter qu’une chauffe complète.",
+    "voies": [
+      {
+        "action": "Souffler une immense bulle transparente au moment où le rire éclate.",
+        "effet": "La bulle emporte le rire dans la rue et les passants se retournent en souriant.",
+        "retour": "Les jours de marché, Aro recommence le tour avec les enfants du voisinage."
+      },
+      {
+        "action": "Enlever le bouchon à l’instant du salut et laisser Aro achever la blague.",
+        "effet": "Le rire s’arrête, puis celui du frère prend sa place.",
+        "retour": "Aro accepte de tenir le rôle comique lors de la prochaine tournée."
+      }
+    ],
+    "echec": {
+      "cause": "Le verre se fend avant la chute.",
+      "reprise": "Assembler les éclats devant le four pour faire apparaître la silhouette du dernier salut.",
+      "trace": "Un vitrail d’atelier conserve sa révérence."
+    },
+    "absence": "Aro laisse refroidir le four et garde le flacon intact jusqu’à la prochaine tournée.",
+    "emotion": "deuil",
+    "besoins": [
+      "Verre sensible à la chaleur et silhouette projetée",
+      "Sous-titres descriptifs pour les souvenirs sonores"
+    ],
+    "tests": [
+      "Permettre de quitter l’atelier sans consommer le souvenir.",
+      "Revenir après la libération et empêcher un second déclenchement du flacon."
+    ]
+  },
+  {
+    "id": "Q088",
+    "titre": "Le but contre son camp",
+    "univers": "Cité des terrains suspendus",
+    "role": "Gardienne de ballon magnétique",
+    "lieu": "Terrain d’entraînement au-dessus du marché",
+    "condition": "Une recrue t’accuse de retenir les ballons quand elle s’entraîne aux tirs lointains.",
+    "signal": "Chaque tir de la recrue repart vers le mauvais but au-dessus de la ligne blanche.",
+    "alternative": "Sur le marché, les cuillères d’un étal se dressent quand le filet de ton équipe s’allume.",
+    "pnj": "Anis, jeune attaquant, souhaite être sélectionné avant la fermeture du championnat.",
+    "replique": "Tu peux arrêter de me faire des cadeaux ? Ils reviennent tous dans ma figure.",
+    "geste": "Sortir de la cage pour intercepter la balle en plein changement de polarité et lancer une contre-attaque à deux.",
+    "obstacle": "La vieille toiture du marché dévie les passes basses et les spectateurs occupent les plateformes latérales.",
+    "voies": [
+      {
+        "action": "Caler une passe haute sur le renversement du champ.",
+        "effet": "Anis reprend le ballon de volée devant le sélectionneur.",
+        "retour": "L’équipe ajoute votre combinaison au cahier d’entraînement."
+      },
+      {
+        "action": "Donner tes gants à Anis et devenir la cible de ses relances.",
+        "effet": "Il découvre qu’il peut contrôler la déviation depuis la cage.",
+        "retour": "Il se présente au prochain match comme gardien remplaçant."
+      }
+    ],
+    "echec": {
+      "cause": "Le ballon échappe au terrain et tombe dans les auvents.",
+      "reprise": "Descendre en rappel et le renvoyer en utilisant la toile comme tremplin.",
+      "trace": "Le marché réclame une manche au niveau de la rue."
+    },
+    "absence": "Anis rejoint une équipe de rue et te défie à la prochaine fermeture du marché.",
+    "emotion": "surprise",
+    "besoins": [
+      "Inversion de champ et rebonds",
+      "Relais des commandes entre cage et terrain"
+    ],
+    "tests": [
+      "Faire réussir le tir grâce à une autre plateforme sans exiger la passe haute.",
+      "Retrouver le ballon si le marché a déjà fermé."
+    ]
+  },
+  {
+    "id": "Q089",
+    "titre": "La promesse du sommet",
+    "univers": "La vallée des moulins renversés",
+    "role": "Porteuse de cordée",
+    "lieu": "Pont de glace du col nord",
+    "condition": "Ton amie a retrouvé la carte de l’ascension où vous aviez juré de ne jamais vous quitter.",
+    "signal": "Elle accroche son mousqueton au mauvais bout de la corde, celui que tu avais coupé autrefois.",
+    "alternative": "Un ruban de sa couleur flotte sur l’ancien bivouac de secours, bien en dessous du sommet.",
+    "pnj": "Mélie, ancienne première de cordée, veut comprendre pourquoi tu es redescendue ce jour-là.",
+    "replique": "Tu m’as laissé la carte. Tu savais pourtant que je ne la lisais jamais.",
+    "geste": "Assurer Mélie dans le passage que tu avais abandonné et lui rendre la décision au premier relais.",
+    "obstacle": "Un courant chaud fragilise la glace sur la voie directe et la corde courte interdit un grand écart.",
+    "voies": [
+      {
+        "action": "Descendre avec elle jusqu’au bivouac où tu avais soigné une autre cordée.",
+        "effet": "Les noms gravés sur la boîte à pansements donnent un visage à ton absence.",
+        "retour": "Mélie annote désormais ses cartes avec les noms des refuges habités."
+      },
+      {
+        "action": "Lui laisser mener la traversée par la crête et raconter l’incident depuis le sommet.",
+        "effet": "Mélie écoute puis demande à installer elle-même le dernier relais.",
+        "retour": "Au départ suivant, elle propose une règle commune pour les détours de secours."
+      }
+    ],
+    "echec": {
+      "cause": "La plaque de glace casse sous la corde.",
+      "reprise": "Se laisser descendre ensemble dans la faille et rejoindre la galerie du moulin.",
+      "trace": "La cordée installe un abri dans la galerie pour les suivants."
+    },
+    "absence": "Mélie reste au pied du col, dessine sa propre voie et la tente avec le club local.",
+    "emotion": "réconciliation",
+    "besoins": [
+      "Deux grimpeuses reliées et ancrages",
+      "Repli vers la galerie si le pont est absent"
+    ],
+    "tests": [
+      "Prendre le bivouac en premier et permettre l’explication dès les inscriptions.",
+      "Tester le décrochement d’une grimpeuse au premier relais."
+    ]
+  },
+  {
+    "id": "Q090",
+    "titre": "Le couvert de minuit",
+    "univers": "La salle des géants",
+    "role": "Commis de cuisine",
+    "lieu": "Réfectoire d’un navire-usine",
+    "condition": "Le dernier service s’achève avant le départ à la retraite de la cheffe.",
+    "signal": "La cheffe a retiré sa veste pour s’asseoir du côté des clients, mais ses mains continuent d’éplucher une pomme de terre imaginaire.",
+    "alternative": "Les habitués forment une file silencieuse devant le passe-plat fermé.",
+    "pnj": "Sol, cheffe de quart, voudrait manger un plat dont elle n’a pas choisi la recette.",
+    "replique": "Sers-moi ce que tu faisais quand je regardais ailleurs.",
+    "geste": "Inviter les anciens commis à improviser autour d’une plaque unique et goûter au fur et à mesure.",
+    "obstacle": "La plaque chauffe par à-coups au rythme des machines du navire et chacun défend sa façon de saler.",
+    "voies": [
+      {
+        "action": "Confier les assaisonnements aux convives et faire circuler la poêle.",
+        "effet": "Le repas change de goût à chaque table et Sol demande la dernière bouchée.",
+        "retour": "Le premier service du mois suivant devient une table commune."
+      },
+      {
+        "action": "Utiliser la chaleur résiduelle pour cuire la recette interdite des gardes de nuit.",
+        "effet": "Sol reconnaît l’odeur et sort de sa poche la sauce qu’elle avait préparée pour vous.",
+        "retour": "La recette figure à la carte avec les signatures de tout l’équipage."
+      }
+    ],
+    "echec": {
+      "cause": "La panne générale arrête la plaque.",
+      "reprise": "Transformer le repas en casse-croûte froid sous les lanternes du pont.",
+      "trace": "Les lanternes de secours deviennent les veilleuses du coin repas."
+    },
+    "absence": "Sol finit son service avec les pêcheurs qui partagent leur pain sur le quai.",
+    "emotion": "gratitude",
+    "besoins": [
+      "Plaque à inertie liée au moteur",
+      "État du repas partagé entre les tables"
+    ],
+    "tests": [
+      "Terminer avec le moteur déjà arrêté sans imposer de remise en marche.",
+      "Servir une portion unique et vérifier que Sol réagit à son contenu."
+    ]
+  }
+]

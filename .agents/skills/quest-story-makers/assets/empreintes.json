@@ -1,0 +1,202 @@
+[
+  {
+    "nom": "Traque rituelle",
+    "indices": [
+      [
+        "pister",
+        "traque",
+        "trophee",
+        "chasse",
+        "hunt",
+        "tracking"
+      ],
+      [
+        "rite",
+        "honneur",
+        "clan",
+        "proie",
+        "prey",
+        "honor"
+      ]
+    ],
+    "promesse": "Comprendre ce qui rend une proie digne de la chasse.",
+    "situation": "Laisser la piste intacte pour un rival ou se révéler en tirant la proie d’un piège.",
+    "question": "Quel geste retire le droit au trophée ?",
+    "exemple": "Q031"
+  },
+  {
+    "nom": "Opération de secours",
+    "indices": [
+      [
+        "escouade",
+        "extraction",
+        "evacuation",
+        "squad",
+        "evac",
+        "marines"
+      ],
+      [
+        "colonie",
+        "detecteur",
+        "balise",
+        "navette",
+        "dropship",
+        "infestation"
+      ]
+    ],
+    "promesse": "Faire sortir une équipe dont les informations se contredisent.",
+    "situation": "Rappeler l’éclaireur qui guide la navette pour qu’il porte un blessé.",
+    "question": "Qui peut contredire l’ordre et par quel canal ?",
+    "exemple": "Q051"
+  },
+  {
+    "nom": "Survie itinérante",
+    "indices": [
+      [
+        "survivants",
+        "refuge",
+        "abri",
+        "survival",
+        "shelter",
+        "survie"
+      ],
+      [
+        "horde",
+        "faim",
+        "ration",
+        "infectes",
+        "zombie",
+        "soif"
+      ]
+    ],
+    "promesse": "Protéger l’autonomie d’un groupe en voyage.",
+    "situation": "Déménager l’abri pendant la crue en cédant la remorque à une famille.",
+    "question": "Que savent faire les autres en ton absence ?",
+    "exemple": "Q056"
+  },
+  {
+    "nom": "Exploration de seuils",
+    "indices": [
+      [
+        "portail",
+        "porte des etoiles",
+        "gate",
+        "portique",
+        "passage"
+      ],
+      [
+        "exploration",
+        "expedition",
+        "planete",
+        "coordonnees",
+        "adresse",
+        "destination"
+      ]
+    ],
+    "promesse": "Découvrir les règles d’une destination avant de s’y engager.",
+    "situation": "Faire passer un objet qui revient vieilli et décider quand ouvrir le retour.",
+    "question": "Qui peut rouvrir le passage depuis l’autre côté ?",
+    "exemple": "Q061"
+  },
+  {
+    "nom": "Enquête spectrale",
+    "indices": [
+      [
+        "ame",
+        "ames",
+        "esprit",
+        "esprits",
+        "fantome",
+        "apparition",
+        "ghost"
+      ],
+      [
+        "hante",
+        "liberer",
+        "enquete",
+        "souvenir",
+        "restaurer",
+        "apaisement"
+      ]
+    ],
+    "promesse": "Rétablir un lieu en comprenant l’attachement de son témoin.",
+    "situation": "Rejouer le départ manqué du témoin et observer quelle façade se reconstruit.",
+    "question": "Quelle preuve peut démentir le récit du témoin ?",
+    "exemple": "Q021"
+  },
+  {
+    "nom": "Équipage blindé",
+    "indices": [
+      [
+        "char",
+        "tank",
+        "tourelle",
+        "periscope",
+        "chenilles",
+        "turret"
+      ],
+      [
+        "equipage",
+        "chargeur",
+        "tireur",
+        "gunner",
+        "crew",
+        "conducteur"
+      ]
+    ],
+    "promesse": "Faire coopérer des postes dont les angles morts diffèrent.",
+    "situation": "Faire pivoter la caisse pour offrir au seul équipier qui voit la sortie une ligne de guidage.",
+    "question": "Que peut déduire le pilote si l’interphone coupe ?",
+    "exemple": "Q081"
+  },
+  {
+    "nom": "Poursuite temporelle",
+    "indices": [
+      [
+        "epoque",
+        "temporal",
+        "timeline",
+        "chronologie",
+        "passe",
+        "futur"
+      ],
+      [
+        "poursuite",
+        "traque",
+        "prime",
+        "chasseur",
+        "bounty",
+        "fugitif",
+        "gravite"
+      ]
+    ],
+    "promesse": "Devancer une cible par les traces qu’elle laisse dans une autre époque.",
+    "situation": "Passer sous le pont avant sa construction et y surprendre la cible au retour.",
+    "question": "Quel changement persiste au prochain saut ?",
+    "exemple": "Q007"
+  },
+  {
+    "nom": "Comédie d’imposture",
+    "indices": [
+      [
+        "mecha",
+        "imposture",
+        "deguisement",
+        "coude",
+        "suspicion"
+      ],
+      [
+        "camera",
+        "projectionniste",
+        "credibilite",
+        "badge",
+        "temoin",
+        "discretion"
+      ]
+    ],
+    "promesse": "Garder l’air ordinaire en pilotant un corps encombrant.",
+    "situation": "Saluer pour masquer le déploiement d’un bras sous le regard d’une collègue.",
+    "question": "Quel témoin peut interpréter le geste autrement ?",
+    "exemple": "Q041"
+  }
+]

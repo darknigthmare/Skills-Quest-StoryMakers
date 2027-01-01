@@ -1,0 +1,412 @@
+[
+  {
+    "id": "Q091",
+    "titre": "Les ailes de sel",
+    "univers": "L’océan à sec",
+    "role": "Pilote de char à voile",
+    "lieu": "Flèche du phare de Nacre",
+    "condition": "Le vent tourne au large du désert salin. Une flottille attend la remise en route du phare avant de s’engager.",
+    "signal": "Des voiles de pêche tournent en rond sous une lanterne éteinte.",
+    "alternative": "Au chantier, une lentille en sel gemme projette la carte de la passe sur l’établi du tailleur.",
+    "pnj": "Rive, ancienne pilote du phare, veut guider son dernier convoi avant de rendre les clefs de la tour.",
+    "replique": "Avec ce vent, le phare va venir à toi. Garde assez de toile pour freiner.",
+    "geste": "Fixer la lentille sur le plateau du char, jouer sur la dérive dans les rafales puis virer pour la hisser vers le foyer du phare.",
+    "obstacle": "La croûte cède sous un essieu immobile et le sel de la lentille se trouble dans les embruns de la saumure.",
+    "voies": [
+      {
+        "action": "Rester sur la crête, délester la roue intérieure et présenter la lentille au palan côté sec.",
+        "effet": "Rive rétablit le feu principal et les voiliers entrent un par un.",
+        "retour": "La crête devient une piste de nuit éclairée par le phare de Nacre."
+      },
+      {
+        "action": "Accrocher la remorque à la voile du passeur et la faire glisser sous l’arche découverte à marée basse.",
+        "effet": "La lentille rejoint le foyer par la galerie du port et le convoi gagne un cycle de vent.",
+        "retour": "Les passeurs entretiennent désormais la galerie et y accueillent les jeunes pilotes."
+      }
+    ],
+    "echec": {
+      "cause": "Les embruns opacifient la lentille au dernier virage.",
+      "reprise": "Monter les deux demi-miroirs de secours sur le char et guider les bateaux depuis la crête.",
+      "trace": "Le phare porte une lumière fendue jusqu’au prochain arrivage de sel."
+    },
+    "absence": "Rive renonce à la traversée de nuit et mouille la flottille dans une baie à l’écart.",
+    "emotion": "maîtrise",
+    "besoins": [
+      "Dérive du char et charge oscillante",
+      "Crête praticable sans allié, galerie liée au passeur et à la marée"
+    ],
+    "tests": [
+      "Finir par la crête sans avoir rencontré le passeur.",
+      "Rater le virage puis rejoindre la flottille sans réinitialiser la lentille."
+    ]
+  },
+  {
+    "id": "Q092",
+    "titre": "Le dernier four chaud",
+    "univers": "La cité des ponts tournants",
+    "role": "Boulangère à vélo",
+    "lieu": "Écluse des tanneries",
+    "condition": "La dernière fournée sort au moment où le pont tourne pour laisser passer une péniche.",
+    "signal": "La serveuse de l’autre rive garde une corbeille vide sous un torchon fumant.",
+    "alternative": "En aval, des pénichiers remontent les tables du banquet sur le toit de leur cabine.",
+    "pnj": "Oda, doyenne des apprentis, veut rompre le pain avec la première équipe de nuit.",
+    "replique": "Si la croûte ne chante plus, ils vont encore dire que c’est du pain d’hier.",
+    "geste": "Maintenir la chaleur des miches en ouvrant les paniers dans les montées pour évacuer la vapeur puis en les refermant au vent.",
+    "obstacle": "Les paniers fermés trop longtemps ramollissent la croûte. La piste rapide longe un canal exposé aux courants d’air.",
+    "voies": [
+      {
+        "action": "Prendre de l’élan et rejoindre le pont au moment où il pivote vers la salle.",
+        "effet": "Le panier arrive encore chaud au milieu des assiettes.",
+        "retour": "Le repas de nuit est désormais servi à l’heure du passage du bateau."
+      },
+      {
+        "action": "Passer le panier au cuisinier de la péniche et terminer la cuisson dans son four.",
+        "effet": "Les deux équipes se partagent les miches à bord.",
+        "retour": "Une escale de la boulangerie apparaît sur le quai des équipages."
+      }
+    ],
+    "echec": {
+      "cause": "Une pluie subite détrempe le pain.",
+      "reprise": "Rejoindre les cuisines par le marché et improviser une soupe au pain grillé.",
+      "trace": "Oda donne ton nom au plat du jour de pluie."
+    },
+    "absence": "Les convives partagent les galettes du garde-manger et réservent les miches pour le matin.",
+    "emotion": "convivialité",
+    "besoins": [
+      "Chaleur et humidité du panier",
+      "Pont mobile et cuisine de bord"
+    ],
+    "tests": [
+      "Tester le trajet avec des paniers ouverts en permanence.",
+      "Autoriser l’embarquement par la rampe si le pont a déjà pivoté."
+    ]
+  },
+  {
+    "id": "Q093",
+    "titre": "Un kilo de silence",
+    "univers": "Archipel des antennes",
+    "role": "Coursière d’un observatoire",
+    "lieu": "Tunnel de service des radiotélescopes",
+    "condition": "Les appareils sont en écoute et le laboratoire réclame un gyroscope de rechange.",
+    "signal": "Chaque pas lourd déforme la ligne lumineuse qui court sur les murs du tunnel.",
+    "alternative": "Les mécaniciens poussent leurs outils sur des coussins d’air, chaussures à la main.",
+    "pnj": "Aven, chercheur de nuit, essaie de conserver le premier signal régulier venu du large.",
+    "replique": "Je peux effacer le bruit de tes pas. Le bruit de mon cœur, j’y travaille encore.",
+    "geste": "Transporter le gyroscope en suspension et profiter des vibrations du train de maintenance pour franchir les plaques qui résonnent.",
+    "obstacle": "Le souffle du chariot dévie près des grilles. Un choc fait perdre une partie de l’enregistrement.",
+    "voies": [
+      {
+        "action": "Rouler dans le sillage du train et utiliser sa rampe au terminus.",
+        "effet": "Le laboratoire change le gyroscope pendant le dernier passage du train.",
+        "retour": "Aven te confie le premier relevé complet de la saison."
+      },
+      {
+        "action": "Faire dériver la caisse sur la mare de refroidissement et la tirer depuis la passerelle.",
+        "effet": "La caisse atteint la plateforme sans vibration parasite.",
+        "retour": "Le bassin devient un passage permanent pour le matériel sensible."
+      }
+    ],
+    "echec": {
+      "cause": "Un choc masque la fin du signal.",
+      "reprise": "Emporter le module jusqu’à une antenne secondaire et recouper les deux enregistrements incomplets.",
+      "trace": "Une coupure audible reste au milieu du relevé reconstitué."
+    },
+    "absence": "Le laboratoire termine l’écoute en orientant les antennes à la main.",
+    "emotion": "suspense",
+    "besoins": [
+      "Propagation locale des vibrations et lecture visuelle",
+      "Chariot flottant et liaison entre deux stations"
+    ],
+    "tests": [
+      "Utiliser le bassin sans attendre le train.",
+      "Déclencher le choc à mi-parcours puis tester l’antenne de secours."
+    ]
+  },
+  {
+    "id": "Q094",
+    "titre": "L’encre qui déménage",
+    "univers": "La ville écrite",
+    "role": "Enlumineur de quartier",
+    "lieu": "Passage des cartographes",
+    "condition": "Les maisons du quartier changent de place avant l’édition du plan de printemps.",
+    "signal": "Des rues glissent sur la page du livreur à chaque virage.",
+    "alternative": "Un facteur revient sur ses pas et salue deux fois la même porte, désormais de l’autre côté du canal.",
+    "pnj": "Fara, imprimeuse, a promis aux habitants une carte qui les ramène chez eux ce soir.",
+    "replique": "Ne plie surtout pas la place du marché. On vient d’y perdre la fontaine.",
+    "geste": "Porter la planche fraîche à plat et orienter les coulées d’encre pour aligner les ruelles au fil de leur déplacement.",
+    "obstacle": "Chaque inclinaison redessine aussi la circulation devant tes pieds.",
+    "voies": [
+      {
+        "action": "Créer un boulevard d’un seul mouvement et déposer la planche sur la presse.",
+        "effet": "Les charrettes rejoignent l’atelier par la nouvelle avenue.",
+        "retour": "Un marché linéaire occupe le boulevard jusqu’au prochain tirage."
+      },
+      {
+        "action": "Enrouler la planche autour du cylindre du bac et faire communiquer les deux rives.",
+        "effet": "Le trajet de la carte se referme sur lui-même et la presse reçoit son premier plan circulaire.",
+        "retour": "Le facteur propose une tournée en boucle accessible à pied."
+      }
+    ],
+    "echec": {
+      "cause": "Une goutte tombe sur la place de l’imprimeuse.",
+      "reprise": "Suivre les lettres qui remontent à la surface du canal et installer la presse dans une barque.",
+      "trace": "Les cartes suivantes portent un quartier d’eau noire à l’emplacement de l’atelier."
+    },
+    "absence": "Fara réimprime le plan d’hiver avec un avertissement et les habitants s’orientent aux odeurs.",
+    "emotion": "surprise",
+    "besoins": [
+      "Déformation limitée à des raccords de rues prévus",
+      "Presse déplaçable et repères fixes hors du plan"
+    ],
+    "tests": [
+      "Réunir les rives avant l’arrivée du bac et traverser dans les deux sens.",
+      "Vérifier que la rue de départ reste accessible après une coulée."
+    ]
+  },
+  {
+    "id": "Q095",
+    "titre": "La bonne distance",
+    "univers": "Vallée des souffleurs",
+    "role": "Dresseuse de messagers",
+    "lieu": "Corniche des rapaces",
+    "condition": "Une lettre d’adoption attend de rejoindre un hameau dont le sentier vient de s’effondrer.",
+    "signal": "Le corbeau du dispensaire revient avec la lettre toujours nouée à sa patte.",
+    "alternative": "Un fanion rouge s’agite devant la maison des destinataires dès qu’un rapace passe au-dessus du village.",
+    "pnj": "Ione, tante des enfants, voudrait que la réponse arrive avant le départ de leur école itinérante.",
+    "replique": "Il connaît l’adresse. Il n’aime pas la tête du voisin qui niche au-dessus.",
+    "geste": "Lancer le corbeau depuis un promontoire en choisissant la hauteur du vol et lui signaler des étapes pour traverser le territoire du rapace.",
+    "obstacle": "Le fanion attire le prédateur autant que le messager. En contrebas, les courants ascendants sont irréguliers.",
+    "voies": [
+      {
+        "action": "Prendre le vent derrière le pignon du moulin et faire voler le corbeau sous les balcons.",
+        "effet": "La lettre arrive sur l’appui de fenêtre, à portée des enfants.",
+        "retour": "Une petite mangeoire abrite les messagers au premier étage."
+      },
+      {
+        "action": "Faire monter un cerf-volant au-dessus de la corniche pendant que l’oiseau traverse par le col.",
+        "effet": "Le rapace suit le cerf-volant et le corbeau rejoint l’école.",
+        "retour": "L’institutrice réserve un espace pour les cerfs-volants près du refuge."
+      }
+    ],
+    "echec": {
+      "cause": "Le corbeau se pose à mi-chemin et refuse tout rappel.",
+      "reprise": "Rejoindre son perchoir en escalade et tendre une tyrolienne postale depuis la paroi.",
+      "trace": "Ione y accroche une enveloppe de remerciements à ton nom."
+    },
+    "absence": "L’école attend la réouverture du chemin et reporte le départ au lendemain.",
+    "emotion": "soulagement",
+    "besoins": [
+      "Vol guidé par signaux et territoire du rapace",
+      "Paroi escaladable et liaison postale"
+    ],
+    "tests": [
+      "Laisser partir l’oiseau de lui-même si le prédateur est déjà loin.",
+      "Éviter la duplication de l’enveloppe après rappel de l’oiseau."
+    ]
+  },
+  {
+    "id": "Q096",
+    "titre": "Du feu pour le bal",
+    "univers": "La saison des volcans",
+    "role": "Conducteur de locomotive à crémaillère",
+    "lieu": "Rampe du lac noir",
+    "condition": "Un village privé d’électricité réclame l’arrivée du générateur de bal avant le coucher du soleil.",
+    "signal": "La guirlande du village s’illumine brièvement quand le train freine en descente.",
+    "alternative": "Une danseuse s’entraîne sur le quai au rythme des à-coups de la locomotive.",
+    "pnj": "Malo, électricien de la fête, a bâti un plancher de danse suspendu au-dessus de l’eau.",
+    "replique": "Si vous manquez la dernière pente, je serai bon pour pédaler pendant toute la valse.",
+    "geste": "Remorquer la dynamo en choisissant les moments de freinage pour emmagasiner assez d’énergie sans surchauffer les essieux.",
+    "obstacle": "La montée suivante exige de conserver de l’élan et les virages resserrés laissent peu de place pour ralentir.",
+    "voies": [
+      {
+        "action": "Faire le grand tour par le lac et recharger dans les longues descentes.",
+        "effet": "Le générateur éclaire tout le plancher au premier tour de danse.",
+        "retour": "Une ligne de nuit relie les fêtes du lac pendant la saison."
+      },
+      {
+        "action": "S’arrêter au viaduc et brancher la dynamo sur les roues du moulin.",
+        "effet": "Les ampoules scintillent au rythme du courant et les danseurs improvisent.",
+        "retour": "Le moulin garde une courroie dédiée au bal du dimanche."
+      }
+    ],
+    "echec": {
+      "cause": "La courroie lâche avant le village.",
+      "reprise": "Livrer la dynamo seule et relier ses pédales aux balançoires du quai.",
+      "trace": "Les enfants choisissent la couleur des guirlandes depuis leurs sièges."
+    },
+    "absence": "Malo recrute des cyclistes et le bal commence en petit comité.",
+    "emotion": "joie",
+    "besoins": [
+      "Budget thermique et freinage récupératif simplifié",
+      "Guirlandes alimentées par plusieurs sources"
+    ],
+    "tests": [
+      "Charger l’appareil avant la prise de service et rejoindre le village directement.",
+      "Préserver l’énergie lors d’une sauvegarde en pleine pente."
+    ]
+  },
+  {
+    "id": "Q097",
+    "titre": "Le portrait du vent",
+    "univers": "Les plateaux de verre",
+    "role": "Restauratrice de fresques",
+    "lieu": "Ascenseur à ciel ouvert des terrasses",
+    "condition": "Une fresque sur soie a quitté le musée pour retrouver son mur d’origine.",
+    "signal": "Le visage peint se déforme et semble tourner la tête vers l’avenue à chaque rafale.",
+    "alternative": "Des ouvriers ont accroché leurs chapeaux au câble pour montrer la direction du vent à l’équipe du bas.",
+    "pnj": "Seta, gardienne de l’immeuble, veut montrer aux nouveaux locataires le visage de la fondatrice.",
+    "replique": "Elle nous a regardés grandir. J’aimerais bien qu’elle voie le toit qu’on lui a fait.",
+    "geste": "Manœuvrer la toile tendue entre deux treuils et laisser entrer le vent sous la soie pour la hisser entre les façades.",
+    "obstacle": "Une tension trop forte fend la peinture et une toile trop lâche s’enroule autour des balcons.",
+    "voies": [
+      {
+        "action": "Écarter les câbles et utiliser la pression de l’air pour plaquer la soie contre le pignon.",
+        "effet": "Le portrait épouse le mur au-dessus de l’entrée de l’école.",
+        "retour": "Les élèves plantent des fleurs dans la couleur du foulard de la fondatrice."
+      },
+      {
+        "action": "Enrouler la fresque sur le vieux tambour et monter par l’intérieur de l’escalier circulaire.",
+        "effet": "La toile se déploie dans la cour à l’abri du vent.",
+        "retour": "Les voisins installent un banc sous le portrait dans la cour."
+      }
+    ],
+    "echec": {
+      "cause": "Un balcon déchire la soie au niveau des manches.",
+      "reprise": "Rejoindre la couturière de l’étage et intégrer la déchirure aux plis d’une veste locale.",
+      "trace": "Le manteau rapiécé porte les motifs du quartier actuel."
+    },
+    "absence": "Le musée réemballe le tableau et les enfants en reproduisent le contour sur le mur.",
+    "emotion": "fierté",
+    "besoins": [
+      "Toile simplifiée entre deux points de contrôle",
+      "Ancrages intérieur et extérieur"
+    ],
+    "tests": [
+      "Bloquer un treuil à mi-course puis transférer la toile au tambour.",
+      "Rentrer dans la cour après restauration et vérifier la présence du motif local."
+    ]
+  },
+  {
+    "id": "Q098",
+    "titre": "La dent du port",
+    "univers": "La baie qui marche",
+    "role": "Pilote de remorqueur",
+    "lieu": "Docks mobiles du delta",
+    "condition": "Une écluse s’est bloquée pendant le déplacement annuel des maisons flottantes.",
+    "signal": "Un engrenage manque dans le mécanisme et le tambour accroche à chaque demi-tour.",
+    "alternative": "Sur le quai de fonte, une roue plus haute que le remorqueur attend dans un berceau de bois.",
+    "pnj": "Omar, maître éclusier, veut rouvrir le passage avant que les maisons de l’île ne s’échouent.",
+    "replique": "On a coulé une roue parfaite. On a juste oublié la taille du pont.",
+    "geste": "Livrer la roue dentée sur une barge en modifiant son assiette pour franchir le pont bas puis atteindre le palan.",
+    "obstacle": "Abaisser la barge augmente son tirant d’eau et rapproche la quille du banc de sable.",
+    "voies": [
+      {
+        "action": "Faire pivoter la roue à plat au large avant d’emprunter la travée centrale.",
+        "effet": "Le palan relève la pièce et le dernier quartier entre à temps.",
+        "retour": "Omar fait peindre le gabarit du pont dans le hangar de fonte."
+      },
+      {
+        "action": "Remonter le chenal des scieries et utiliser les roues du moulin comme treuil d’appoint.",
+        "effet": "La roue rejoint le mécanisme par son côté intérieur.",
+        "retour": "Les scieurs obtiennent un passage direct pour le bois à la prochaine crue."
+      }
+    ],
+    "echec": {
+      "cause": "La quille s’enfonce dans la vase.",
+      "reprise": "Libérer la roue de son berceau et la faire rouler sur le banc découvert jusqu’à la rampe.",
+      "trace": "Une empreinte en dents de scie reste sur la berge jusqu’au retour des eaux."
+    },
+    "absence": "Les habitants ancrent les maisons à la lisière du delta et passent la nuit ensemble.",
+    "emotion": "maîtrise",
+    "besoins": [
+      "Hauteur de chargement et tirant d’eau",
+      "Mécanisme de bascule et récupération sur la berge"
+    ],
+    "tests": [
+      "Arriver au pont avec la roue déjà couchée.",
+      "Vérifier que le banc de sable est découvert avant d’y proposer le roulage."
+    ]
+  },
+  {
+    "id": "Q099",
+    "titre": "Le goût du premier jour",
+    "univers": "Ferme du ciel bas",
+    "role": "Apprentie affineuse",
+    "lieu": "Galeries sous le marché couvert",
+    "condition": "Le marché fête sa centième ouverture et la dernière meule de la vieille cave est prête.",
+    "signal": "Une traînée de brume froide s’échappe du monte-charge à l’heure la plus chaude.",
+    "alternative": "Un marchand retourne le sablier qui sert à choisir le moment où sortir la meule de la cave.",
+    "pnj": "Dany, ancien fromager, veut que sa petite-fille goûte la croûte intacte avant la vente.",
+    "replique": "Moi, je l’aurais mangé au sous-sol. Mais elle a invité toute l’école.",
+    "geste": "Faire rouler la meule protégée par un cercle de bois en choisissant des passages assez frais pour conserver sa forme.",
+    "obstacle": "Les galeries les plus froides sont en pente et le cercle accélère à chaque palier.",
+    "voies": [
+      {
+        "action": "Guider le cercle avec un bâton jusqu’au monte-charge collectif.",
+        "effet": "La meule atteint le comptoir sous les applaudissements de la classe.",
+        "retour": "Les apprentis organisent une course de cercles le jour de la fête."
+      },
+      {
+        "action": "Glisser la meule sur le bloc de glace du poissonnier et remonter par la rampe des criées.",
+        "effet": "La croûte se couvre de rosée et la petite-fille découpe la première tranche.",
+        "retour": "Les deux échoppes proposent une dégustation commune aux visiteurs du matin."
+      }
+    ],
+    "echec": {
+      "cause": "La meule s’ouvre sur un angle de pierre.",
+      "reprise": "Découper le cœur sur place et improviser une dégustation au sous-sol pour les enfants.",
+      "trace": "La galerie devient une halte de visite pour les classes du village."
+    },
+    "absence": "Dany installe un étal dans l’entrée fraîche de la cave.",
+    "emotion": "convivialité",
+    "besoins": [
+      "Accélération et déformation du chargement",
+      "Marché avec trajets de classe et marchandises persistantes"
+    ],
+    "tests": [
+      "Ralentir la rotation en changeant simplement de pente.",
+      "Entamer la meule avant le marché et respecter la portion manquante."
+    ]
+  },
+  {
+    "id": "Q100",
+    "titre": "Le courrier des absents",
+    "univers": "La gare des départs rêvés",
+    "role": "Convoyeuse de souvenirs",
+    "lieu": "Quai où les trains changent de saison",
+    "condition": "Le billet d’un voyageur absent reste valide pour le dernier train de l’année.",
+    "signal": "Une valise sans poignée suit chaque train sur quelques mètres puis revient au même banc.",
+    "alternative": "Le poinçon du chef de gare imprime sur le billet la silhouette d’une passagère.",
+    "pnj": "Zia, employée des objets trouvés, aimerait enfin savoir à qui rendre le souvenir de son premier voyage.",
+    "replique": "Quand j’ouvre la valise, je sens le savon de ma grand-mère. Mais ma grand-mère n’a jamais pris le train.",
+    "geste": "Porter la valise d’un wagon à l’autre en choisissant la saison dont les odeurs font réagir le contenu.",
+    "obstacle": "En traversant un soufflet, le train change de décennie et les voyageurs vieillissent dans un sens ou rajeunissent dans l’autre.",
+    "voies": [
+      {
+        "action": "Remonter jusqu’au wagon d’été et poser la valise près de la jeune blanchisseuse.",
+        "effet": "La passagère reconnaît le savon du linge qu’elle préparait pour les voyageurs.",
+        "retour": "Zia reçoit une photo de sa grand-mère sur le quai, au travail."
+      },
+      {
+        "action": "Revenir dans le wagon d’hiver et laisser Zia ouvrir la valise avec la vieille passagère.",
+        "effet": "Elles reconnaissent ensemble un tablier cousu dans le même drap que le linge de famille.",
+        "retour": "Une laverie solidaire ouvre derrière les objets trouvés, avec le tablier en vitrine."
+      }
+    ],
+    "echec": {
+      "cause": "La valise se referme au passage d’un train fantôme.",
+      "reprise": "Retrouver sa silhouette dans la vitre et faire voyager son reflet jusqu’au banc d’origine.",
+      "trace": "Zia conserve un reflet fugitif de l’atelier dans le miroir du quai."
+    },
+    "absence": "La valise passe l’hiver sur le banc et se couvre de nouvelles étiquettes.",
+    "emotion": "nostalgie",
+    "besoins": [
+      "Wagons raccordés entre périodes et âges",
+      "Signes visuels et sonores des odeurs remémorées"
+    ],
+    "tests": [
+      "Faire demi-tour entre deux soufflets et restaurer l’âge correspondant.",
+      "Vérifier que chaque remise fait disparaître la valise du banc d’origine."
+    ]
+  }
+]

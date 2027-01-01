@@ -1,17 +1,59 @@
-# Quest & StoryMakers · V5
+# Quest & StoryMakers · V6
 
 **Qu’est-ce que le joueur aura envie d’essayer ?** Une quête peut respecter le lore, avoir des dialogues soignés et rester une corvée. Ce skill pour Codex et Claude Code part de ce que le joueur peut faire, puis construit les personnages, la progression et les conséquences autour de cette expérience.
 
 [Guide principal](.agents/skills/quest-story-makers/SKILL.md) · [Corpus de 5 070 cas](.agents/skills/quest-story-makers/references/corpus.md) · [Test du joueur](.agents/skills/quest-story-makers/references/selection.md) · [Relais GitHub](distribution/quest-story-makers/SKILL.md)
 
+## V6 · Les Détroits de verre
+
+**Une seule charge de chaleur.** Au sommet du phare, les ailes du dernier planeur sont couvertes de givre. Sous tes pieds, des ouvriers frappent sur un treuil bloqué dans la glace. Tu peux éclairer l’un ou l’autre. Quand le convoi reviendra dans la baie, il aura une carte des récifs ou une brèche dans la digue.
+
+```sh
+python .agents/skills/quest-story-makers/scripts/atlas.py Quest-StoryMakers-Atlas-V6.html
+```
+
+Ouvrir le fichier généré dans un navigateur. Les trois épisodes se jouent hors ligne, au clavier, à la souris ou au toucher. **100 originales** donne accès aux lectures interactives. **Corpus** ouvre les analyses de jeux publiés. Python 3.9 ou plus récent suffit pour créer le fichier. Les vérifications automatiques dans un navigateur demandent aussi Playwright.
+
+| Besoin | Ressource et essai |
+| --- | --- |
+| 1. Partir de l’identité d’un jeu | [Huit orientations et provenance des indices](.agents/skills/quest-story-makers/references/studio.md). Lire la bible et le code avant de proposer un angle. |
+| 2. Guider sans marqueur | [Répertoire](.agents/skills/quest-story-makers/scripts/repertoire.py). Masquer chacun des deux signes et comparer ce que le joueur essaie. |
+| 3. Laisser enquêter dans le désordre | [Le virage des fantômes](.agents/skills/quest-story-makers/references/instruction.md). Une preuve peut disparaître et une fausse accusation se corriger. |
+| 4. Tester la géographie | [Échange avec Level Design Master](.agents/skills/quest-story-makers/references/passerelle.md). La digue intacte ou ouverte reprend la carte du jeu. |
+| 5. Faire naître une histoire d’un geste libre | [La cloche des grèves](.agents/skills/quest-story-makers/references/initiatives.md). Déplacer la cloche déclenche une suite de réactions. |
+| 6. Confier une mission à des alliés | [Équipes, ordres, secours et retours](.agents/skills/quest-story-makers/scripts/initiatives.py). Comparer deux équipes sur la même urgence. |
+| 7. Composer une progression émotionnelle | [Palette de 64 nuances](.agents/skills/quest-story-makers/references/finale.md). Relire plusieurs fiches dans l’ordre prévu. |
+| 8. Vérifier les acquis de la finale | [Les ailes de sel](.agents/skills/quest-story-makers/scripts/finale.py). Cinq fins, y compris des parcours sans les aides facultatives. |
+| 9. Observer une séance locale avec accord | [Observatoire](.agents/skills/quest-story-makers/scripts/observatoire.py). Accord explicite, export manuel, purge et résultats automatiques séparés. |
+| 10. Chercher une mission par son geste | [100 fiches, dix familles](.agents/skills/quest-story-makers/references/studio.md). Deux voies, un revers, l’inaction, les besoins et les essais de chaque fiche. |
+
+### Essayer les trois scénarios en Python
+
+```sh
+python .agents/skills/quest-story-makers/scripts/instruction.py --jouer
+python .agents/skills/quest-story-makers/scripts/initiatives.py --jouer
+python .agents/skills/quest-story-makers/scripts/finale.py --profil direct --jouer
+```
+
+### Contrôler la V6
+
+```sh
+python -B -m unittest discover -s tests
+python .agents/skills/quest-story-makers/scripts/essai_studio.py Quest-StoryMakers-Atlas-V6.html
+```
+
+La vérification hors ligne rejoue dix traversées, les deux retours des cent fiches et le cas où l’on poursuit sa route. Le [protocole de test](.agents/skills/quest-story-makers/references/studio.md) précise les limites de ces essais et la façon de recueillir les observations de vrais joueurs. L’Atlas exporté est un instantané. Le relais GitHub continue de lire la dernière révision centrale à chaque nouvelle activation.
+
 ## V5 · Le troisième rappel
+
+Dans l’Atlas actuel, sélectionner **Le troisième rappel** pour retrouver la campagne du théâtre.
 
 Alma doit mourir sur scène. Le préfet a fait réserver la première rangée pour l’arrêter au salut. Tu règles les chutes du spectacle. À la répétition, elle te demande de la lâcher après deux pressions dans ta main. Au-dessus du canal, quand le lustre cède, le geste ne fait plus rire personne.
 
 Depuis la racine du dépôt, avec Python 3.9 ou plus récent, lancer la première commande et ouvrir le fichier HTML créé. Les trois autres commandes servent à inspecter la campagne, à revoir un lot ou à consulter les leçons utilisables pour un autre jeu.
 
 ```sh
-python .agents/skills/quest-story-makers/scripts/atlas.py Atlas-V5.html
+python .agents/skills/quest-story-makers/scripts/atlas.py Theatre.html
 python .agents/skills/quest-story-makers/scripts/feuilleton.py
 python .agents/skills/quest-story-makers/scripts/comite.py
 python .agents/skills/quest-story-makers/scripts/retours.py --domaine livraison
@@ -39,7 +81,7 @@ Les 348 parcours depuis le prologue et les trois parcours propres à l’entrée
 ```sh
 python .agents/skills/quest-story-makers/scripts/atlas.py Atelier.html --serie ma-campagne.json --lot missions.json
 python -B -m unittest discover -s tests
-python .agents/skills/quest-story-makers/scripts/essai_regie.py --atlas Atlas-V5.html --rapport bilan-atlas.json
+python .agents/skills/quest-story-makers/scripts/essai_regie.py --atlas Theatre.html --rapport bilan-atlas.json
 ```
 
 La première commande suppose les fichiers de son propre jeu et conserve leur contenu dans le HTML local. Elle est facultative. Les tests unitaires emploient la bibliothèque standard. Le [banc d’interface](.agents/skills/quest-story-makers/scripts/essai_regie.py) utilise Playwright et Chromium pour jouer l’édition de démonstration. La mise à jour passe toujours par le [relais unique](distribution/quest-story-makers/SKILL.md) et ne nécessite aucune nouvelle copie dans les jeux déjà reliés.

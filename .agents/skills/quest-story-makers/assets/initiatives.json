@@ -1,0 +1,355 @@
+{
+  "version": "maree-1",
+  "titre": "Le chantier des marcheurs",
+  "ouverture": "Tu jettes l’amarre à la Cale du Croissant. La cloche du chenal barre ta place habituelle. Les coques du chantier viennent d’être goudronnées.",
+  "reserve": {
+    "amarre": 1,
+    "poulie": 1,
+    "toile": 1
+  },
+  "faits": [
+    "basse"
+  ],
+  "equipes": {
+    "bateliers": {
+      "nom": "Le bac de Dom",
+      "caractere": "prudent",
+      "talents": {
+        "barre": 3,
+        "levage": 1,
+        "veille": 2
+      }
+    },
+    "fratrie": {
+      "nom": "Les sœurs du sel",
+      "caractere": "audacieux",
+      "talents": {
+        "barre": 1,
+        "levage": 1,
+        "veille": 1
+      }
+    },
+    "gabiers": {
+      "nom": "Les gabiers d’Aïn",
+      "caractere": "autonome",
+      "talents": {
+        "barre": 2,
+        "levage": 2,
+        "veille": 3
+      }
+    }
+  },
+  "libres": {
+    "cloche": {
+      "titre": "Décaler la cloche vers le chantier pour prendre ta place habituelle.",
+      "si": [
+        "basse"
+      ],
+      "sauf": [
+        "deplacee",
+        "cale_sauve",
+        "quai"
+      ],
+      "ajoute": [
+        "deplacee"
+      ],
+      "trace": "La cloche racle la vase et se met à tinter devant les coques."
+    },
+    "avertir": {
+      "titre": "Prévenir Sila que tu as toi-même détaché les amarres.",
+      "si": [
+        "deplacee"
+      ],
+      "sauf": [
+        "sila_sait",
+        "troupeau"
+      ],
+      "ajoute": [
+        "sila_sait"
+      ],
+      "trace": "Sila grimpe à l’échafaudage et te montre le banc de sel."
+    },
+    "regagner": {
+      "titre": "Replacer la cloche avant l’arrivée du troupeau.",
+      "si": [
+        "deplacee"
+      ],
+      "sauf": [
+        "troupeau"
+      ],
+      "retire": [
+        "deplacee"
+      ],
+      "ajoute": [
+        "cale_sauve"
+      ],
+      "trace": "La cloche retrouve sa place dans le chenal. Des remous repartent vers le large."
+    },
+    "quai": {
+      "titre": "Abandonner la place et t’amarrer à l’ancien quai.",
+      "si": [
+        "basse"
+      ],
+      "sauf": [
+        "quai",
+        "deplacee"
+      ],
+      "ajoute": [
+        "quai",
+        "cale_sauve"
+      ],
+      "trace": "Un inconnu rattrape ton cordage. Les marcheurs restent loin du chantier."
+    },
+    "poste": {
+      "titre": "Ouvrir l’abri du vieux quai aux équipages à la dérive.",
+      "sauf": [
+        "abri"
+      ],
+      "ajoute": [
+        "abri"
+      ],
+      "trace": "La vieille porte glisse sur son rail. Les équipages aperçoivent ton fanal."
+    }
+  },
+  "reactions": [
+    {
+      "id": "pas",
+      "apres": 1,
+      "si": [
+        "deplacee"
+      ],
+      "sauf": [
+        "cale_sauve"
+      ],
+      "ajoute": [
+        "troupeau"
+      ],
+      "texte": "Les coques tressaillent à chaque coup. Une ligne de marcheurs file dans ta direction."
+    },
+    {
+      "id": "aveu",
+      "apres": 1,
+      "si": [
+        "troupeau",
+        "sila_sait"
+      ],
+      "ajoute": [
+        "panier"
+      ],
+      "offre": "Q051",
+      "texte": "Sila te rend ton signe. « Puisque tu sais où tu l’as mise, viens m’aider à l’emmener au large ! »"
+    },
+    {
+      "id": "appels",
+      "apres": 1,
+      "si": [
+        "troupeau"
+      ],
+      "sauf": [
+        "sila_sait"
+      ],
+      "ajoute": [
+        "panier"
+      ],
+      "offre": "Q051",
+      "texte": "Un panier monte au bout d’une voile. Sila crie du toit. « Mon frère est coincé là-haut. Qui a touché à la cloche ? »"
+    },
+    {
+      "id": "ponton",
+      "apres": 1,
+      "si": [
+        "chenal"
+      ],
+      "texte": "Le bac revient avec un battant amovible. Sila propose de rouvrir le chenal avant la nuit.",
+      "offre": "reouverture"
+    },
+    {
+      "id": "bois",
+      "apres": 1,
+      "si": [
+        "pont"
+      ],
+      "texte": "Les petits traversent en courant sur le mât couché. Un réparateur cherche à fixer la passerelle.",
+      "offre": "passerelle"
+    },
+    {
+      "id": "derive",
+      "apres": 1,
+      "si": [
+        "dispersion"
+      ],
+      "texte": "Une voile rapiécée sort un instant du brouillard. Le veilleur distingue des mains qui s’agitent.",
+      "offre": "barque"
+    },
+    {
+      "id": "accueil",
+      "apres": 1,
+      "si": [
+        "barque_sauvee",
+        "abri"
+      ],
+      "texte": "Les équipages secourus rentrent à la lumière du fanal et raccommodent ta toile.",
+      "gagne": {
+        "toile": 1
+      },
+      "ajoute": [
+        "atelier"
+      ]
+    }
+  ],
+  "offres": {
+    "Q051": {
+      "titre": "La cloche des grèves",
+      "delai": 5,
+      "absence": {
+        "texte": "La renverse emporte les paniers. Sila embarque les apprentis sur une chaloupe qui part à la dérive.",
+        "ajoute": [
+          "dispersion"
+        ],
+        "retire": [
+          "basse",
+          "panier"
+        ]
+      },
+      "ordres": {
+        "remorquer": {
+          "titre": "Remorquer la cloche en bordure des bancs émergés.",
+          "talent": "barre",
+          "niveau": 3,
+          "duree": 2,
+          "cout": {
+            "amarre": 1
+          },
+          "reussite": {
+            "texte": "Les marcheurs suivent le tintement jusqu’à la langue de sel. Les apprentis rejoignent la digue.",
+            "ajoute": [
+              "chenal"
+            ],
+            "retire": [
+              "troupeau",
+              "panier",
+              "deplacee",
+              "basse"
+            ]
+          },
+          "alarme": "Un marcheur a coincé le câble. La barre du bac ne répond plus.",
+          "secours": "Tu passes sous la grue et détaches le câble. Le bac reprend sa course.",
+          "perte": "Le bac disparaît derrière le troupeau.",
+          "repli": "mat"
+        },
+        "mat": {
+          "titre": "Coucher un mât entre le toit et la grue du large.",
+          "talent": "levage",
+          "niveau": 2,
+          "duree": 2,
+          "cout": {
+            "poulie": 1
+          },
+          "reussite": {
+            "texte": "Les familles traversent au-dessus du troupeau. Les sabots creusent la cale vide.",
+            "ajoute": [
+              "pont"
+            ],
+            "retire": [
+              "panier",
+              "basse"
+            ]
+          },
+          "alarme": "La grue penche vers le toit. L’équipage est pendu au palan.",
+          "secours": "Tu jettes le contrepoids dans la cale. Le mât se couche sur l’échafaudage.",
+          "perte": "La grue tombe à l’eau avec son équipage."
+        }
+      }
+    },
+    "reouverture": {
+      "titre": "Un chenal sans bruit",
+      "delai": 4,
+      "absence": {
+        "texte": "Les pilotes laissent la passe fermée pour la nuit.",
+        "ajoute": [
+          "ferme"
+        ]
+      },
+      "ordres": {
+        "guetter": {
+          "titre": "Guider les embarcations au drapeau depuis le banc.",
+          "talent": "veille",
+          "niveau": 2,
+          "duree": 1,
+          "cout": {
+            "toile": 1
+          },
+          "reussite": {
+            "texte": "Le bac suit les fanions. Personne n’a besoin de faire tinter la cloche.",
+            "ajoute": [
+              "route"
+            ]
+          },
+          "alarme": "La brume enferme les guetteurs.",
+          "secours": "Tu les rejoins au son de leurs voix.",
+          "perte": "La dernière lumière du banc s’éteint."
+        }
+      }
+    },
+    "passerelle": {
+      "titre": "Le pont des enfants",
+      "delai": 4,
+      "absence": {
+        "texte": "Les charpentiers retirent le mât avant la marée.",
+        "ajoute": [
+          "retrait"
+        ]
+      },
+      "ordres": {
+        "arrimer": {
+          "titre": "Maintenir la passerelle à flot pendant le montage des flotteurs.",
+          "talent": "barre",
+          "niveau": 2,
+          "duree": 2,
+          "cout": {
+            "amarre": 1
+          },
+          "reussite": {
+            "texte": "Le vieux mât sert de pont depuis le quai. Les charpentiers réparent les bachots à flot.",
+            "ajoute": [
+              "flotteurs"
+            ]
+          },
+          "alarme": "Le mât a roulé sur les flotteurs. Les monteurs ont lâché prise.",
+          "secours": "Tu glisses le bachot sous les monteurs.",
+          "perte": "Le courant emporte les flotteurs et l’équipe avec eux."
+        }
+      }
+    },
+    "barque": {
+      "titre": "Les paniers de la renverse",
+      "delai": 5,
+      "absence": {
+        "texte": "Le phare recueille les apprentis. Ils ne reviendront pas cette saison.",
+        "ajoute": [
+          "phare"
+        ]
+      },
+      "ordres": {
+        "cueillir": {
+          "titre": "Approcher la chaloupe par-dessous le filet et faire descendre les paniers.",
+          "talent": "barre",
+          "niveau": 2,
+          "duree": 2,
+          "cout": {
+            "toile": 1
+          },
+          "reussite": {
+            "texte": "Les retardataires ont gardé les cordes de leurs paniers. Tous prennent place dans le bachot.",
+            "ajoute": [
+              "barque_sauvee"
+            ]
+          },
+          "alarme": "La houle a roulé le filet autour du gouvernail.",
+          "secours": "Tu immobilises le filet et libères le gouvernail.",
+          "perte": "Le groupe est emporté au large, loin du filet."
+        }
+      }
+    }
+  }
+}
