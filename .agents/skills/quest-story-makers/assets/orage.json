@@ -1,0 +1,177 @@
+{
+  "depart": "grille",
+  "faits": [
+    "plan",
+    "verite",
+    "bobine",
+    "alarme",
+    "aide",
+    "retour"
+  ],
+  "scenes": {
+    "grille": {
+      "texte": "La finale des coursiers commence dans une ville suspendue au-dessus de l’orage. Ta sœur Ise, suspendue pour triche, surgit sous les gradins. « Regarde les éclairs quand on passe les portes. » Le départ est donné.",
+      "actions": [
+        {
+          "id": "ecouter",
+          "texte": "Suivre Ise dans le premier virage. Elle te montre le câble qui alimente les tribunes.",
+          "vers": "canal",
+          "ajoute": [
+            "plan"
+          ]
+        },
+        {
+          "id": "partir",
+          "texte": "Plonger avec le peloton vers la gouttière de décharge.",
+          "vers": "canal"
+        },
+        {
+          "id": "plonger",
+          "texte": "Décrocher du rail dès le départ et viser la trappe de maintenance sous les gradins.",
+          "vers": "atelier"
+        }
+      ]
+    },
+    "canal": {
+      "texte": "Un éclair remonte le long des rails. Au même instant, une maison du port s’éteint. Soudain, une autre navette te serre contre la rambarde.",
+      "actions": [
+        {
+          "id": "forcer",
+          "texte": "Percuter la navette de la ligue et traverser son barrage.",
+          "vers": "porte",
+          "ajoute": [
+            "alarme"
+          ]
+        },
+        {
+          "id": "glisser",
+          "texte": "Éteindre le moteur et passer en roue libre sous la navette.",
+          "vers": "porte"
+        },
+        {
+          "id": "aider",
+          "texte": "Se laisser couvrir par le partenaire pendant qu’on ramène un pilote coincé dans la glissière.",
+          "vers": "porte",
+          "ajoute": [
+            "aide"
+          ]
+        },
+        {
+          "id": "suivre",
+          "texte": "Prendre la bretelle de maintenance qu’Ise a indiquée.",
+          "vers": "atelier",
+          "si": [
+            "plan"
+          ]
+        }
+      ]
+    },
+    "porte": {
+      "texte": "Les portes ne chronomètrent personne. À chaque passage, la turbine aspire le courant des quartiers du bas. Le stade, lui, brille comme en plein jour.",
+      "actions": [
+        {
+          "id": "couper",
+          "texte": "Faire sauter le contacteur avec le patin de la navette.",
+          "vers": "finale",
+          "ajoute": [
+            "verite"
+          ]
+        },
+        {
+          "id": "fouiller",
+          "texte": "Sortir du circuit par la trappe de service derrière les panneaux de score.",
+          "vers": "atelier"
+        }
+      ]
+    },
+    "atelier": {
+      "texte": "Sur le mur, la courbe de consommation du port chute à chaque tour de finale. La navette d’Ise, confisquée l’an dernier, tourne encore à vide sur un banc d’essai. Elle alimente la loge présidentielle.",
+      "actions": [
+        {
+          "id": "extraire",
+          "texte": "Arracher au banc l’enregistreur du tour qui a valu son exclusion à Ise.",
+          "vers": "finale",
+          "ajoute": [
+            "verite",
+            "bobine"
+          ]
+        },
+        {
+          "id": "devier",
+          "texte": "Détourner directement l’alimentation du banc vers le départ des navettes.",
+          "vers": "finale",
+          "ajoute": [
+            "verite"
+          ]
+        }
+      ]
+    },
+    "finale": {
+      "texte": "Le port est presque noir. La ligne d’arrivée étincelle. À contre-sens, les mêmes rails peuvent restituer la charge. L’écran géant du jury accepte aussi les enregistreurs.",
+      "actions": [
+        {
+          "id": "publier",
+          "texte": "Projeter le tour d’Ise devant le stade. Les pilotes inversent leur trajectoire ensemble.",
+          "vers": "libres",
+          "si": [
+            "bobine"
+          ],
+          "ajoute": [
+            "retour"
+          ]
+        },
+        {
+          "id": "virer",
+          "texte": "Prendre le rail à l’envers et rendre la lumière au port.",
+          "vers": "port",
+          "ajoute": [
+            "retour"
+          ]
+        },
+        {
+          "id": "gagner",
+          "texte": "Passer la ligne en tête pendant que le stade brûle la dernière réserve.",
+          "vers": "vol"
+        }
+      ]
+    },
+    "libres": {
+      "texte": "La ville se rallume rue par rue. On entend Ise rire dans le casque. Au classement, tous les noms ont disparu sauf le sien, imprimé sur la bande de l’an dernier.",
+      "fin": true
+    },
+    "port": {
+      "texte": "Le port rallumé fait résonner toutes ses sirènes. Ton nom disparaît du classement. À l’aube, les dockers ont peint ton numéro sur les grues.",
+      "fin": true
+    },
+    "vol": {
+      "texte": "Tu lèves la coupe. Le dernier ascenseur du port s’arrête à mi-hauteur. Les mécanos frappent déjà à la porte du vestiaire.",
+      "fin": true
+    }
+  },
+  "regles": [
+    {
+      "scene": "libres",
+      "exige": [
+        "bobine",
+        "retour",
+        "verite"
+      ],
+      "message": "La preuve doit être récupérée et l’énergie restituée."
+    },
+    {
+      "scene": "port",
+      "exige": [
+        "retour",
+        "verite"
+      ],
+      "message": "L’inversion suppose la découverte de la ponction."
+    },
+    {
+      "scene": "vol",
+      "interdit": [
+        "retour"
+      ],
+      "message": "Le podium consomme le courant."
+    }
+  ]
+}

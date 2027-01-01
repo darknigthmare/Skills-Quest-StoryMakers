@@ -1,0 +1,45 @@
+[
+  {
+    "id": "les-six-nids",
+    "etapes": [
+      {
+        "verbe": "scanner",
+        "fois": 6,
+        "deja_fait": "recommencer"
+      },
+      {
+        "verbe": "rapporter"
+      }
+    ],
+    "preuves": {
+      "cause": "Le glissement de terrain a arraché les enclos. Les bêtes remontent les œufs."
+    }
+  },
+  {
+    "id": "la-courte-echelle",
+    "etapes": [
+      {
+        "verbe": "traquer"
+      },
+      {
+        "verbe": "grimper"
+      },
+      {
+        "verbe": "rapporter",
+        "jeu": "Relâcher le grappin au moment du bond pour rejoindre l’éleveuse."
+      }
+    ],
+    "preuves": {
+      "envie": "Passer le ravin accroché à la carapace de la mère.",
+      "singularite": "Les bêtes du col rassemblent les œufs qui ont roulé dans le torrent.",
+      "geste": "Vérifier la marque en vol, accrocher une plaque qui se soulève et lâcher au-dessus du sentier.",
+      "initiative": "Le village accepte directement l’œuf marqué.",
+      "cause": "Le glissement de terrain a arraché les enclos. Les bêtes remontent les œufs.",
+      "temps": "La remontée offre un raccourci vers le village.",
+      "souvenir": "J’ai utilisé le saut de la bête qui me chassait pour sortir du ravin.",
+      "trace": "L’œuf sauvé éclot dans l’enclos près de la sortie.",
+      "variation": "La traque se termine par un mouvement de précision.",
+      "gain": "Un nouvel animal familier réagit au son du grappin."
+    }
+  }
+]

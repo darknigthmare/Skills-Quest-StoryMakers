@@ -17,7 +17,11 @@ def normaliser(s):
 def lire(source=SOURCE):
     resultats = []
     ids = set()
-    for ligne in source.read_text(encoding="utf-8").splitlines():
+    source = Path(source)
+    cahiers = [source]
+    if source.name == "corpus.md":
+        cahiers.extend(sorted(source.parent.glob("corpus-*.md")))
+    for ligne in (l for cahier in cahiers for l in cahier.read_text(encoding="utf-8").splitlines()):
         if not re.match(r"^\| M\d", ligne):
             continue
         fiche, genre, actions, analyse = [v.strip() for v in ligne.strip("|").split("|")]
@@ -33,7 +37,7 @@ def lire(source=SOURCE):
                               tags=tags.split(", "), actions=actions, analyse=analyse, sources=urls))
     if not resultats:
         raise ValueError("Corpus vide")
-    return resultats
+    return sorted(resultats, key=lambda ligne: int(ligne["id"][1:]))
 
 
 def filtrer(cas, jeu="", statut="", tags=(), ids=()):
@@ -52,6 +56,7 @@ def main():
     parser.add_argument("--tag", action="append", default=[], help="Répéter pour croiser les formes")
     parser.add_argument("--id", nargs="+", default=[])
     parser.add_argument("--json", action="store_true")
+    parser.add_argument("--bilan", action="store_true", help="Compter les entrées, jeux et sources du filtre")
     parser.add_argument("--tags", action="store_true", help="Lister les formes disponibles")
     args = parser.parse_args()
     cas = lire()
@@ -62,7 +67,11 @@ def main():
     if inconnus:
         parser.error(f"Cas inconnus {sorted(inconnus)}")
     choix = filtrer(cas, args.jeu, args.statut, args.tag, args.id)
-    if args.json:
+    if args.bilan:
+        print(json.dumps({"cas": len(choix), "jeux": len({c["jeu"] for c in choix}),
+                          "sources": len({u for c in choix for u in c["sources"]}),
+                          "fedex": len(filtrer(choix, tags=["fedex"]))}, ensure_ascii=False))
+    elif args.json:
         print(json.dumps(choix, ensure_ascii=False, indent=2))
     else:
         print(f"{len(choix)} cas dans {len({c['jeu'] for c in choix})} jeux")

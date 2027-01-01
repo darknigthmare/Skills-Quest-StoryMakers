@@ -1,0 +1,42 @@
+{
+  "treuil": {
+    "titre": "Entre deux étages",
+    "origine": "greve",
+    "acteur": "Noa",
+    "verbe": "remorquer",
+    "accroche": "La première nacelle se balance juste sous la ligne de départ. Le câble de ta navette arrive à peine à sa poignée.",
+    "alternative": "Si personne n’intervient, les dockers évacuent les nacelles puis barrent le chenal au tour 6."
+  },
+  "asile": {
+    "titre": "L’ascenseur des voleurs",
+    "origine": "ami",
+    "acteur": "Noa",
+    "verbe": "grimper",
+    "accroche": "Le pilote remorqué t’a gardé une place à bord du dernier ascenseur. Noa te montre le toit de la grue où les contrebandiers ont laissé leurs cellules.",
+    "alternative": "En l’absence d’allié, les quais restent accessibles par le bas sans la cache de la grue."
+  },
+  "confier": {
+    "titre": "Le prix du silence",
+    "origine": "preuve",
+    "acteur": "Ise",
+    "verbe": "négocier",
+    "accroche": "La main d’Ise reste sur le couvercle du lecteur. « Si je montre les images, on voit qui m’a ouvert. Tu sais couper la fin ? »",
+    "alternative": "Garder la bande. Si la concession est reconduite, Ise la confiera à son syndicat."
+  },
+  "publier": {
+    "titre": "À l’heure des marées",
+    "origine": "preuve",
+    "acteur": "Noa",
+    "verbe": "diffuser",
+    "accroche": "À la radio du port, les haut-parleurs du stade reprennent les essais de micro de Noa. La ligue est encore à l’écoute.",
+    "alternative": "Si le conseil vote avant la diffusion, le dossier passe à la voie syndicale."
+  },
+  "rival": {
+    "titre": "Sans les caméras",
+    "origine": "soupcon",
+    "acteur": "Vale",
+    "verbe": "piloter",
+    "accroche": "Vale laisse tourner le ralenti de ta collision sur les écrans. Sur le circuit fermé, ton ancien rival t’attend au départ.",
+    "alternative": "Ignorer la revanche. Si la fraude de Vale est révélée à temps, l’exclusion est levée."
+  }
+}

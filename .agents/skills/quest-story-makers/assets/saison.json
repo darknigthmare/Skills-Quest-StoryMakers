@@ -1,0 +1,41 @@
+{
+  "faits": {
+    "aide": "couvrir",
+    "alarme": "foncer",
+    "bobine": "enregistreur"
+  },
+  "fins": {
+    "libres": "projeter",
+    "port": "inverser",
+    "vol": "podium"
+  },
+  "horizons": [
+    0,
+    1,
+    3,
+    6,
+    10,
+    18
+  ],
+  "attendus": {
+    "libres": [
+      "disgrace",
+      "dlc",
+      "reouvert"
+    ],
+    "port": [
+      "reouvert",
+      "mandat"
+    ],
+    "vol": [
+      "coupe",
+      "blocus",
+      "mandat"
+    ]
+  },
+  "transmission": {
+    "aide": "ami",
+    "alarme": "soupcon",
+    "bobine": "preuve"
+  }
+}

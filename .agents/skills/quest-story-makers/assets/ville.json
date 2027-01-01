@@ -1,0 +1,580 @@
+{
+  "version": "orage-2.0",
+  "faits": [
+    "turbine",
+    "panne",
+    "preuve",
+    "aveu",
+    "restitution",
+    "public",
+    "coupe",
+    "renonce",
+    "repli",
+    "greve",
+    "secours",
+    "blocus",
+    "atelier",
+    "temoignage",
+    "reouvert",
+    "disgrace",
+    "mandat",
+    "revanche",
+    "dlc",
+    "ami",
+    "soupcon",
+    "asile",
+    "banni",
+    "pacte",
+    "enquete",
+    "rival",
+    "cargaison"
+  ],
+  "acquis": [
+    "panne",
+    "turbine"
+  ],
+  "habitants": {
+    "Ise": {
+      "motif": "Récupérer son nom et son droit de piloter.",
+      "crainte": "Que sa victoire serve encore à couper le courant du port.",
+      "limite": "Elle refuse de révéler le nom du mécanicien qui l’a aidée.",
+      "faction": "Coursiers",
+      "sait": [
+        "turbine"
+      ],
+      "confiance": 1
+    },
+    "Noa": {
+      "motif": "Rouvrir les ascenseurs pour la relève de nuit.",
+      "crainte": "Une grève brisée par la ligue.",
+      "limite": "Elle ne livrera jamais une passagère.",
+      "faction": "Port",
+      "sait": [
+        "panne"
+      ],
+      "confiance": 0
+    },
+    "Vale": {
+      "motif": "Sauver la concession du stade.",
+      "crainte": "Une enquête sur les tours enregistrés.",
+      "limite": "Il détruirait une navette mais pas le port où vit son père.",
+      "faction": "Ligue",
+      "sait": [
+        "turbine"
+      ],
+      "confiance": 0
+    }
+  },
+  "actions": {
+    "enregistreur": {
+      "texte": "Ise reçoit la bobine au stand. Elle garde le casque pour que les caméras ne voient pas son visage.",
+      "si": [
+        "panne"
+      ],
+      "ajoute": [
+        "preuve"
+      ],
+      "sauf": [
+        "coupe",
+        "repli",
+        "renonce"
+      ],
+      "temoins": {
+        "Ise": [
+          "preuve"
+        ]
+      },
+      "liens": {
+        "Ise": 1
+      }
+    },
+    "projeter": {
+      "texte": "Sur le grand écran, la courbe de ponction suit exactement celle des tours. Tous les pilotes repartent à contresens.",
+      "si": [
+        "panne",
+        "preuve"
+      ],
+      "ajoute": [
+        "public",
+        "restitution"
+      ],
+      "sauf": [
+        "coupe",
+        "renonce",
+        "repli"
+      ],
+      "retire": [
+        "panne"
+      ],
+      "temoins": {
+        "Ise": [
+          "public",
+          "restitution"
+        ],
+        "Vale": [
+          "public"
+        ],
+        "Noa": [
+          "restitution"
+        ]
+      },
+      "transmet": [
+        [
+          "Ise",
+          "Vale",
+          "preuve"
+        ]
+      ],
+      "liens": {
+        "Ise": 2,
+        "Vale": -2
+      }
+    },
+    "inverser": {
+      "texte": "Le port se rallume à mesure que tu refais la ligne à l’envers. Sous le stade, Noa entend les ascenseurs repartir.",
+      "si": [
+        "panne"
+      ],
+      "ajoute": [
+        "restitution"
+      ],
+      "sauf": [
+        "coupe",
+        "renonce",
+        "repli"
+      ],
+      "retire": [
+        "panne"
+      ],
+      "temoins": {
+        "Noa": [
+          "restitution"
+        ],
+        "Ise": [
+          "restitution"
+        ]
+      }
+    },
+    "podium": {
+      "texte": "L’or du podium éclaire la baie. Les ascenseurs s’immobilisent au-dessus du vide.",
+      "si": [
+        "panne"
+      ],
+      "ajoute": [
+        "coupe"
+      ],
+      "sauf": [
+        "renonce",
+        "repli"
+      ],
+      "temoins": {
+        "Ise": [
+          "coupe"
+        ],
+        "Vale": [
+          "coupe"
+        ]
+      },
+      "liens": {
+        "Ise": -2,
+        "Vale": 1
+      }
+    },
+    "partir": {
+      "texte": "Tu quittes le circuit. La finale se court sans toi.",
+      "si": [
+        "panne"
+      ],
+      "ajoute": [
+        "renonce"
+      ],
+      "sauf": [
+        "coupe",
+        "repli"
+      ]
+    },
+    "confier": {
+      "texte": "Ise retire les images du mécanicien puis glisse la bobine à Noa dans le monte-charge et lui montre la signature de la turbine.",
+      "si": [
+        "preuve",
+        "restitution"
+      ],
+      "ajoute": [
+        "aveu"
+      ],
+      "sauf": [
+        "public",
+        "mandat"
+      ],
+      "transmet": [
+        [
+          "Ise",
+          "Noa",
+          "preuve"
+        ],
+        [
+          "Ise",
+          "Noa",
+          "turbine"
+        ]
+      ],
+      "liens": {
+        "Noa": 1
+      }
+    },
+    "treuil": {
+      "texte": "Tu fais descendre les nacelles sur les rails de secours pendant que les dockers les retiennent au câble.",
+      "si": [
+        "greve",
+        "panne"
+      ],
+      "ajoute": [
+        "secours"
+      ],
+      "sauf": [
+        "blocus"
+      ],
+      "temoins": {
+        "Noa": [
+          "secours"
+        ]
+      },
+      "liens": {
+        "Noa": 2
+      }
+    },
+    "publier": {
+      "texte": "Noa prend l’antenne à l’heure du bulletin de marée et diffuse la bande.",
+      "si": [
+        "aveu"
+      ],
+      "ajoute": [
+        "public"
+      ],
+      "sait": {
+        "Noa": [
+          "preuve",
+          "turbine"
+        ]
+      },
+      "temoins": {
+        "Vale": [
+          "public"
+        ],
+        "Noa": [
+          "public"
+        ]
+      },
+      "transmet": [
+        [
+          "Noa",
+          "Vale",
+          "preuve"
+        ]
+      ],
+      "liens": {
+        "Vale": -1
+      },
+      "sauf": [
+        "mandat"
+      ]
+    },
+    "couvrir": {
+      "texte": "Le pilote que tu as remorqué rend ton dossard devant les caméras. Noa vous reconnaît au quai.",
+      "ajoute": [
+        "ami"
+      ],
+      "temoins": {
+        "Noa": [
+          "ami"
+        ]
+      },
+      "liens": {
+        "Noa": 1
+      },
+      "si": [
+        "panne"
+      ],
+      "sauf": [
+        "coupe",
+        "renonce",
+        "repli",
+        "soupcon"
+      ]
+    },
+    "foncer": {
+      "texte": "Le portique a enregistré ton choc avec le concurrent. Vale garde la bande.",
+      "ajoute": [
+        "soupcon"
+      ],
+      "temoins": {
+        "Vale": [
+          "soupcon"
+        ]
+      },
+      "liens": {
+        "Vale": -1
+      },
+      "si": [
+        "panne"
+      ],
+      "sauf": [
+        "coupe",
+        "renonce",
+        "repli",
+        "ami"
+      ]
+    },
+    "asile": {
+      "texte": "Noa te confie la commande de la grue du port. Les contrebandiers y ont laissé un chargement de cellules.",
+      "si": [
+        "reouvert"
+      ],
+      "sait": {
+        "Noa": [
+          "ami"
+        ]
+      },
+      "minimum": {
+        "Noa": 1
+      },
+      "ajoute": [
+        "asile"
+      ]
+    },
+    "batterie": {
+      "texte": "Ramener les cellules en surfant sur le câble de la grue. Les garages du port retrouvent leurs bancs d’essai.",
+      "si": [
+        "asile"
+      ],
+      "ajoute": [
+        "cargaison"
+      ],
+      "temoins": {
+        "Noa": [
+          "cargaison"
+        ]
+      }
+    },
+    "rival": {
+      "texte": "Le concurrent évincé t’attend au départ sans caméras. Il veut une revanche, cette fois sans les hommes de Vale.",
+      "si": [
+        "banni"
+      ],
+      "ajoute": [
+        "rival"
+      ]
+    }
+  },
+  "evenements": {
+    "depart_seul": {
+      "texte": "La finale finit. Les pilotes prennent le large, les dockers évacuent le terminal par les passerelles.",
+      "si": [
+        "panne"
+      ],
+      "ajoute": [
+        "repli"
+      ],
+      "delai": 2,
+      "sauf": [
+        "coupe"
+      ],
+      "temoins": {
+        "Noa": [
+          "repli"
+        ]
+      }
+    },
+    "arret": {
+      "texte": "Les nacelles sont pleines. La relève bloque les départs. Les treuils permettent encore une intervention.",
+      "si": [
+        "panne"
+      ],
+      "ajoute": [
+        "greve"
+      ],
+      "delai": 3,
+      "temoins": {
+        "Noa": [
+          "greve"
+        ]
+      }
+    },
+    "barrage": {
+      "texte": "Les dockers mettent les nacelles à l’abri et barrent le chenal. La flotte doit partir par la falaise.",
+      "si": [
+        "greve"
+      ],
+      "ajoute": [
+        "blocus"
+      ],
+      "delai": 3,
+      "sauf": [
+        "secours"
+      ],
+      "temoins": {
+        "Noa": [
+          "blocus"
+        ]
+      }
+    },
+    "abri": {
+      "texte": "Noa ouvre aux coursiers la grue-atelier, désormais disponible comme raccourci.",
+      "si": [
+        "secours"
+      ],
+      "ajoute": [
+        "atelier"
+      ],
+      "delai": 1,
+      "sait": {
+        "Noa": [
+          "secours"
+        ]
+      }
+    },
+    "liaison": {
+      "texte": "Les ascenseurs sont remis en service. Les routes du bas rouvrent.",
+      "si": [
+        "restitution"
+      ],
+      "ajoute": [
+        "reouvert"
+      ],
+      "delai": 1,
+      "sait": {
+        "Noa": [
+          "restitution"
+        ]
+      }
+    },
+    "audition": {
+      "texte": "La ligue convoque Vale. Ise récupère sa licence.",
+      "si": [
+        "public"
+      ],
+      "ajoute": [
+        "temoignage"
+      ],
+      "delai": 4,
+      "sait": {
+        "Vale": [
+          "preuve",
+          "public"
+        ]
+      },
+      "retire": [
+        "banni"
+      ]
+    },
+    "demission": {
+      "texte": "Le conseil démet Vale. Ise accueille les recalés sur la piste d’essai.",
+      "si": [
+        "temoignage"
+      ],
+      "ajoute": [
+        "disgrace"
+      ],
+      "delai": 6
+    },
+    "renouvellement": {
+      "texte": "Le conseil renouvelle la concession. Sans preuve publiée, le stade garde ses privilèges.",
+      "si": [
+        "turbine"
+      ],
+      "ajoute": [
+        "mandat"
+      ],
+      "delai": 10,
+      "sauf": [
+        "public"
+      ]
+    },
+    "offre": {
+      "texte": "Vale te propose de défendre le titre à bord de sa navette personnelle.",
+      "si": [
+        "mandat",
+        "coupe"
+      ],
+      "ajoute": [
+        "revanche"
+      ],
+      "delai": 2,
+      "sait": {
+        "Vale": [
+          "coupe"
+        ]
+      },
+      "sauf": [
+        "banni"
+      ]
+    },
+    "extension": {
+      "texte": "À la saison suivante, Ise prend la tête des pilotes libres pour retourner aux turbines de haute mer.",
+      "si": [
+        "disgrace"
+      ],
+      "ajoute": [
+        "dlc"
+      ],
+      "delai": 8
+    },
+    "exclusion": {
+      "texte": "Vale diffuse la collision et retire ton accréditation de pilote.",
+      "si": [
+        "soupcon"
+      ],
+      "maximum": {
+        "Vale": -1
+      },
+      "sait": {
+        "Vale": [
+          "soupcon"
+        ]
+      },
+      "sauf": [
+        "disgrace",
+        "public"
+      ],
+      "delai": 2,
+      "ajoute": [
+        "banni"
+      ]
+    },
+    "entente": {
+      "texte": "Le collectif du port ouvre son circuit à ton équipage. La grue sert désormais de tribune.",
+      "si": [
+        "cargaison"
+      ],
+      "sait": {
+        "Noa": [
+          "cargaison"
+        ]
+      },
+      "delai": 2,
+      "ajoute": [
+        "pacte"
+      ]
+    },
+    "recours": {
+      "texte": "Ise montre l’ancien enregistreur au syndicat. Une enquête officieuse peut encore commencer.",
+      "si": [
+        "preuve",
+        "mandat"
+      ],
+      "sait": {
+        "Ise": [
+          "preuve"
+        ]
+      },
+      "sauf": [
+        "public",
+        "coupe"
+      ],
+      "delai": 3,
+      "ajoute": [
+        "enquete"
+      ]
+    }
+  }
+}

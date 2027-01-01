@@ -1,0 +1,96 @@
+{
+  "fins": [
+    "port",
+    "vol",
+    "libres"
+  ],
+  "actions": {
+    "grille/ecouter": {
+      "secondes": 28,
+      "tags": [
+        "parole",
+        "tutoriel"
+      ]
+    },
+    "grille/partir": {
+      "secondes": 10,
+      "tags": []
+    },
+    "grille/plonger": {
+      "secondes": 8,
+      "tags": [
+        "expert",
+        "anticipation",
+        "hors_ordre",
+        "precision",
+        "risque"
+      ]
+    },
+    "canal/forcer": {
+      "secondes": 9,
+      "tags": [
+        "combat",
+        "alarme",
+        "risque"
+      ]
+    },
+    "canal/glisser": {
+      "secondes": 16,
+      "tags": [
+        "discret",
+        "precision"
+      ]
+    },
+    "canal/aider": {
+      "secondes": 24,
+      "tags": [
+        "coordination"
+      ]
+    },
+    "canal/suivre": {
+      "secondes": 19,
+      "tags": [
+        "discret"
+      ]
+    },
+    "porte/couper": {
+      "secondes": 14,
+      "tags": [
+        "precision"
+      ]
+    },
+    "porte/fouiller": {
+      "secondes": 22,
+      "tags": [
+        "discret"
+      ]
+    },
+    "atelier/extraire": {
+      "secondes": 20,
+      "tags": [
+        "secret",
+        "butin"
+      ]
+    },
+    "atelier/devier": {
+      "secondes": 13,
+      "tags": [
+        "secret"
+      ]
+    },
+    "finale/publier": {
+      "secondes": 17,
+      "tags": []
+    },
+    "finale/virer": {
+      "secondes": 16,
+      "tags": [
+        "precision"
+      ]
+    },
+    "finale/gagner": {
+      "secondes": 9,
+      "tags": []
+    }
+  }
+}

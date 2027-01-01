@@ -1,6 +1,6 @@
 # Corpus de missions jouables
 
-**50 études de cas tirées de 35 jeux.** Spoilers. Les liens sur les titres conduisent aux guides, wikis ou entretiens qui documentent les actions. Les noms reprennent ceux des sources ou, pour une activité sans quête formelle, un intitulé descriptif. La dernière colonne et les mots-clés sont des analyses de conception. Cet échantillon ne mesure ni la popularité ni le taux de complétion des missions.
+**510 études de cas tirées de 115 jeux.** Spoilers. Les liens sur les titres conduisent aux guides, wikis ou entretiens qui documentent les actions. Les noms reprennent ceux des sources ou, pour une activité sans quête formelle, un intitulé descriptif. La dernière colonne et les mots-clés sont des analyses de conception. Cet échantillon ne mesure ni la popularité ni le taux de complétion des missions.
 
 Les termes « principale », « secondaire », « journalière » indiquent une place dans le jeu. **FedEx** décrit une mécanique transversale de récupération, transport ou remise à un destinataire. Une commande principale peut être une FedEx. Une collecte sans remise, une escorte et une recherche ne le sont pas automatiquement.
 
@@ -11,6 +11,31 @@ Les termes « principale », « secondaire », « journalière » indiquent une 
 | [M22 à M33 · Systèmes](#systèmes) | Transport, routine, production, défense, logistique, gestion, enquête et collection |
 | [M34 à M44 · Variations](#variations) | Échelle, humour, métier, duel, détournement d’objet, escorte et pilotage en équipe |
 | [M45 à M50 · Maîtrise](#maîtrise) | Outil, déduction, connaissance, coordination, rôle social et boss |
+
+## Index des études complémentaires
+
+Les 50 premiers cas se trouvent directement ci-dessous. Les 460 autres sont répartis en 16 cahiers. Le lecteur `scripts/corpus.py` les interroge ensemble. Les identifiants historiques M01 à M50 sont conservés. Une « mission » peut ici désigner une section de chapitre, un contrat, une activité, un scénario de stratégie ou une rencontre de personnage. Les titres de routes, d’objectifs libres et de rencontres n’impliquent pas une entrée officielle dans le journal du jeu. La catégorie principale ou secondaire suit la fonction jouée dans le guide et peut varier avec les embranchements et les éditions.
+
+| Cahier | Jeux traités |
+| --- | --- |
+| [M51 à M80](corpus-action-1.md) | Half-Life · Half-Life 2 · Halo: Combat Evolved · Halo 2 · Halo 3 |
+| [M81 à M110](corpus-action-2.md) | Halo: Reach · Doom 3 (Xbox) · DOOM (2016) · Call of Duty: World at War · Call of Duty: Black Ops |
+| [M111 à M140](corpus-action-3.md) | Battlefield 3 · Battlefield 4 · Metro: Last Light · Dead Space (2008) · Dead Space 2 |
+| [M141 à M170](corpus-action-4.md) | Resident Evil 5 · Resident Evil 6 · Gears of War · Far Cry 3 · Prey (2017) |
+| [M171 à M200](corpus-action-5.md) | Control · Gears of War 2 · Crysis 3 · Call of Duty: Modern Warfare 3 (2011) · Call of Duty 2 |
+| [M201 à M230](corpus-aventure-1.md) | Marvel’s Spider-Man: Miles Morales · Marvel’s Spider-Man · Batman: Arkham City · Batman: Arkham Knight · Batman: Arkham Origins |
+| [M231 à M260](corpus-aventure-2.md) | Rise of the Tomb Raider · Shadow of the Tomb Raider · Watch Dogs 2 · Grand Theft Auto IV · Grand Theft Auto: San Andreas |
+| [M261 à M290](corpus-aventure-3.md) | Assassin’s Creed II · Grand Theft Auto: Vice City · Assassin’s Creed Revelations · Assassin’s Creed IV: Black Flag · Assassin’s Creed Syndicate |
+| [M291 à M320](corpus-aventure-4.md) | Uncharted: Drake’s Fortune · Uncharted 2: Among Thieves · Uncharted 3: Drake’s Deception · Uncharted 4: A Thief’s End · Detroit: Become Human |
+| [M321 à M350](corpus-aventure-5.md) | Yakuza 0 · Judgment · Lost Judgment · Super Mario 64 · Super Mario Sunshine |
+| [M351 à M380](corpus-rpg-1.md) | Final Fantasy XVI · Final Fantasy XV · Dragon Quest XI S: Echoes of an Elusive Age – Definitive Edition · Xenoblade Chronicles 2 · NieR Replicant ver.1.22474487139... |
+| [M381 à M410](corpus-rpg-2.md) | Xenoblade Chronicles 3 · Octopath Traveler II · Persona 4 Golden · Tales of Arise · Baldur’s Gate |
+| [M411 à M440](corpus-rpg-3.md) | The Elder Scrolls IV: Oblivion · Dragon Age: Origins · Dark Souls III · Elden Ring · The Witcher |
+| [M441 à M470](corpus-rpg-4.md) | Shin Megami Tensei V: Vengeance · Final Fantasy XIV · Guild Wars 2 · The Elder Scrolls III: Morrowind · The Witcher 2: Assassins of Kings |
+| [M471 à M500](corpus-rpg-5.md) | Mass Effect · Star Wars: Knights of the Old Republic · Warcraft III: Reign of Chaos · StarCraft: Remastered · Command & Conquer: Red Alert |
+| [M501 à M510](corpus-bonus-1.md) | No Man’s Sky · Subnautica · Disco Elysium · The Last of Us Part II · Metal Gear Solid V: The Phantom Pain |
+
+**Pistes de relecture** — chercher les gestes opposés d’une même famille avec `--tag fedex`, lire les deux cas de `--jeu "Subnautica"` ou comparer les choix libres avec `--jeu "Disco Elysium"`. Les mots-clés sont éditoriaux. Les sources sont des guides de jeu, parfois communautaires, et ne prouvent pas à elles seules une intention d’auteur ni l’opinion des joueurs.
 
 ## Comparaisons utiles
 

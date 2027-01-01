@@ -1,0 +1,46 @@
+{
+  "name": "Passe du vent",
+  "start": "gare",
+  "exit": "belvedere",
+  "rooms": {
+    "gare": {},
+    "bas": {},
+    "toits": {},
+    "regie": {},
+    "belvedere": {}
+  },
+  "links": [
+    {
+      "a": "gare",
+      "b": "bas"
+    },
+    {
+      "a": "gare",
+      "b": "toits",
+      "alternative": true
+    },
+    {
+      "a": "bas",
+      "b": "regie"
+    },
+    {
+      "a": "toits",
+      "b": "regie"
+    },
+    {
+      "a": "regie",
+      "b": "belvedere",
+      "needs": [
+        "treuil"
+      ]
+    }
+  ],
+  "goals": {
+    "treuil": {
+      "room": "regie"
+    }
+  },
+  "required": [
+    "treuil"
+  ]
+}

@@ -1,8 +1,33 @@
-# Quest & StoryMakers
+# Quest & StoryMakers · V2
 
 **Qu’est-ce que le joueur aura envie d’essayer ?** Une quête peut respecter le lore, avoir des dialogues soignés et rester une corvée. Ce skill pour Codex et Claude Code part de ce que le joueur peut faire, puis construit les personnages, la progression et les conséquences autour de cette expérience.
 
-[Guide principal](.agents/skills/quest-story-makers/SKILL.md) · [Corpus de 50 missions](.agents/skills/quest-story-makers/references/corpus.md) · [Test du joueur](.agents/skills/quest-story-makers/references/selection.md) · [Relais GitHub](distribution/quest-story-makers/SKILL.md)
+[Guide principal](.agents/skills/quest-story-makers/SKILL.md) · [Corpus de 510 cas](.agents/skills/quest-story-makers/references/corpus.md) · [Test du joueur](.agents/skills/quest-story-makers/references/selection.md) · [Relais GitHub](distribution/quest-story-makers/SKILL.md)
+
+## Ce que contient la V2
+
+| Pour travailler sur… | Ouvrir |
+| --- | --- |
+| Les mécaniques de 115 jeux, avec 252 liens sources distincts | [510 études de cas](.agents/skills/quest-story-makers/references/corpus.md) |
+| Les familles de missions et les idées de variantes | [100 archétypes](.agents/skills/quest-story-makers/references/archetypes.md) |
+| Une tâche répétitive à couper, fusionner ou transformer | [Diagnostic en dix axes](.agents/skills/quest-story-makers/references/laboratoire.md) |
+| Une histoire complète, du premier geste à la dernière image | [Les Voleurs de foudre](.agents/skills/quest-story-makers/references/orage.md) |
+| Les arcs de compagnon, de faction et les activités courtes | [Sept formats de détours](.agents/skills/quest-story-makers/references/secondaires.md) |
+| Les quêtes qui apparaissent et expirent selon le monde | [Offres et chronologie](.agents/skills/quest-story-makers/references/memoire.md) |
+| Les croyances, témoins, loyautés et limites des PNJ | [Écriture et mémoire](.agents/skills/quest-story-makers/references/memoire.md) |
+| Les répercussions jusqu’à la saison suivante | [Simulation de campagne](.agents/skills/quest-story-makers/scripts/saison.py) |
+| Les passages obligatoires et références techniques | [Level Design Master et outils associés](.agents/skills/quest-story-makers/references/liaisons.md) |
+| Les raccourcis et les découvertes de douze profils | [Profils et essais](.agents/skills/quest-story-makers/references/laboratoire.md) |
+
+## Ouvrir le lecteur hors ligne
+
+Dans une copie du dépôt, depuis sa racine, générer un fichier HTML autonome. Cette commande nécessite uniquement Python 3.9 ou plus récent et refuse d’écraser un fichier existant.
+
+```sh
+python .agents/skills/quest-story-makers/scripts/atlas.py atelier.html
+```
+
+Ouvrir ensuite `atelier.html` dans le navigateur. Chercher par jeu, statut ou mécanique. Sélectionner jusqu’à trois cas à comparer, passer d’un archétype à sa référence ou jouer la finale textuelle. Les données restent locales, seuls les liens vers les guides nécessitent Internet. Relancer l’export sous un nouveau nom après une mise à jour si l’on veut une nouvelle copie hors ligne.
 
 ## Une installation, des mises à jour centralisées
 
@@ -33,7 +58,7 @@ Un accès GitHub est nécessaire pour recevoir les nouveautés. Le relais contie
 
 ## Ce que le corpus change
 
-Les [50 études de cas tirées de 35 jeux](.agents/skills/quest-story-makers/references/corpus.md) distinguent la place dans le récit des gestes demandés. Elles comprennent 16 cas de récupération ou de livraison dits « FedEx ». Chaque ligne relie le déroulement à une source et propose une lecture critique. Le corpus contient des révélations sur les missions.
+Les [510 études de cas tirées de 115 jeux](.agents/skills/quest-story-makers/references/corpus.md) distinguent la place dans le récit des gestes demandés. Elles comprennent 88 cas de récupération ou de livraison dits « FedEx ». Chaque ligne relie le déroulement à une source et propose une lecture critique. Le corpus contient des révélations sur les missions.
 
 - Comparer une simple commission de *Skyrim*, la poêle de *The Witcher 3* et la livraison de pizzas de *Death Stranding*. Le temps de trajet se justifie différemment selon la découverte, la charge et la route.
 - Comparer la cueillette quotidienne de *World of Warcraft*, la production de *Factorio* et les constellations de *Breath of the Wild*. Confier le décompte au jeu quand il n’y a rien à déduire, organiser ou maîtriser.
@@ -60,3 +85,22 @@ python -B -m unittest discover -s tests -v
 ```
 
 Le [simulateur](.agents/skills/quest-story-makers/references/etats.md) vérifie les états, les impasses et les conditions du récit. Il ne teste pas le pilotage, l’IA, les sensations de jeu ou le plaisir des joueurs.
+
+## Reproduire les essais de la V2
+
+Depuis le **dossier du skill** `.agents/skills/quest-story-makers`, utiliser les commandes suivantes.
+
+```sh
+python scripts/corpus.py --bilan
+python scripts/atelier.py --famille chasser
+python scripts/parcours.py assets/orage.json --jouer
+python scripts/profils.py assets/orage.json assets/lectures.json --fin libres
+python scripts/chronique.py assets/ville.json podium +3 --offres assets/offres.json
+python scripts/chronique.py assets/ville.json podium +3 treuil +10
+python scripts/saison.py assets/orage.json assets/lectures.json assets/ville.json assets/saison.json --toutes
+python scripts/liaisons.py assets/plan.json assets/passages.json
+```
+
+Pour voir le contrôle anti-corvée, lancer séparément `python scripts/atelier.py --audit assets/avant-apres.json`. La première version impose six scans malgré une récupération anticipée. Le code de sortie 1 est voulu. La version réécrite propose de se hisser avec une bête en plein bond et accepte l’œuf déjà trouvé.
+
+Le scénario de référence propose trois dénouements. Douze profils et trente états finaux distincts produisent 66 parcours de contrôle, avec six points de reprise chacun. Les actions supplémentaires, les chemins sans intervention et les délais sont testés séparément. Ce sont des modèles textuels et topologiques, sans prétention de validation physique ni d’étude de joueurs. Les autres outils restent facultatifs.

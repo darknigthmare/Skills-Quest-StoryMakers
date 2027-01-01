@@ -1,0 +1,42 @@
+{
+  "passages": [
+    {
+      "nom": "Courant rétabli",
+      "salle": "atelier",
+      "avec": [
+        "Courant"
+      ],
+      "obligatoire": true
+    },
+    {
+      "nom": "Chemin haut",
+      "salle": "estacade",
+      "avec": [
+        "Courant"
+      ],
+      "sans": [
+        "Treuil"
+      ]
+    },
+    {
+      "nom": "Chemin bas",
+      "salle": "quai",
+      "avec": [
+        "Courant"
+      ],
+      "sans": [
+        "Treuil"
+      ]
+    },
+    {
+      "nom": "Départ du bac",
+      "salle": "bac",
+      "avec": [
+        "Vanne",
+        "Courant",
+        "Treuil"
+      ],
+      "obligatoire": true
+    }
+  ]
+}

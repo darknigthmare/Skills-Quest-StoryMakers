@@ -1,0 +1,27 @@
+{
+  "passages": [
+    {
+      "nom": "Indice visible avant de remettre en marche",
+      "salle": "regie",
+      "sans": [
+        "treuil"
+      ],
+      "obligatoire": true
+    },
+    {
+      "nom": "Raccourci haut",
+      "salle": "toits",
+      "sans": [
+        "treuil"
+      ]
+    },
+    {
+      "nom": "Vue finale",
+      "salle": "belvedere",
+      "avec": [
+        "treuil"
+      ],
+      "obligatoire": true
+    }
+  ]
+}
